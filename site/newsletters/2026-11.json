@@ -11,6 +11,11 @@
    "url": "https://the-unprofessionals.pages.dev/members"
   },
   {
+   "title": "Nate10250 joins the partners",
+   "body": "The crew is now eight streamers. Nate10250 streams Star Citizen and has a card on the Crew page.",
+   "url": "https://the-unprofessionals.pages.dev/crew"
+  },
+  {
    "title": "Drake Marauder LTI giveaway closes 12 December",
    "body": "It is a ticketed giveaway on MDA009's stream with more than 200 entrants so far. Type !entergiveaway in chat and collect tickets while you watch.",
    "url": "https://the-unprofessionals.pages.dev/voyager"
@@ -134,6 +139,16 @@
      "title": "Watch BunnieBurrow on Twitch",
      "body": "",
      "url": "https://www.twitch.tv/bunnieburrow"
+    }
+   ]
+  },
+  "Nate10250": {
+   "summary": "Nate10250 has just joined the partner list. Nate streams Star Citizen and is a Platinum-tier regular in MDA009's Voyager crew.",
+   "items": [
+    {
+     "title": "Watch Nate10250 on Twitch",
+     "body": "",
+     "url": "https://www.twitch.tv/nate10250"
     }
    ]
   }
