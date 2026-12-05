@@ -1,0 +1,136 @@
+{
+ "schema": 1,
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T03:53:30.379Z",
+ "headline": "Daily refresh is set up; the first full update lands tomorrow morning.",
+ "news": [
+  {
+   "date": "2026-12-05",
+   "title": "CorsairChef and BunnieBurrow join the crew pages",
+   "body": "Two more Unprofessionals streamers now have their own cards, logos and channel links on the site.",
+   "link": "crew.html",
+   "cta": "Meet the crew"
+  },
+  {
+   "date": "2026-11-14",
+   "title": "Giveaway open: Drake Marauder LTI Game Package",
+   "body": "A ticketed giveaway. Type !entergiveaway in stream chat and collect tickets while you watch. Closes 12 December.",
+   "link": "voyager.html",
+   "cta": "See what is open"
+  }
+ ],
+ "gameNews": {
+  "Star Citizen": [],
+  "EA Sports FC 27": [
+   {
+    "date": "2026-09-14",
+    "source": "EA Sports",
+    "title": "Launch Update pitch notes: fewer Ultimate Team campaigns and more targeted upgrades",
+    "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/pitch-notes-fc27-launch-update"
+   },
+   {
+    "date": "2026-07-31",
+    "source": "EA Sports",
+    "title": "Career Mode deep dive: a rebuilt Transfer Market and Player Career rivalries",
+    "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/pitch-notes-fc27-career-mode-deep-dive"
+   }
+  ],
+  "World of Warcraft": [
+   {
+    "date": "2026-11-17",
+    "source": "Warcraft Tavern",
+    "title": "Echoes of the World Core update lands 1 December alongside the Talebound mode",
+    "url": "https://www.warcrafttavern.com/wow/news/echoes-of-the-world-core-goes-live-december-1-for-wow-midnight/"
+   },
+   {
+    "date": "2026-09-13",
+    "source": "Blizzard",
+    "title": "BlizzCon round-up: World of Warcraft: Forever set for 4 November",
+    "url": "https://news.blizzard.com/en-us/article/24301145/world-of-warcraft-at-blizzcon-2026-news-round-up"
+   }
+  ],
+  "Microsoft Flight Simulator": [
+   {
+    "date": "2026-11-19",
+    "source": "Flightsim.to",
+    "title": "Developer livestream: World Update 24 heads to South Africa and the 2027 roadmap is revealed",
+    "url": "https://flightsim.to/news/822/msfs-developer-livestream-world-update-24-heads-to-south-africa-2027-roadmap-revealed"
+   },
+   {
+    "date": "2026-11-19",
+    "source": "Simulation Daily",
+    "title": "Livery Update 01 slips to next year, likely alongside Sim Update 8",
+    "url": "https://simulationdaily.com/news/microsoft-flight-simulator-2024-roadmap-2027/"
+   }
+  ],
+  "GTA VI": [
+   {
+    "date": "2026-12-03",
+    "source": "VGC",
+    "title": "GTA 6 tops Japan's physical charts for a second week",
+    "url": "https://www.videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart/"
+   },
+   {
+    "date": "2026-12-03",
+    "source": "Streams Charts",
+    "title": "Streaming GTA VI: how to mute licensed songs and avoid DMCA trouble",
+    "url": "https://streamscharts.com/news/how-mute-licensed-music-gta-6-avoid-dmca-trouble"
+   },
+   {
+    "date": "2026-12-01",
+    "source": "Streams Charts",
+    "title": "GTA VI overtakes Just Chatting as Twitch's most-watched category in November",
+    "url": "https://streamscharts.com/news/twitch-november-2026-results"
+   }
+  ],
+  "Warframe": [],
+  "Rainbow Six Siege": []
+ },
+ "events": [
+  {
+   "date": "2026-12-10",
+   "title": "Luminalia expected to begin in Star Citizen",
+   "note": "Fan calendar date"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "The Game Awards 2026",
+   "note": "Live from 11:30 am AEDT"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Drake Marauder LTI giveaway closes",
+   "note": "Enter with !entergiveaway"
+  }
+ ],
+ "partners": {},
+ "pogcast": {
+  "episodes": [
+   {
+    "n": 4,
+    "date": "2026-04-05",
+    "length": "3 h 27 min",
+    "id": "PMA-aQCD_pI",
+    "note": "Birthday stream"
+   },
+   {
+    "n": 3,
+    "date": "2026-03-08",
+    "length": "3 h 56 min",
+    "id": "jyD3urNQAOM"
+   },
+   {
+    "n": 2,
+    "date": "2026-02-22",
+    "length": "3 h 34 min",
+    "id": "dTtvi09ThCo"
+   },
+   {
+    "n": 1,
+    "date": "2026-02-08",
+    "length": "3 h 34 min",
+    "id": "VAf-7UdQZtk"
+   }
+  ]
+ }
+}
