@@ -1,9 +1,37 @@
 {
  "schema": 1,
- "date": "2026-12-05",
- "generatedAt": "2026-12-05T03:53:30.379Z",
- "headline": "Daily refresh is set up; the first full update lands tomorrow morning.",
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-05T18:37:06Z",
+ "headline": "Final week to collect tickets for the Drake Marauder LTI giveaway, closing Saturday 12 December.",
  "news": [
+  {
+   "date": "2026-12-06",
+   "title": "Marauder LTI giveaway enters its final week",
+   "body": "The Drake Marauder LTI Game Package draw has 211 entrants holding more than 32,000 tickets. Type !entergiveaway in MDA009's chat before 10 pm AEDT on Saturday 12 December.",
+   "link": "voyager.html",
+   "cta": "Check the giveaway"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Nate10250 leads the Voyager Christmas season",
+   "body": "Partner Nate10250 sits on top of the Christmas 2026 season standings on MDA009's stream. The season runs until 24 December.",
+   "link": "voyager.html",
+   "cta": "See the standings"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Gold giveaway pool closes in on its target",
+   "body": "The community Gold pool has reached 106,250 of 120,000 points, with Silver at 54,000 of 72,000 and Platinum at 119,000 of 200,000.",
+   "link": "voyager.html",
+   "cta": "Track the goals"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Chat takes down the Dreadnought twice on Saturday",
+   "body": "Viewers on MDA009's Saturday stream won two Dreadnought boss battles, with up to 19 pilots joining a single fight.",
+   "link": "voyager.html",
+   "cta": "Open Voyager"
+  },
   {
    "date": "2026-12-05",
    "title": "CorsairChef and BunnieBurrow join the crew pages",
@@ -12,16 +40,60 @@
    "cta": "Meet the crew"
   },
   {
-   "date": "2026-11-14",
-   "title": "Giveaway open: Drake Marauder LTI Game Package",
-   "body": "A ticketed giveaway. Type !entergiveaway in stream chat and collect tickets while you watch. Closes 12 December.",
+   "date": "2026-12-04",
+   "title": "Luminalia Twitch Drops start 10 December",
+   "body": "Star Citizen's festive drops run from 10 December to 2 January. Watching eligible Star Citizen streams for two and four hours unlocks two sweaters.",
+   "link": "https://robertsspaceindustries.com/en/comm-link/transmission/21470-Twitch-Drops-Luminalia-2956",
+   "cta": "Read the details"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "GTA VI giveaway winner confirmed",
+   "body": "The impromptu GTA VI giveaway on MDA009's stream drew 118 entrants and its winner has been confirmed with a fair-draw record.",
    "link": "voyager.html",
-   "cta": "See what is open"
+   "cta": "See past winners"
   }
  ],
  "gameNews": {
-  "Star Citizen": [],
+  "Star Citizen": [
+   {
+    "date": "2026-12-04",
+    "source": "Roberts Space Industries",
+    "title": "Behind the Ships looks at ground vehicles coming in Alpha 5.0",
+    "url": "https://robertsspaceindustries.com/comm-link/transmission/21478-Behind-The-Ships"
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Roberts Space Industries",
+    "title": "Another Alpha 5.0 PTU build reaches all waves while Live stays on 4.10.3",
+    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-16"
+   },
+   {
+    "date": "2026-12-04",
+    "source": "The Impound",
+    "title": "Luminalia 2956 Twitch Drops run 10 December to 2 January",
+    "url": "https://theimpound.com/blogs/guides/luminalia-2956-twitch-drops-rewards-watch-times-how-to-claim"
+   },
+   {
+    "date": "2026-12-02",
+    "source": "Roberts Space Industries",
+    "title": "Roadmap Roundup explains the latest public roadmap changes",
+    "url": "https://robertsspaceindustries.com/comm-link/transmission/21469-Roadmap-Roundup-December-2-2026"
+   },
+   {
+    "date": "2026-11-30",
+    "source": "Roberts Space Industries",
+    "title": "This Week in Star Citizen: Alpha 5.0 Patch Watch and roadmap update",
+    "url": "https://robertsspaceindustries.com/comm-link/transmission/21467-This-Week-In-Star-Citizen"
+   }
+  ],
   "EA Sports FC 27": [
+   {
+    "date": "2026-11-26",
+    "source": "EA Sports",
+    "title": "Title Update 1.3.0 tunes physical duels, keepers and penalties; adds Loan to Buy",
+    "url": "https://www.ea.com/en/games/ea-sports-fc/fc-27/news/fc27-title-update-v1-3-0"
+   },
    {
     "date": "2026-09-14",
     "source": "EA Sports",
@@ -37,23 +109,53 @@
   ],
   "World of Warcraft": [
    {
-    "date": "2026-11-17",
-    "source": "Warcraft Tavern",
-    "title": "Echoes of the World Core update lands 1 December alongside the Talebound mode",
-    "url": "https://www.warcrafttavern.com/wow/news/echoes-of-the-world-core-goes-live-december-1-for-wow-midnight/"
+    "date": "2026-12-04",
+    "source": "Blizzard",
+    "title": "Hotfixes for 4 December",
+    "url": "https://worldofwarcraft.blizzard.com/news/24315749/hotfixes-december-4-2026"
    },
    {
-    "date": "2026-09-13",
+    "date": "2026-12-04",
     "source": "Blizzard",
-    "title": "BlizzCon round-up: World of Warcraft: Forever set for 4 November",
-    "url": "https://news.blizzard.com/en-us/article/24301145/world-of-warcraft-at-blizzcon-2026-news-round-up"
+    "title": "WoW Weekly rounds up Echoes of the Worldcore, Talebound and the Forever podcast",
+    "url": "https://worldofwarcraft.blizzard.com/news/24316574/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow-weekly"
+   },
+   {
+    "date": "2026-12-03",
+    "source": "Blizzard",
+    "title": "World of Warcraft: Forever raids open on 9 December",
+    "url": "https://worldofwarcraft.blizzard.com/news/24320506/world-of-warcraft-forever-raids-go-live-9-december"
+   },
+   {
+    "date": "2026-12-03",
+    "source": "Blizzard",
+    "title": "Burning Crusade Classic Anniversary: Fury of the Sunwell dated for 14 January",
+    "url": "https://worldofwarcraft.blizzard.com/news/24316572/bcca-fury-of-the-sunwell-arrives-14-january"
+   },
+   {
+    "date": "2026-12-01",
+    "source": "Blizzard",
+    "title": "Turbulent Timeways returns from 2 December to 27 January",
+    "url": "https://worldofwarcraft.blizzard.com/news/24315283/take-a-timely-ride-on-turbulent-timeways-2-december-to-27-january"
    }
   ],
   "Microsoft Flight Simulator": [
    {
+    "date": "2026-12-03",
+    "source": "Microsoft Flight Simulator",
+    "title": "Weekly Briefing: Praetor 600 due soon, City Update 16 Italy out now",
+    "url": "https://www.flightsimulator.com/december-3-2026-weekly-briefing/"
+   },
+   {
+    "date": "2026-12-03",
+    "source": "Simulation Daily",
+    "title": "Embraer Praetor 600 Expert Series release reported for 8 December",
+    "url": "https://simulationdaily.com/news/today-in-flight-simulation-news-12-03-2026"
+   },
+   {
     "date": "2026-11-19",
     "source": "Flightsim.to",
-    "title": "Developer livestream: World Update 24 heads to South Africa and the 2027 roadmap is revealed",
+    "title": "Developer livestream: World Update 24 heads to South Africa, 2027 roadmap revealed",
     "url": "https://flightsim.to/news/822/msfs-developer-livestream-world-update-24-heads-to-south-africa-2027-roadmap-revealed"
    },
    {
@@ -64,6 +166,12 @@
    }
   ],
   "GTA VI": [
+   {
+    "date": "2026-12-03",
+    "source": "tbreak",
+    "title": "Patch tracker: update 1.003.000 fixes stuck missions, crashes and audio faults",
+    "url": "https://tbreak.com/gta-6-update/"
+   },
    {
     "date": "2026-12-03",
     "source": "VGC",
@@ -83,27 +191,155 @@
     "url": "https://streamscharts.com/news/twitch-november-2026-results"
    }
   ],
-  "Warframe": [],
-  "Rainbow Six Siege": []
+  "Warframe": [
+   {
+    "date": "2026-12-04",
+    "source": "Into Indie Games",
+    "title": "December freebies: Tennobaum, a free Caliban and Twitch Drops before Tau on 9 December",
+    "url": "https://intoindiegames.com/features/warframe-all-free-rewards-in-december-2026-including-tennobaum-free-caliban-and-twitch-drops/"
+   },
+   {
+    "date": "2026-12-01",
+    "source": "Warframe",
+    "title": "Tennobaum 2026 gifting season begins",
+    "url": "https://warframe.com/tennobaum"
+   },
+   {
+    "date": "2026-11-30",
+    "source": "Warframe",
+    "title": "Devstream 199 overview recaps the latest developer broadcast",
+    "url": "https://www.warframe.com/en/news/devstream-199-overview"
+   },
+   {
+    "date": "2026-11-27",
+    "source": "Warframe",
+    "title": "Watch The Game Awards on Twitch to earn Caliban and a Warframe Slot",
+    "url": "https://www.warframe.com/en/news/warframe-at-the-game-awards-2026"
+   }
+  ],
+  "Rainbow Six Siege": [
+   {
+    "date": "2026-12-03",
+    "source": "The Loadout",
+    "title": "Doc rework replaces the Stim Pistol with a remote-healing E-HEAL Monitor",
+    "url": "https://theloadout.com/rainbow-six-siege-doc-rework-swaps-stim-pistol-for-e-heal-monitor"
+   },
+   {
+    "date": "2026-12-01",
+    "source": "Ubisoft",
+    "title": "Roadmap updated as Year 11 Season 4, Operation Vital Signal, goes live",
+    "url": "https://www.ubisoft.com/en-au/game/rainbow-six/siege/news-updates/roadmap"
+   },
+   {
+    "date": "2026-12-01",
+    "source": "esports.gg",
+    "title": "Vital Signal guide: Bank update, Solo/Duo and Flex ranked, DOOM collaboration",
+    "url": "https://esports.gg/guides/rainbow-six-siege/r6-y11s4-vital-signal-overview/"
+   }
+  ]
  },
  "events": [
   {
+   "date": "2026-12-08",
+   "title": "Embraer Praetor 600 lands in Flight Simulator 2024",
+   "note": "Reported date; in-sim Marketplace, all platforms"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "World of Warcraft: Forever raids go live",
+   "note": "Per Blizzard's announcement"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Warframe: Tau update launches",
+   "note": "US date; all platforms"
+  },
+  {
    "date": "2026-12-10",
-   "title": "Luminalia expected to begin in Star Citizen",
-   "note": "Fan calendar date"
+   "title": "Star Citizen Luminalia Twitch Drops begin",
+   "note": "Watch eligible streams for 2 and 4 hours"
   },
   {
    "date": "2026-12-11",
    "title": "The Game Awards 2026",
-   "note": "Live from 11:30 am AEDT"
+   "note": "Live from 11:30 am AEDT; Warframe Caliban drop on Twitch"
   },
   {
    "date": "2026-12-12",
    "title": "Drake Marauder LTI giveaway closes",
-   "note": "Enter with !entergiveaway"
+   "note": "10 pm AEDT; enter with !entergiveaway"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Warframe Caliban Alerts end",
+   "note": "Four in-game Alerts from 11 December"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Rainbow Six Siege DOOM collaboration",
+   "note": "Date reported by esports.gg"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Voyager Christmas 2026 season ends",
+   "note": "11 pm AEDT on MDA009's stream"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Luminalia Twitch Drops end",
+   "note": "Last day to earn the sweaters"
   }
  ],
- "partners": {},
+ "partners": {
+  "MDA009": {
+   "lastStream": "2026-12-05",
+   "followers": 2941,
+   "playing": "Star Citizen",
+   "note": "Live on Saturday 5 December with the Marauder LTI ticket giveaway running in chat."
+  },
+  "BigBossRobinson": {
+   "lastStream": null,
+   "followers": null,
+   "playing": "",
+   "note": ""
+  },
+  "CMDRSpaceRooster": {
+   "lastStream": null,
+   "followers": null,
+   "playing": "",
+   "note": ""
+  },
+  "pogsone": {
+   "lastStream": null,
+   "followers": null,
+   "playing": "",
+   "note": ""
+  },
+  "OfficialWildSasquatch": {
+   "lastStream": null,
+   "followers": null,
+   "playing": "",
+   "note": ""
+  },
+  "CorsairChef": {
+   "lastStream": null,
+   "followers": null,
+   "playing": "",
+   "note": "Second on the all-time Voyager points leaderboard on MDA009's stream."
+  },
+  "BunnieBurrow": {
+   "lastStream": null,
+   "followers": null,
+   "playing": "",
+   "note": ""
+  },
+  "Nate10250": {
+   "lastStream": null,
+   "followers": null,
+   "playing": "",
+   "note": "Leads the Voyager Christmas 2026 season standings on MDA009's stream."
+  }
+ },
  "pogcast": {
   "episodes": [
    {
