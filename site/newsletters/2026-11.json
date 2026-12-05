@@ -1,0 +1,142 @@
+{
+ "schema": 1,
+ "id": "2026-11",
+ "title": "The Unprofessionals monthly: launch issue",
+ "date": "5 December 2026",
+ "intro": "Welcome to the first Unprofessionals newsletter. The crew has a new website with member accounts, a giveaway is closing next week, and December is busy across the games our partners play. Here is what happened and what is coming up.",
+ "general": [
+  {
+   "title": "The new Unprofessionals website is live",
+   "body": "One home for every partner: who is streaming, news for their games, Voyager, merch and the Pogcast. Create a free member account to get a membership card with your photo and see your Voyager record.",
+   "url": "https://the-unprofessionals.pages.dev/members"
+  },
+  {
+   "title": "Drake Marauder LTI giveaway closes 12 December",
+   "body": "It is a ticketed giveaway on MDA009's stream with more than 200 entrants so far. Type !entergiveaway in chat and collect tickets while you watch.",
+   "url": "https://the-unprofessionals.pages.dev/voyager"
+  },
+  {
+   "title": "A winner was drawn in the GTA VI giveaway",
+   "body": "118 people entered from Twitch, YouTube and Kick chat. The result and the fair-draw record are on the Voyager board.",
+   "url": "https://voyagercommand.com/"
+  },
+  {
+   "title": "Voyager's Christmas 2026 season runs to 24 December",
+   "body": "Season standings and the community giveaway pools are still open; the Gold pool is past 100,000 of its 120,000 point target.",
+   "url": "https://the-unprofessionals.pages.dev/voyager"
+  },
+  {
+   "title": "Downloads are now for members",
+   "body": "Software, mods and files from the crew sit behind the member sign-in, and partners can post their own.",
+   "url": "https://the-unprofessionals.pages.dev/downloads"
+  },
+  {
+   "title": "Dates for your diary",
+   "body": "The Game Awards are on 11 December from 11:30 am AEDT, and Star Citizen's Luminalia event is expected to begin around 10 December.",
+   "url": "https://the-unprofessionals.pages.dev/news"
+  }
+ ],
+ "partners": {
+  "MDA009": {
+   "summary": "The founder streamed about 99 hours over the last 30 days, mostly Star Citizen, and passed 2,900 Twitch followers after gaining around 100 in that time. Giveaways, Voyager missions and the Dreadnought fights ran throughout.",
+   "items": [
+    {
+     "title": "Star Citizen Alpha 5.0 is in public testing",
+     "body": "The 5.0 build is open to all test waves, while 4.10.3 remains the live version.",
+     "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes15"
+    },
+    {
+     "title": "Luminalia Twitch Drops announced",
+     "body": "Star Citizen's holiday event comes with drops for watching streams.",
+     "url": "https://robertsspaceindustries.com/comm-link/transmission/21470-Twitch-Drops-Luminalia-2956"
+    },
+    {
+     "title": "GTA VI was Twitch's most-watched category in November",
+     "body": "It moved ahead of Just Chatting for the month.",
+     "url": "https://streamscharts.com/news/twitch-november-2026-results"
+    }
+   ]
+  },
+  "BigBossRobinson": {
+   "summary": "BigBossRobinson is live on Mondays, Tuesdays and Thursdays with EA Sports FC 27 and Pro Clubs, plus the occasional Metal Gear session. We could not confirm his channel numbers for this issue.",
+   "items": [
+    {
+     "title": "FC 27 launch update changes Ultimate Team campaigns",
+     "body": "EA's notes describe fewer campaigns and more targeted upgrades.",
+     "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/pitch-notes-fc27-launch-update"
+    },
+    {
+     "title": "Watch BigBossRobinson on Twitch",
+     "body": "",
+     "url": "https://www.twitch.tv/bigbossrobinson"
+    }
+   ]
+  },
+  "CMDRSpaceRooster": {
+   "summary": "CMDRSpaceRooster has been on GTA VI and variety games. We could not confirm his channel numbers for this issue.",
+   "items": [
+    {
+     "title": "Streaming GTA VI without music strikes",
+     "body": "A guide to muting licensed songs so streams and clips stay clear of DMCA trouble.",
+     "url": "https://streamscharts.com/news/how-mute-licensed-music-gta-6-avoid-dmca-trouble"
+    },
+    {
+     "title": "Watch CMDRSpaceRooster on Twitch",
+     "body": "",
+     "url": "https://www.twitch.tv/cmdrspacerooster"
+    }
+   ]
+  },
+  "pogsone": {
+   "summary": "pogsone streams World of Warcraft, flight sims and Star Citizen, and is one of the voices on the Pogcast. We could not confirm his channel numbers for this issue.",
+   "items": [
+    {
+     "title": "World of Warcraft's Echoes of the World Core update arrived on 1 December",
+     "body": "It launched alongside the new Talebound mode.",
+     "url": "https://www.warcrafttavern.com/wow/news/echoes-of-the-world-core-goes-live-december-1-for-wow-midnight/"
+    },
+    {
+     "title": "Flight Simulator's World Update 24 heads to South Africa",
+     "body": "The developers also set out their 2027 roadmap.",
+     "url": "https://flightsim.to/news/822/msfs-developer-livestream-world-update-24-heads-to-south-africa-2027-roadmap-revealed"
+    }
+   ]
+  },
+  "OfficialWildSasquatch": {
+   "summary": "OfficialWildSasquatch flies Star Citizen with the crew. We could not confirm his channel numbers for this issue.",
+   "items": [
+    {
+     "title": "Star Citizen roadmap round-up for 2 December",
+     "body": "The latest look at what is planned for upcoming patches.",
+     "url": "https://robertsspaceindustries.com/comm-link/transmission/21469-Roadmap-Roundup-December-2-2026"
+    },
+    {
+     "title": "Watch OfficialWildSasquatch on Twitch",
+     "body": "",
+     "url": "https://www.twitch.tv/officialwildsasquatch"
+    }
+   ]
+  },
+  "CorsairChef": {
+   "summary": "CorsairChef joined the crew pages this month. He streams simulators and sim racing, with Super Sim Saturday as the regular slot.",
+   "items": [
+    {
+     "title": "Watch CorsairChef on Twitch",
+     "body": "",
+     "url": "https://www.twitch.tv/corsairchef"
+    }
+   ]
+  },
+  "BunnieBurrow": {
+   "summary": "BunnieBurrow also joined the crew pages this month, streaming Warframe and Rainbow Six Siege. Her regular times are still to be confirmed.",
+   "items": [
+    {
+     "title": "Watch BunnieBurrow on Twitch",
+     "body": "",
+     "url": "https://www.twitch.tv/bunnieburrow"
+    }
+   ]
+  }
+ },
+ "closing": "Thanks for reading. See you in chat, and you can change what you receive at any time from your member preferences."
+}
