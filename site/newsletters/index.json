@@ -3,7 +3,8 @@
  "issues": [
   {
    "id": "2026-11",
-   "title": "The Unprofessionals monthly: launch issue"
+   "title": "The Unprofessionals monthly: launch issue",
+   "sendAfter": "2026-12-12"
   }
  ]
 }
