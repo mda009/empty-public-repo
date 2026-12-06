@@ -1,9 +1,30 @@
 {
  "schema": 1,
  "date": "2026-12-06",
- "generatedAt": "2026-12-05T18:37:06Z",
- "headline": "Final week to collect tickets for the Drake Marauder LTI giveaway, closing Saturday 12 December.",
+ "generatedAt": "2026-12-06T02:16:07Z",
+ "headline": "MDA009, BigBossRobinson and pogsone all streamed this weekend, with the Marauder giveaway in its final week.",
  "news": [
+  {
+   "date": "2026-12-06",
+   "title": "MDA009 plays GTA VI for eight hours overnight",
+   "body": "Saturday's stream started at 7:48 pm AEDT and ran for 8 hours 12 minutes of GTA VI with Twitch Drops switched on. The replay is on Twitch.",
+   "link": "https://www.twitch.tv/videos/2949730978",
+   "cta": "Watch the replay"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "BigBossRobinson continues a first run of Ocarina of Time",
+   "body": "Part two of the first-time Zelda playthrough went live late Saturday AEDT and lasted just over five hours.",
+   "link": "https://www.twitch.tv/videos/2949842499",
+   "cta": "Watch the replay"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "pogsone goes live with Ocarina of Time on Sunday",
+   "body": "pogsone started a Sunday stream at about 7 am AEDT and was still live after six hours.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
   {
    "date": "2026-12-06",
    "title": "Marauder LTI giveaway enters its final week",
@@ -27,6 +48,13 @@
   },
   {
    "date": "2026-12-05",
+   "title": "CMDRSpaceRooster braves the cold in Dune: Awakening",
+   "body": "A five-hour Dune: Awakening stream with drops enabled went out on Saturday morning AEDT.",
+   "link": "https://www.twitch.tv/videos/2949374441",
+   "cta": "Watch the replay"
+  },
+  {
+   "date": "2026-12-05",
    "title": "Chat takes down the Dreadnought twice on Saturday",
    "body": "Viewers on MDA009's Saturday stream won two Dreadnought boss battles, with up to 19 pilots joining a single fight.",
    "link": "voyager.html",
@@ -45,13 +73,6 @@
    "body": "Star Citizen's festive drops run from 10 December to 2 January. Watching eligible Star Citizen streams for two and four hours unlocks two sweaters.",
    "link": "https://robertsspaceindustries.com/en/comm-link/transmission/21470-Twitch-Drops-Luminalia-2956",
    "cta": "Read the details"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "GTA VI giveaway winner confirmed",
-   "body": "The impromptu GTA VI giveaway on MDA009's stream drew 118 entrants and its winner has been confirmed with a fair-draw record.",
-   "link": "voyager.html",
-   "cta": "See past winners"
   }
  ],
  "gameNews": {
@@ -292,52 +313,76 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-05",
+   "lastStream": "2026-12-06",
    "followers": 2941,
-   "playing": "Star Citizen",
-   "note": "Live on Saturday 5 December with the Marauder LTI ticket giveaway running in chat."
+   "playing": "GTA VI",
+   "note": "Went live at 7:48 pm AEDT on Saturday and played GTA VI with Twitch Drops on until about 4 am Sunday.",
+   "length": "8 h 12 min",
+   "title": "DROPS | GTA VI | 60FPS | DLSS 5 | THE UNPROFESSIONALS",
+   "vod": "https://www.twitch.tv/videos/2949730978"
   },
   "BigBossRobinson": {
-   "lastStream": null,
-   "followers": null,
-   "playing": "",
-   "note": ""
+   "lastStream": "2026-12-06",
+   "followers": 1229,
+   "playing": "Zelda: Ocarina of Time",
+   "note": "Part two of a first playthrough of Ocarina of Time, live from 11:37 pm AEDT Saturday until about 4:45 am Sunday.",
+   "length": "5 h 7 min",
+   "title": "PART 2 | FIRST TIME PLAYING ZELDA | OCARINA OF TIME",
+   "vod": "https://www.twitch.tv/videos/2949842499"
   },
   "CMDRSpaceRooster": {
-   "lastStream": null,
+   "lastStream": "2026-12-05",
    "followers": null,
-   "playing": "",
-   "note": ""
+   "playing": "Dune: Awakening",
+   "note": "Streamed Dune: Awakening with drops enabled on Saturday from 10:47 am AEDT.",
+   "length": "5 h 3 min",
+   "title": "[DROPS] It's A Little Nippy Outside | Dune",
+   "vod": "https://www.twitch.tv/videos/2949374441"
   },
   "pogsone": {
-   "lastStream": null,
+   "lastStream": "2026-12-06",
    "followers": null,
-   "playing": "",
-   "note": ""
+   "playing": "Zelda: Ocarina of Time",
+   "note": "Live on Sunday 6 December from about 7 am AEDT, playing Ocarina of Time for more than six hours.",
+   "length": "",
+   "title": "",
+   "vod": ""
   },
   "OfficialWildSasquatch": {
    "lastStream": null,
    "followers": null,
    "playing": "",
-   "note": ""
+   "note": "",
+   "length": "",
+   "title": "",
+   "vod": ""
   },
   "CorsairChef": {
-   "lastStream": null,
-   "followers": null,
-   "playing": "",
-   "note": "Second on the all-time Voyager points leaderboard on MDA009's stream."
+   "lastStream": "2026-10-23",
+   "followers": 998,
+   "playing": "American Truck Simulator",
+   "note": "Most recent saved broadcast is an Unprofessionals convoy race day in American Truck Simulator. Second on the all-time Voyager points leaderboard.",
+   "length": "3 h 53 min",
+   "title": "Race Day! Unprofessionals Pacific Coast Pole Position!",
+   "vod": "https://www.twitch.tv/videos/2907760596"
   },
   "BunnieBurrow": {
    "lastStream": null,
-   "followers": null,
+   "followers": 683,
    "playing": "",
-   "note": ""
+   "note": "",
+   "length": "",
+   "title": "",
+   "vod": ""
   },
   "Nate10250": {
    "lastStream": null,
-   "followers": null,
+   "followers": 106,
    "playing": "",
-   "note": "Leads the Voyager Christmas 2026 season standings on MDA009's stream."
+   "note": "Leads the Voyager Christmas 2026 season standings on MDA009's stream.",
+   "length": "",
+   "title": "",
+   "vod": ""
   }
  },
  "pogcast": {
