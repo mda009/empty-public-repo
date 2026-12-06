@@ -6,6 +6,13 @@
  "news": [
   {
    "date": "2026-12-06",
+   "title": "Quantum Coffee Run recap added to the site",
+   "body": "The crew's 48-hour charity raid train in September raised $2,051 for Friends of Firefighters. The recap page has the numbers and who took part.",
+   "link": "charity.html",
+   "cta": "Read the recap"
+  },
+  {
+   "date": "2026-12-06",
    "title": "MDA009 plays GTA VI for eight hours overnight",
    "body": "Saturday's stream started at 7:48 pm AEDT and ran for 8 hours 12 minutes of GTA VI with Twitch Drops switched on. The replay is on Twitch.",
    "link": "https://www.twitch.tv/videos/2949730978",
@@ -66,13 +73,6 @@
    "body": "Two more Unprofessionals streamers now have their own cards, logos and channel links on the site.",
    "link": "crew.html",
    "cta": "Meet the crew"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Luminalia Twitch Drops start 10 December",
-   "body": "Star Citizen's festive drops run from 10 December to 2 January. Watching eligible Star Citizen streams for two and four hours unlocks two sweaters.",
-   "link": "https://robertsspaceindustries.com/en/comm-link/transmission/21470-Twitch-Drops-Luminalia-2956",
-   "cta": "Read the details"
   }
  ],
  "gameNews": {
