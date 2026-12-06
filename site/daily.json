@@ -413,5 +413,47 @@
     "id": "VAf-7UdQZtk"
    }
   ]
- }
+ },
+ "streams": [
+  {
+   "name": "MDA009",
+   "date": "2026-12-06",
+   "game": "GTA VI",
+   "length": "8 h 12 min",
+   "title": "DROPS | GTA VI | 60FPS | DLSS 5 | THE UNPROFESSIONALS",
+   "vod": "https://www.twitch.tv/videos/2949730978"
+  },
+  {
+   "name": "BigBossRobinson",
+   "date": "2026-12-06",
+   "game": "Zelda: Ocarina of Time",
+   "length": "5 h 7 min",
+   "title": "PART 2 | FIRST TIME PLAYING ZELDA | OCARINA OF TIME",
+   "vod": "https://www.twitch.tv/videos/2949842499"
+  },
+  {
+   "name": "pogsone",
+   "date": "2026-12-06",
+   "game": "Zelda: Ocarina of Time",
+   "length": "",
+   "title": "",
+   "vod": ""
+  },
+  {
+   "name": "CMDRSpaceRooster",
+   "date": "2026-12-05",
+   "game": "Dune: Awakening",
+   "length": "5 h 3 min",
+   "title": "[DROPS] It's A Little Nippy Outside | Dune",
+   "vod": "https://www.twitch.tv/videos/2949374441"
+  },
+  {
+   "name": "CorsairChef",
+   "date": "2026-10-23",
+   "game": "American Truck Simulator",
+   "length": "3 h 53 min",
+   "title": "Race Day! Unprofessionals Pacific Coast Pole Position!",
+   "vod": "https://www.twitch.tv/videos/2907760596"
+  }
+ ]
 }
