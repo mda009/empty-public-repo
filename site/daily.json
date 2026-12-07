@@ -1,29 +1,36 @@
 {
  "schema": 1,
  "date": "2026-12-07",
- "generatedAt": "2026-12-06T18:40:59Z",
- "headline": "MDA009 was back on air Sunday night as the Marauder giveaway passes 34,000 tickets.",
+ "generatedAt": "2026-12-07T03:01:23Z",
+ "headline": "MDA009 and BigBossRobinson both streamed late on Sunday, and CorsairChef has passed 1,000 followers.",
  "news": [
   {
    "date": "2026-12-07",
-   "title": "MDA009 back on air for a Sunday night stream",
-   "body": "Voyager activity shows MDA009 live from about 6:50 pm AEDT on Sunday until after midnight. Ten pilots took on the Dreadnought, which got away this time.",
-   "link": "watch.html",
-   "cta": "See who is live"
+   "title": "MDA009 plays GTA VI late into Sunday night",
+   "body": "MDA009 went live at 7:19 pm AEDT on Sunday and played GTA VI for 5 hours 19 minutes with Twitch Drops on. Ten pilots chased the Dreadnought, which got away.",
+   "link": "https://www.twitch.tv/videos/2950854280",
+   "cta": "Watch the replay"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "BigBossRobinson runs a Super Sunday Pro Clubs session",
+   "body": "BigBossRobinson kicked off EA Sports FC 27 Pro Clubs at 10:58 pm AEDT on Sunday and played for just over three hours.",
+   "link": "https://www.twitch.tv/videos/2950957537",
+   "cta": "Watch the replay"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "CorsairChef passes 1,000 Twitch followers",
+   "body": "Partner CorsairChef's channel has ticked past the 1,000 follower mark, sitting at 1,001 on Monday.",
+   "link": "crew.html",
+   "cta": "Meet the crew"
   },
   {
    "date": "2026-12-07",
    "title": "Marauder LTI giveaway passes 34,000 tickets",
-   "body": "The Drake Marauder LTI Game Package draw now has 212 entrants holding 34,214 tickets. Type !entergiveaway in MDA009's chat before 10 pm AEDT on Saturday 12 December.",
+   "body": "Early on Monday the Drake Marauder LTI Game Package draw had 212 entrants holding 34,214 tickets. It is due to close at 10 pm AEDT on Saturday 12 December; check the Voyager page for its current status.",
    "link": "voyager.html",
    "cta": "Check the giveaway"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Gold giveaway pool nears its target",
-   "body": "The community Gold pool has climbed to 109,250 of 120,000 points. Silver sits at 54,000 of 72,000 and Platinum at 119,000 of 200,000.",
-   "link": "voyager.html",
-   "cta": "Track the goals"
   },
   {
    "date": "2026-12-06",
@@ -59,13 +66,6 @@
    "body": "Partner Nate10250 sits on top of the Christmas 2026 season standings on MDA009's stream. The season runs until 24 December.",
    "link": "voyager.html",
    "cta": "See the standings"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "CMDRSpaceRooster braves the cold in Dune: Awakening",
-   "body": "A five-hour Dune: Awakening stream with drops enabled went out on Saturday morning AEDT.",
-   "link": "https://www.twitch.tv/videos/2949374441",
-   "cta": "Watch the replay"
   },
   {
    "date": "2026-12-05",
@@ -110,25 +110,37 @@
   ],
   "EA Sports FC 27": [
    {
+    "date": "2026-12-04",
+    "source": "EA Sports",
+    "title": "Premier League Barclaysmen campaign arrives in Ultimate Team",
+    "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-barclaysmen"
+   },
+   {
+    "date": "2026-12-03",
+    "source": "EA Sports",
+    "title": "Season 3 detailed: new Heroes, a Season Token Store and Frozen Grounds events",
+    "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-season-3-pl-barclaysmen"
+   },
+   {
     "date": "2026-11-26",
     "source": "EA Sports",
     "title": "Title Update 1.3.0 tunes physical duels, keepers and penalties; adds Loan to Buy",
     "url": "https://www.ea.com/en/games/ea-sports-fc/fc-27/news/fc27-title-update-v1-3-0"
    },
    {
-    "date": "2026-09-14",
+    "date": "2026-11-25",
     "source": "EA Sports",
-    "title": "Launch Update pitch notes: fewer Ultimate Team campaigns and more targeted upgrades",
-    "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/pitch-notes-fc27-launch-update"
-   },
-   {
-    "date": "2026-07-31",
-    "source": "EA Sports",
-    "title": "Career Mode deep dive: a rebuilt Transfer Market and Player Career rivalries",
-    "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/pitch-notes-fc27-career-mode-deep-dive"
+    "title": "Pitch Notes walk through the changes in Title Update 1.3.0",
+    "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/update-v1-3-pitch-notes"
    }
   ],
   "World of Warcraft": [
+   {
+    "date": "2026-12-04",
+    "source": "Warcraft Tavern",
+    "title": "Forever class tuning: Rogue buffs and Hunter nerfs land before raids open",
+    "url": "https://warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7"
+   },
    {
     "date": "2026-12-04",
     "source": "Blizzard",
@@ -152,12 +164,6 @@
     "source": "Blizzard",
     "title": "Burning Crusade Classic Anniversary: Fury of the Sunwell dated for 14 January",
     "url": "https://worldofwarcraft.blizzard.com/news/24316572/bcca-fury-of-the-sunwell-arrives-14-january"
-   },
-   {
-    "date": "2026-12-01",
-    "source": "Blizzard",
-    "title": "Turbulent Timeways returns from 2 December to 27 January",
-    "url": "https://worldofwarcraft.blizzard.com/news/24315283/take-a-timely-ride-on-turbulent-timeways-2-december-to-27-january"
    }
   ],
   "Microsoft Flight Simulator": [
@@ -180,16 +186,16 @@
     "url": "https://simulationdaily.com/news/today-in-flight-simulation-news-12-03-2026"
    },
    {
+    "date": "2026-12-03",
+    "source": "Microsoft Flight Simulator",
+    "title": "Carenado CT206 released for the 2020 sim and for PS5 players",
+    "url": "https://www.flightsimulator.com/carenado-ct206-2020-ps5/"
+   },
+   {
     "date": "2026-11-19",
     "source": "Flightsim.to",
     "title": "Developer livestream: World Update 24 heads to South Africa, 2027 roadmap revealed",
     "url": "https://flightsim.to/news/822/msfs-developer-livestream-world-update-24-heads-to-south-africa-2027-roadmap-revealed"
-   },
-   {
-    "date": "2026-11-19",
-    "source": "Simulation Daily",
-    "title": "Livery Update 01 slips to next year, likely alongside Sim Update 8",
-    "url": "https://simulationdaily.com/news/microsoft-flight-simulator-2024-roadmap-2027/"
    }
   ],
   "GTA VI": [
@@ -221,6 +227,12 @@
   "Warframe": [
    {
     "date": "2026-12-04",
+    "source": "Warframe",
+    "title": "Official merch store opens its Winter Sale",
+    "url": "https://www.warframe.com/en/news/merch-winter-sale-2026"
+   },
+   {
+    "date": "2026-12-04",
     "source": "Into Indie Games",
     "title": "December freebies: Tennobaum, a free Caliban and Twitch Drops before Tau on 9 December",
     "url": "https://intoindiegames.com/features/warframe-all-free-rewards-in-december-2026-including-tennobaum-free-caliban-and-twitch-drops/"
@@ -246,6 +258,12 @@
   ],
   "Rainbow Six Siege": [
    {
+    "date": "2026-12-04",
+    "source": "Ubisoft",
+    "title": "Dev blog explains the split into Ranked Solo/Duo and Ranked Flex",
+    "url": "https://www.ubisoft.com/en-au/game/rainbow-six/siege/news-updates/374ks7gA7HjpWypiMzxzWp/dev-blog-ranked-soloduo-and-ranked-flex"
+   },
+   {
     "date": "2026-12-03",
     "source": "The Loadout",
     "title": "Doc rework replaces the Stim Pistol with a remote-healing E-HEAL Monitor",
@@ -262,6 +280,12 @@
     "source": "esports.gg",
     "title": "Vital Signal guide: Bank update, Solo/Duo and Flex ranked, DOOM collaboration",
     "url": "https://esports.gg/guides/rainbow-six-siege/r6-y11s4-vital-signal-overview/"
+   },
+   {
+    "date": "2026-11-30",
+    "source": "Ubisoft",
+    "title": "New Twitch Drop announced for Operation Vital Signal",
+    "url": "https://www.ubisoft.com/en-au/game/rainbow-six/siege/news-updates/3p75i2FfgDEl3nocCUe8kU/new-twitch-drop-for-operation-vital-signal"
    }
   ]
  },
@@ -294,7 +318,7 @@
   {
    "date": "2026-12-12",
    "title": "Drake Marauder LTI giveaway closes",
-   "note": "10 pm AEDT; enter with !entergiveaway"
+   "note": "Due 10 pm AEDT; check the Voyager page for status"
   },
   {
    "date": "2026-12-18",
@@ -320,25 +344,25 @@
  "partners": {
   "MDA009": {
    "lastStream": "2026-12-07",
-   "followers": 2941,
-   "playing": "",
-   "note": "Live on Sunday 6 December from about 6:50 pm AEDT until after midnight, based on Voyager activity; game and replay not yet confirmed.",
-   "length": "",
-   "title": "",
-   "vod": ""
+   "followers": 2939,
+   "playing": "GTA VI",
+   "note": "Streamed GTA VI with Twitch Drops enabled from 7:19 pm AEDT on Sunday 6 December until about 12:39 am Monday.",
+   "length": "5 h 19 min",
+   "title": "DROPS | GTA VI | 60FPS | DLSS 5 | THE UNPROFESSIONALS",
+   "vod": "https://www.twitch.tv/videos/2950854280"
   },
   "BigBossRobinson": {
-   "lastStream": "2026-12-06",
-   "followers": 1229,
-   "playing": "Zelda: Ocarina of Time",
-   "note": "Part two of a first playthrough of Ocarina of Time, live from 11:37 pm AEDT Saturday until about 4:45 am Sunday.",
-   "length": "5 h 7 min",
-   "title": "PART 2 | FIRST TIME PLAYING ZELDA | OCARINA OF TIME",
-   "vod": "https://www.twitch.tv/videos/2949842499"
+   "lastStream": "2026-12-07",
+   "followers": 1232,
+   "playing": "EA Sports FC 27",
+   "note": "Super Sunday Pro Clubs session in EA Sports FC 27, live from 10:58 pm AEDT Sunday until about 2:02 am Monday.",
+   "length": "3 h 4 min",
+   "title": "SUPER SUNDAY | PRO CLUBS | DIAMOND DOGS",
+   "vod": "https://www.twitch.tv/videos/2950957537"
   },
   "CMDRSpaceRooster": {
    "lastStream": "2026-12-05",
-   "followers": null,
+   "followers": 1243,
    "playing": "Dune: Awakening",
    "note": "Streamed Dune: Awakening with drops enabled on Saturday from 10:47 am AEDT.",
    "length": "5 h 3 min",
@@ -347,7 +371,7 @@
   },
   "pogsone": {
    "lastStream": "2026-12-06",
-   "followers": null,
+   "followers": 677,
    "playing": "Zelda: Ocarina of Time",
    "note": "Live on Sunday 6 December from about 7 am AEDT, playing Ocarina of Time for more than six hours.",
    "length": "",
@@ -356,7 +380,7 @@
   },
   "OfficialWildSasquatch": {
    "lastStream": null,
-   "followers": null,
+   "followers": 199,
    "playing": "",
    "note": "",
    "length": "",
@@ -365,9 +389,9 @@
   },
   "CorsairChef": {
    "lastStream": "2026-10-23",
-   "followers": 998,
+   "followers": 1001,
    "playing": "American Truck Simulator",
-   "note": "Most recent saved broadcast is an Unprofessionals convoy race day in American Truck Simulator. Second on the all-time Voyager points leaderboard.",
+   "note": "Most recent saved broadcast is an Unprofessionals convoy race day in American Truck Simulator. Now past 1,000 Twitch followers.",
    "length": "3 h 53 min",
    "title": "Race Day! Unprofessionals Pacific Coast Pole Position!",
    "vod": "https://www.twitch.tv/videos/2907760596"
@@ -424,10 +448,18 @@
   {
    "name": "MDA009",
    "date": "2026-12-07",
-   "game": "",
-   "length": "",
-   "title": "",
-   "vod": ""
+   "game": "GTA VI",
+   "length": "5 h 19 min",
+   "title": "DROPS | GTA VI | 60FPS | DLSS 5 | THE UNPROFESSIONALS",
+   "vod": "https://www.twitch.tv/videos/2950854280"
+  },
+  {
+   "name": "BigBossRobinson",
+   "date": "2026-12-07",
+   "game": "EA Sports FC 27",
+   "length": "3 h 4 min",
+   "title": "SUPER SUNDAY | PRO CLUBS | DIAMOND DOGS",
+   "vod": "https://www.twitch.tv/videos/2950957537"
   },
   {
    "name": "MDA009",
