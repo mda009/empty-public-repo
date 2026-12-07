@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "date": "2026-12-07",
- "generatedAt": "2026-12-07T03:01:23Z",
+ "generatedAt": "2026-12-07T06:26:09Z",
  "headline": "MDA009 and BigBossRobinson both streamed late on Sunday, and CorsairChef has passed 1,000 followers.",
  "news": [
   {
@@ -415,35 +415,6 @@
    "vod": ""
   }
  },
- "pogcast": {
-  "episodes": [
-   {
-    "n": 4,
-    "date": "2026-04-05",
-    "length": "3 h 27 min",
-    "id": "PMA-aQCD_pI",
-    "note": "Birthday stream"
-   },
-   {
-    "n": 3,
-    "date": "2026-03-08",
-    "length": "3 h 56 min",
-    "id": "jyD3urNQAOM"
-   },
-   {
-    "n": 2,
-    "date": "2026-02-22",
-    "length": "3 h 34 min",
-    "id": "dTtvi09ThCo"
-   },
-   {
-    "n": 1,
-    "date": "2026-02-08",
-    "length": "3 h 34 min",
-    "id": "VAf-7UdQZtk"
-   }
-  ]
- },
  "streams": [
   {
    "name": "MDA009",
@@ -501,5 +472,34 @@
    "title": "Race Day! Unprofessionals Pacific Coast Pole Position!",
    "vod": "https://www.twitch.tv/videos/2907760596"
   }
- ]
+ ],
+ "pogcast": {
+  "episodes": [
+   {
+    "n": 4,
+    "date": "2026-04-05",
+    "length": "3 h 27 min",
+    "id": "PMA-aQCD_pI",
+    "note": "Birthday stream"
+   },
+   {
+    "n": 3,
+    "date": "2026-03-08",
+    "length": "3 h 56 min",
+    "id": "jyD3urNQAOM"
+   },
+   {
+    "n": 2,
+    "date": "2026-02-22",
+    "length": "3 h 34 min",
+    "id": "dTtvi09ThCo"
+   },
+   {
+    "n": 1,
+    "date": "2026-02-08",
+    "length": "3 h 34 min",
+    "id": "VAf-7UdQZtk"
+   }
+  ]
+ }
 }
