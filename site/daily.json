@@ -1,9 +1,16 @@
 {
  "schema": 1,
  "date": "2026-12-08",
- "generatedAt": "2026-12-07T18:41:06Z",
- "headline": "A quiet Monday for the crew, with Warframe: Tau and WoW Forever raids arriving this week.",
+ "generatedAt": "2026-12-07T21:48:11Z",
+ "headline": "BigBossRobinson is live with Ready or Not this Tuesday morning, a change from the usual football.",
  "news": [
+  {
+   "date": "2026-12-08",
+   "title": "BigBossRobinson goes live with Ready or Not",
+   "body": "BigBossRobinson started a Ready or Not stream at about 6:00 am AEDT on Tuesday and was still live nearly three hours in.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
   {
    "date": "2026-12-07",
    "title": "MDA009 plays GTA VI late into Sunday night",
@@ -66,13 +73,6 @@
    "body": "Partner Nate10250 sits on top of the Christmas 2026 season standings on MDA009's stream. The season runs until 24 December.",
    "link": "voyager.html",
    "cta": "See the standings"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "CorsairChef and BunnieBurrow join the crew pages",
-   "body": "Two more Unprofessionals streamers now have their own cards, logos and channel links on the site.",
-   "link": "crew.html",
-   "cta": "Meet the crew"
   }
  ],
  "gameNews": {
@@ -352,13 +352,13 @@
    "vod": "https://www.twitch.tv/videos/2950854280"
   },
   "BigBossRobinson": {
-   "lastStream": "2026-12-07",
+   "lastStream": "2026-12-08",
    "followers": 1232,
-   "playing": "EA Sports FC 27",
-   "note": "Super Sunday Pro Clubs session in EA Sports FC 27, live from 10:58 pm AEDT Sunday until about 2:02 am Monday.",
-   "length": "3 h 4 min",
-   "title": "SUPER SUNDAY | PRO CLUBS | DIAMOND DOGS",
-   "vod": "https://www.twitch.tv/videos/2950957537"
+   "playing": "Ready or Not",
+   "note": "Went live with Ready or Not at about 6:00 am AEDT on Tuesday 8 December and was still streaming close to three hours later.",
+   "length": "",
+   "title": "",
+   "vod": ""
   },
   "CMDRSpaceRooster": {
    "lastStream": "2026-12-05",
@@ -416,6 +416,14 @@
   }
  },
  "streams": [
+  {
+   "name": "BigBossRobinson",
+   "date": "2026-12-08",
+   "game": "Ready or Not",
+   "length": "",
+   "title": "",
+   "vod": ""
+  },
   {
    "name": "MDA009",
    "date": "2026-12-07",
