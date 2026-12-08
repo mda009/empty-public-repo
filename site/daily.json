@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "date": "2026-12-08",
- "generatedAt": "2026-12-08T12:34:54Z",
- "headline": "BigBossRobinson took on Ready or Not on Tuesday morning, a change from the usual football.",
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-08T18:30:23Z",
+ "headline": "Launch day for Warframe: Tau and the Forever raids, with Luminalia Twitch Drops starting tomorrow.",
  "news": [
   {
    "date": "2026-12-08",
@@ -91,15 +91,15 @@
    },
    {
     "date": "2026-12-05",
+    "source": "NoobFeed",
+    "title": "Alpha 5.0 brings two crafting vehicles, the Greycat MFC and Anvil Auxilia",
+    "url": "https://www.noobfeed.com/news/star-citizen-alpha-5-0-new-vehicles"
+   },
+   {
+    "date": "2026-12-05",
     "source": "Massively Overpowered",
     "title": "Alpha 5.0 previews cover FPS enemy AI, ground vehicles and ship interfaces",
     "url": "https://massivelyop.com/2026/12/05/star-citizen-discusses-alpha-5-0s-updates-to-fps-ai-ground-vehicles-and-ship-interfaces/"
-   },
-   {
-    "date": "2026-12-04",
-    "source": "Roberts Space Industries",
-    "title": "Behind the Ships looks at ground vehicles coming in Alpha 5.0",
-    "url": "https://robertsspaceindustries.com/comm-link/transmission/21478-Behind-The-Ships"
    },
    {
     "date": "2026-12-03",
@@ -155,9 +155,9 @@
    },
    {
     "date": "2026-12-04",
-    "source": "Blizzard",
-    "title": "WoW Weekly rounds up Echoes of the Worldcore, Talebound and the Forever podcast",
-    "url": "https://worldofwarcraft.blizzard.com/news/24316574/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow-weekly"
+    "source": "Massively Overpowered",
+    "title": "Forever endgame opens with Barrow Deeps, Hyjal Summit and Onyxia's Lair",
+    "url": "https://massivelyop.com/2026/12/04/wow-forever-prepares-to-open-up-its-endgame-next-week-with-three-challenging-raids/"
    },
    {
     "date": "2026-12-03",
@@ -206,6 +206,18 @@
   ],
   "GTA VI": [
    {
+    "date": "2026-12-08",
+    "source": "Tech Times",
+    "title": "Update 1.003.001 repairs three blocked missions on PS5 and Xbox Series consoles",
+    "url": "https://www.techtimes.com/articles/332363/20261208/gta-6-update-fixes-three-missions-while-outfit-weather-bugs-go-unlisted.htm"
+   },
+   {
+    "date": "2026-12-08",
+    "source": "Screen Rant",
+    "title": "Latest console patch improves autosaves and fixes pop-in and invisible characters",
+    "url": "https://screenrant.com/gta-6-update-december-8-2026"
+   },
+   {
     "date": "2026-12-06",
     "source": "Rockstar Intel",
     "title": "Players spot a possible Liberty City hint inside GTA VI",
@@ -222,18 +234,6 @@
     "source": "Rockstar Intel",
     "title": "Rockstar lodges early GTA VI builds and design papers with France's national library",
     "url": "https://rockstarintel.com/rockstar-puts-gta-vi-early-builds-and-design-documents-in-library/"
-   },
-   {
-    "date": "2026-12-03",
-    "source": "tbreak",
-    "title": "Patch tracker: update 1.003.000 fixes stuck missions, crashes and audio faults",
-    "url": "https://tbreak.com/gta-6-update/"
-   },
-   {
-    "date": "2026-12-03",
-    "source": "VGC",
-    "title": "GTA 6 tops Japan's physical charts for a second week",
-    "url": "https://www.videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart/"
    }
   ],
   "Warframe": [
@@ -303,19 +303,14 @@
  },
  "events": [
   {
-   "date": "2026-12-08",
-   "title": "Embraer Praetor 600 lands in Flight Simulator 2024",
-   "note": "Reported date; in-sim Marketplace, all platforms"
-  },
-  {
    "date": "2026-12-09",
    "title": "World of Warcraft: Forever raids go live",
-   "note": "Per Blizzard's announcement"
+   "note": "Today: Barrow Deeps, Hyjal Summit and Onyxia's Lair"
   },
   {
    "date": "2026-12-09",
    "title": "Warframe: Tau update launches",
-   "note": "US date; all platforms"
+   "note": "Today (US date); free on all platforms"
   },
   {
    "date": "2026-12-10",
