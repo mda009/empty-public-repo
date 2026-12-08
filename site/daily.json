@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T00:40:00Z",
+ "generatedAt": "2026-12-08T06:30:31Z",
  "headline": "BigBossRobinson took on Ready or Not on Tuesday morning, a change from the usual football.",
  "news": [
   {
@@ -168,6 +168,12 @@
   ],
   "Microsoft Flight Simulator": [
    {
+    "date": "2026-12-06",
+    "source": "FSElite",
+    "title": "New Working Title trailer shows off the Praetor 600 before its 8 December launch",
+    "url": "https://fselite.net/content/new-working-title-praetor-600-video-available-now/"
+   },
+   {
     "date": "2026-12-04",
     "source": "MSFS Addons",
     "title": "Microsoft teaser points to an 8 December launch for the Praetor 600",
@@ -190,15 +196,27 @@
     "source": "Microsoft Flight Simulator",
     "title": "Carenado CT206 released for the 2020 sim and for PS5 players",
     "url": "https://www.flightsimulator.com/carenado-ct206-2020-ps5/"
-   },
-   {
-    "date": "2026-11-19",
-    "source": "Flightsim.to",
-    "title": "Developer livestream: World Update 24 heads to South Africa, 2027 roadmap revealed",
-    "url": "https://flightsim.to/news/822/msfs-developer-livestream-world-update-24-heads-to-south-africa-2027-roadmap-revealed"
    }
   ],
   "GTA VI": [
+   {
+    "date": "2026-12-06",
+    "source": "Rockstar Intel",
+    "title": "Players spot a possible Liberty City hint inside GTA VI",
+    "url": "https://rockstarintel.com/first-potential-gta-7-liberty-city-hint-found-in-gta-vi/"
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Rockstar Intel",
+    "title": "Take-Two legal filing refers to a PC version of GTA VI",
+    "url": "https://rockstarintel.com/gta-vi-pc-port-mentioned-by-take-two-in-legal-filing/"
+   },
+   {
+    "date": "2026-12-04",
+    "source": "Rockstar Intel",
+    "title": "Rockstar lodges early GTA VI builds and design papers with France's national library",
+    "url": "https://rockstarintel.com/rockstar-puts-gta-vi-early-builds-and-design-documents-in-library/"
+   },
    {
     "date": "2026-12-03",
     "source": "tbreak",
@@ -210,18 +228,6 @@
     "source": "VGC",
     "title": "GTA 6 tops Japan's physical charts for a second week",
     "url": "https://www.videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart/"
-   },
-   {
-    "date": "2026-12-03",
-    "source": "Streams Charts",
-    "title": "Streaming GTA VI: how to mute licensed songs and avoid DMCA trouble",
-    "url": "https://streamscharts.com/news/how-mute-licensed-music-gta-6-avoid-dmca-trouble"
-   },
-   {
-    "date": "2026-12-01",
-    "source": "Streams Charts",
-    "title": "GTA VI overtakes Just Chatting as Twitch's most-watched category in November",
-    "url": "https://streamscharts.com/news/twitch-november-2026-results"
    }
   ],
   "Warframe": [
@@ -282,10 +288,10 @@
     "url": "https://esports.gg/guides/rainbow-six-siege/r6-y11s4-vital-signal-overview/"
    },
    {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "source": "Ubisoft",
-    "title": "New Twitch Drop announced for Operation Vital Signal",
-    "url": "https://www.ubisoft.com/en-au/game/rainbow-six/siege/news-updates/3p75i2FfgDEl3nocCUe8kU/new-twitch-drop-for-operation-vital-signal"
+    "title": "Y11S4 patch notes addendum covers Alpha Pack progression and Winter Daily Rewards",
+    "url": "https://www.ubisoft.com/en-ca/game/rainbow-six/siege/news-updates/4PteOtn82gTSOQKGvlvaTR/y11s4-patch-notes-addendum"
    }
   ]
  },
