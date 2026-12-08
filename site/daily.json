@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2026-12-08",
- "generatedAt": "2026-12-07T21:48:11Z",
- "headline": "BigBossRobinson is live with Ready or Not this Tuesday morning, a change from the usual football.",
+ "generatedAt": "2026-12-08T00:40:00Z",
+ "headline": "BigBossRobinson took on Ready or Not on Tuesday morning, a change from the usual football.",
  "news": [
   {
    "date": "2026-12-08",
@@ -78,16 +78,22 @@
  "gameNews": {
   "Star Citizen": [
    {
-    "date": "2026-12-04",
+    "date": "2026-12-08",
     "source": "Roberts Space Industries",
-    "title": "Behind the Ships looks at ground vehicles coming in Alpha 5.0",
-    "url": "https://robertsspaceindustries.com/comm-link/transmission/21478-Behind-The-Ships"
+    "title": "This Week in Star Citizen sets out the week of 7 December",
+    "url": "https://robertsspaceindustries.com/comm-link/transmission/21481-This-Week-In-Star-Citizen"
+   },
+   {
+    "date": "2026-12-08",
+    "source": "Roberts Space Industries",
+    "title": "Fresh Alpha 5.0 PTU build opens to all waves; Live remains on 4.10.3",
+    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-8"
    },
    {
     "date": "2026-12-04",
     "source": "Roberts Space Industries",
-    "title": "Another Alpha 5.0 PTU build reaches all waves while Live stays on 4.10.3",
-    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-16"
+    "title": "Behind the Ships looks at ground vehicles coming in Alpha 5.0",
+    "url": "https://robertsspaceindustries.com/comm-link/transmission/21478-Behind-The-Ships"
    },
    {
     "date": "2026-12-03",
@@ -100,12 +106,6 @@
     "source": "Roberts Space Industries",
     "title": "Roadmap Roundup explains the latest public roadmap changes",
     "url": "https://robertsspaceindustries.com/comm-link/transmission/21469-Roadmap-Roundup-December-2-2026"
-   },
-   {
-    "date": "2026-11-30",
-    "source": "Roberts Space Industries",
-    "title": "This Week in Star Citizen: Alpha 5.0 Patch Watch and roadmap update",
-    "url": "https://robertsspaceindustries.com/comm-link/transmission/21467-This-Week-In-Star-Citizen"
    }
   ],
   "EA Sports FC 27": [
