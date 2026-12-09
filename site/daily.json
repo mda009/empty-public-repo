@@ -1,13 +1,20 @@
 {
  "schema": 1,
  "date": "2026-12-09",
- "generatedAt": "2026-12-09T06:30:08Z",
- "headline": "Three days left to enter the Drake Marauder LTI giveaway, which closes Saturday at 10 pm AEDT.",
+ "generatedAt": "2026-12-09T12:35:47Z",
+ "headline": "MDA009 is live tonight, and the crew has already beaten the Dreadnought twice.",
  "news": [
   {
    "date": "2026-12-09",
+   "title": "MDA009 goes live on Wednesday night",
+   "body": "MDA009 started streaming at about 7:40 pm AEDT on Wednesday and was still live close to four hours later. Chat fought the Dreadnought three times and won twice.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
+  {
+   "date": "2026-12-09",
    "title": "Three days left in the Marauder LTI giveaway",
-   "body": "The Drake Marauder LTI Game Package draw closes at 10 pm AEDT on Saturday 12 December. On Wednesday afternoon it stood at 212 entrants holding 34,214 tickets.",
+   "body": "The Drake Marauder LTI Game Package draw closes at 10 pm AEDT on Saturday 12 December. Late on Wednesday it stood at 220 entrants holding 36,710 tickets.",
    "link": "voyager.html",
    "cta": "Check the giveaway"
   },
@@ -51,13 +58,6 @@
    "title": "MDA009 plays GTA VI for eight hours overnight",
    "body": "Saturday's stream started at 7:48 pm AEDT and ran for 8 hours 12 minutes of GTA VI with Twitch Drops switched on. The replay is on Twitch.",
    "link": "https://www.twitch.tv/videos/2949730978",
-   "cta": "Watch the replay"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "BigBossRobinson continues a first run of Ocarina of Time",
-   "body": "Part two of the first-time Zelda playthrough went live late Saturday AEDT and lasted just over five hours.",
-   "link": "https://www.twitch.tv/videos/2949842499",
    "cta": "Watch the replay"
   },
   {
@@ -186,22 +186,22 @@
     "url": "https://fselite.net/content/working-title-praetor-600-available-msfs-2024"
    },
    {
+    "date": "2026-12-08",
+    "source": "FSElite",
+    "title": "Sim Update 17 is out for the 2020 edition of the sim",
+    "url": "https://fselite.net/content/sim-update-17-for-msfs-2020-available-now/"
+   },
+   {
+    "date": "2026-12-08",
+    "source": "FSElite",
+    "title": "Mouse and keyboard support comes to the sim on Xbox Cloud Gaming",
+    "url": "https://fselite.net/content/microsoft-mouse-keyboard-msfs-on-xbox-cloud/"
+   },
+   {
     "date": "2026-12-06",
     "source": "FSElite",
     "title": "New Working Title trailer shows off the Praetor 600 before its 8 December launch",
     "url": "https://fselite.net/content/new-working-title-praetor-600-video-available-now/"
-   },
-   {
-    "date": "2026-12-05",
-    "source": "Flightsim.to",
-    "title": "Weekly roundup: Dubai Al Maktoum scenery out, Praetor 600 due, A2A roadmap revised",
-    "url": "https://flightsim.to/news/835/weekly-roundup-dubai-al-maktoum-released-praetor-600-due-on-8-december-and-a-revised-a2a-roadmap"
-   },
-   {
-    "date": "2026-12-03",
-    "source": "Microsoft Flight Simulator",
-    "title": "Weekly Briefing: Praetor 600 due soon, City Update 16 Italy out now",
-    "url": "https://www.flightsimulator.com/december-3-2026-weekly-briefing/"
    }
   ],
   "GTA VI": [
@@ -224,16 +224,16 @@
     "url": "https://screenrant.com/gta-6-update-december-8-2026"
    },
    {
+    "date": "2026-12-08",
+    "source": "Rockstar Intel",
+    "title": "A hovering pigeon near a radio tower can reportedly crash the game",
+    "url": "https://rockstarintel.com/gta-vi-has-a-bird-that-can-crash-the-entire-game/"
+   },
+   {
     "date": "2026-12-06",
     "source": "Rockstar Intel",
     "title": "Players spot a possible Liberty City hint inside GTA VI",
     "url": "https://rockstarintel.com/first-potential-gta-7-liberty-city-hint-found-in-gta-vi/"
-   },
-   {
-    "date": "2026-12-04",
-    "source": "Rockstar Intel",
-    "title": "Take-Two legal filing refers to a PC version of GTA VI",
-    "url": "https://rockstarintel.com/gta-vi-pc-port-mentioned-by-take-two-in-legal-filing/"
    }
   ],
   "Warframe": [
@@ -333,9 +333,14 @@
    "note": "Due 10 pm AEDT; check the Voyager page for status"
   },
   {
-   "date": "2026-12-18",
-   "title": "Warframe Caliban Alerts end",
-   "note": "Four in-game Alerts from 11 December"
+   "date": "2026-12-14",
+   "title": "BeyondATC leaves early access",
+   "note": "Flight sim ATC add-on; date reported by FSElite"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Voyager weekly missions reset",
+   "note": "Midnight AEDT; finish this week's missions on MDA009's stream first"
   },
   {
    "date": "2026-12-22",
@@ -346,22 +351,17 @@
    "date": "2026-12-24",
    "title": "Voyager Christmas 2026 season ends",
    "note": "11 pm AEDT on MDA009's stream"
-  },
-  {
-   "date": "2027-01-02",
-   "title": "Luminalia Twitch Drops end",
-   "note": "Last day to earn the sweaters"
   }
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-07",
+   "lastStream": "2026-12-09",
    "followers": 2939,
-   "playing": "GTA VI",
-   "note": "Streamed GTA VI with Twitch Drops enabled from 7:19 pm AEDT on Sunday 6 December until about 12:39 am Monday.",
-   "length": "5 h 19 min",
-   "title": "DROPS | GTA VI | 60FPS | DLSS 5 | THE UNPROFESSIONALS",
-   "vod": "https://www.twitch.tv/videos/2950854280"
+   "playing": "",
+   "note": "Went live at about 7:40 pm AEDT on Wednesday 9 December and was still streaming at 11:29 pm.",
+   "length": "",
+   "title": "",
+   "vod": ""
   },
   "BigBossRobinson": {
    "lastStream": "2026-12-08",
@@ -428,6 +428,14 @@
   }
  },
  "streams": [
+  {
+   "name": "MDA009",
+   "date": "2026-12-09",
+   "game": "",
+   "length": "",
+   "title": "",
+   "vod": ""
+  },
   {
    "name": "BigBossRobinson",
    "date": "2026-12-08",
