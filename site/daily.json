@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "date": "2026-12-09",
- "generatedAt": "2026-12-09T12:35:47Z",
- "headline": "MDA009 is live tonight, and the crew has already beaten the Dreadnought twice.",
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-09T18:30:43Z",
+ "headline": "MDA009's Wednesday stream ran past midnight with four Dreadnought fights and two wins.",
  "news": [
   {
    "date": "2026-12-09",
-   "title": "MDA009 goes live on Wednesday night",
-   "body": "MDA009 started streaming at about 7:40 pm AEDT on Wednesday and was still live close to four hours later. Chat fought the Dreadnought three times and won twice.",
+   "title": "MDA009 streams past midnight on Wednesday",
+   "body": "MDA009 went live at about 7:40 pm AEDT on Wednesday and kept going past midnight. Chat fought the Dreadnought four times and won twice; the stream was off air by 2 am Thursday.",
    "link": "watch.html",
    "cta": "See who is live"
   },
   {
    "date": "2026-12-09",
-   "title": "Three days left in the Marauder LTI giveaway",
-   "body": "The Drake Marauder LTI Game Package draw closes at 10 pm AEDT on Saturday 12 December. Late on Wednesday it stood at 220 entrants holding 36,710 tickets.",
+   "title": "Two days left in the Marauder LTI giveaway",
+   "body": "The Drake Marauder LTI Game Package draw is due to close at 10 pm AEDT on Saturday 12 December. Late on Wednesday it stood at 220 entrants holding 36,710 tickets; check the Voyager page for its current status.",
    "link": "voyager.html",
    "cta": "Check the giveaway"
   },
@@ -110,6 +110,12 @@
   ],
   "EA Sports FC 27": [
    {
+    "date": "2026-12-09",
+    "source": "FIFPlay",
+    "title": "Team of the Week 13 is out, led by 90-rated Bruno Fernandes and Nuno Mendes",
+    "url": "https://www.fifplay.com/fc-27-totw-13/"
+   },
+   {
     "date": "2026-12-08",
     "source": "Athlon Sports",
     "title": "FC 27 joins Xbox Free Play Days from 10 to 13 December",
@@ -132,12 +138,6 @@
     "source": "EA Sports",
     "title": "Season 3 detailed: new Heroes, a Season Token Store and Frozen Grounds events",
     "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-season-3-pl-barclaysmen"
-   },
-   {
-    "date": "2026-11-26",
-    "source": "EA Sports",
-    "title": "Title Update 1.3.0 tunes physical duels, keepers and penalties; adds Loan to Buy",
-    "url": "https://www.ea.com/en/games/ea-sports-fc/fc-27/news/fc27-title-update-v1-3-0"
    }
   ],
   "World of Warcraft": [
@@ -198,10 +198,10 @@
     "url": "https://fselite.net/content/microsoft-mouse-keyboard-msfs-on-xbox-cloud/"
    },
    {
-    "date": "2026-12-06",
+    "date": "2026-12-08",
     "source": "FSElite",
-    "title": "New Working Title trailer shows off the Praetor 600 before its 8 December launch",
-    "url": "https://fselite.net/content/new-working-title-praetor-600-video-available-now/"
+    "title": "efbX flight bag opens Priority Access on 11 December, focused on the 2024 sim",
+    "url": "https://fselite.net/content/efbx-priority-access-launches-on-friday-11-december/"
    }
   ],
   "GTA VI": [
@@ -238,6 +238,12 @@
   ],
   "Warframe": [
    {
+    "date": "2026-12-09",
+    "source": "Games Press",
+    "title": "Tau update is out free on all platforms with Brysko and two new modes",
+    "url": "https://www.gamespress.com/en-US/Warframe-Tau-is-Now-Available-for-Free-on-All-Platforms"
+   },
+   {
     "date": "2026-12-07",
     "source": "Into Indie Games",
     "title": "Weekly reset guide: what to save for Tau and Kullervo Prime on 9 December",
@@ -260,12 +266,6 @@
     "source": "Warframe",
     "title": "Tennobaum 2026 gifting season begins",
     "url": "https://warframe.com/tennobaum"
-   },
-   {
-    "date": "2026-11-27",
-    "source": "Warframe",
-    "title": "Watch The Game Awards on Twitch to earn Caliban and a Warframe Slot",
-    "url": "https://www.warframe.com/en/news/warframe-at-the-game-awards-2026"
    }
   ],
   "Rainbow Six Siege": [
@@ -303,19 +303,9 @@
  },
  "events": [
   {
-   "date": "2026-12-09",
-   "title": "World of Warcraft: Forever raids go live",
-   "note": "Today: Barrow Deeps, Hyjal Summit and Onyxia's Lair"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Warframe: Tau update launches",
-   "note": "Due today (US date); free on all platforms"
-  },
-  {
    "date": "2026-12-10",
    "title": "Star Citizen Luminalia Twitch Drops begin",
-   "note": "Watch eligible streams for 2 and 4 hours"
+   "note": "Starts today; watch eligible streams for 2 and 4 hours"
   },
   {
    "date": "2026-12-10",
@@ -325,7 +315,12 @@
   {
    "date": "2026-12-11",
    "title": "The Game Awards 2026",
-   "note": "Live from 11:30 am AEDT; Warframe Caliban drop on Twitch"
+   "note": "Live from 11:30 am AEDT; Warframe Caliban drop and a new Digital Extremes trailer"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "efbX flight bag Priority Access opens",
+   "note": "For Microsoft Flight Simulator 2024; reported by FSElite"
   },
   {
    "date": "2026-12-12",
@@ -341,6 +336,11 @@
    "date": "2026-12-14",
    "title": "Voyager weekly missions reset",
    "note": "Midnight AEDT; finish this week's missions on MDA009's stream first"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "FC 27 Team of the Week 13 leaves packs",
+   "note": "Available 9 to 16 December, per FIFPlay"
   },
   {
    "date": "2026-12-22",
