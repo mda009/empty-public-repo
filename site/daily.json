@@ -1,9 +1,16 @@
 {
  "schema": 1,
  "date": "2026-12-09",
- "generatedAt": "2026-12-09T00:35:56Z",
- "headline": "Warframe: Tau and the WoW Forever raids are due today, and the Praetor 600 is out.",
+ "generatedAt": "2026-12-09T06:30:08Z",
+ "headline": "Three days left to enter the Drake Marauder LTI giveaway, which closes Saturday at 10 pm AEDT.",
  "news": [
+  {
+   "date": "2026-12-09",
+   "title": "Three days left in the Marauder LTI giveaway",
+   "body": "The Drake Marauder LTI Game Package draw closes at 10 pm AEDT on Saturday 12 December. On Wednesday afternoon it stood at 212 entrants holding 34,214 tickets.",
+   "link": "voyager.html",
+   "cta": "Check the giveaway"
+  },
   {
    "date": "2026-12-08",
    "title": "BigBossRobinson goes live with Ready or Not",
@@ -31,13 +38,6 @@
    "body": "Partner CorsairChef's channel has ticked past the 1,000 follower mark, sitting at 1,001 on Monday.",
    "link": "crew.html",
    "cta": "Meet the crew"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Marauder LTI giveaway passes 34,000 tickets",
-   "body": "Early on Monday the Drake Marauder LTI Game Package draw had 212 entrants holding 34,214 tickets. It is due to close at 10 pm AEDT on Saturday 12 December; check the Voyager page for its current status.",
-   "link": "voyager.html",
-   "cta": "Check the giveaway"
   },
   {
    "date": "2026-12-06",
@@ -86,8 +86,8 @@
    {
     "date": "2026-12-08",
     "source": "Roberts Space Industries",
-    "title": "Fresh Alpha 5.0 PTU build opens to all waves; Live remains on 4.10.3",
-    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-8"
+    "title": "Another Alpha 5.0 PTU build, 13381898, is out for all waves",
+    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-19"
    },
    {
     "date": "2026-12-05",
@@ -116,6 +116,12 @@
     "url": "https://athlonsports.com/sports-video-games/ea-fc-27-free-play-weekend"
    },
    {
+    "date": "2026-12-07",
+    "source": "RealSport101",
+    "title": "Team of the Week 13 predictions tip Bruno Fernandes, Schick and Pavlidis",
+    "url": "https://realsport101.com/article/fc-27-totw-13-predictions-bruno-fernandes-patrik-schick-and-vangelis-pavlidis-headline-standout-contenders"
+   },
+   {
     "date": "2026-12-04",
     "source": "EA Sports",
     "title": "Premier League Barclaysmen campaign arrives in Ultimate Team",
@@ -126,12 +132,6 @@
     "source": "EA Sports",
     "title": "Season 3 detailed: new Heroes, a Season Token Store and Frozen Grounds events",
     "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-season-3-pl-barclaysmen"
-   },
-   {
-    "date": "2026-12-02",
-    "source": "FIFPlay",
-    "title": "Team of the Week 12 led by a 90-rated Raphinha, available until 9 December",
-    "url": "https://www.fifplay.com/fc-27-totw-12/"
    },
    {
     "date": "2026-11-26",
@@ -213,9 +213,9 @@
    },
    {
     "date": "2026-12-08",
-    "source": "Tech Times",
-    "title": "Update 1.003.001 repairs three blocked missions on PS5 and Xbox Series consoles",
-    "url": "https://www.techtimes.com/articles/332363/20261208/gta-6-update-fixes-three-missions-while-outfit-weather-bugs-go-unlisted.htm"
+    "source": "Kotaku",
+    "title": "Roughly 1 GB patch unsticks Fully Catered, Power Play and The Cartel Heist",
+    "url": "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155"
    },
    {
     "date": "2026-12-08",
@@ -310,7 +310,7 @@
   {
    "date": "2026-12-09",
    "title": "Warframe: Tau update launches",
-   "note": "Today (US date); free on all platforms"
+   "note": "Due today (US date); free on all platforms"
   },
   {
    "date": "2026-12-10",
