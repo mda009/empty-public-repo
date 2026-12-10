@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "date": "2026-12-10",
- "generatedAt": "2026-12-10T12:31:16Z",
- "headline": "MDA009's Wednesday Star Citizen stream ran about six and a half hours, with the Dreadnought beaten twice.",
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-10T18:40:51Z",
+ "headline": "The Drake Marauder LTI giveaway closes Saturday night, and The Game Awards air today.",
  "news": [
   {
-   "date": "2026-12-10",
-   "title": "Two days left in the Marauder LTI giveaway",
-   "body": "The Drake Marauder LTI Game Package draw is due to close at 10 pm AEDT on Saturday 12 December. Late on Thursday it stood at 224 entrants holding 38,178 tickets; check the Voyager page for its current status.",
+   "date": "2026-12-11",
+   "title": "Marauder LTI giveaway closes Saturday night",
+   "body": "The Drake Marauder LTI Game Package draw is due to close at 10 pm AEDT on Saturday 12 December. Early on Friday it stood at 224 entrants holding 38,178 tickets; type !entergiveaway on MDA009's stream to join.",
    "link": "voyager.html",
    "cta": "Check the giveaway"
   },
@@ -122,16 +122,16 @@
     "url": "https://www.fifplay.com/fc-27-totw-13/"
    },
    {
+    "date": "2026-12-09",
+    "source": "Xbox Wire",
+    "title": "EA Sports Week on Xbox cuts FC 27 by up to 60% until 6 January",
+    "url": "https://news.xbox.com/en-us/2026/12/09/ea-sports-week/"
+   },
+   {
     "date": "2026-12-08",
     "source": "Athlon Sports",
     "title": "FC 27 joins Xbox Free Play Days from 10 to 13 December",
     "url": "https://athlonsports.com/sports-video-games/ea-fc-27-free-play-weekend"
-   },
-   {
-    "date": "2026-12-07",
-    "source": "RealSport101",
-    "title": "Team of the Week 13 predictions tip Bruno Fernandes, Schick and Pavlidis",
-    "url": "https://realsport101.com/article/fc-27-totw-13-predictions-bruno-fernandes-patrik-schick-and-vangelis-pavlidis-headline-standout-contenders"
    },
    {
     "date": "2026-12-04",
@@ -258,14 +258,14 @@
    {
     "date": "2026-12-09",
     "source": "Warframe",
-    "title": "HyperX headset giveaway opens to mark the Tau launch",
-    "url": "https://www.warframe.com/en/news/warframe-x-hyperx-headset-giveaway-2026"
+    "title": "First Tau hotfix, 45.0.1, tackles quest soft locks, crashes and missing Omnia Fissures",
+    "url": "https://www.warframe.com/en/patch-notes/pc/45-0-1"
    },
    {
-    "date": "2026-12-04",
+    "date": "2026-12-09",
     "source": "Warframe",
-    "title": "Official merch store opens its Winter Sale",
-    "url": "https://www.warframe.com/en/news/merch-winter-sale-2026"
+    "title": "HyperX headset giveaway opens to mark the Tau launch",
+    "url": "https://www.warframe.com/en/news/warframe-x-hyperx-headset-giveaway-2026"
    }
   ],
   "Rainbow Six Siege": [
