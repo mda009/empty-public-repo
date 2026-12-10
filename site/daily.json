@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "date": "2026-12-10",
- "generatedAt": "2026-12-10T06:26:54Z",
- "headline": "Two days left to enter the Marauder LTI giveaway, now at 224 entrants and 38,178 tickets.",
+ "generatedAt": "2026-12-10T12:31:16Z",
+ "headline": "MDA009's Wednesday Star Citizen stream ran about six and a half hours, with the Dreadnought beaten twice.",
  "news": [
   {
    "date": "2026-12-10",
    "title": "Two days left in the Marauder LTI giveaway",
-   "body": "The Drake Marauder LTI Game Package draw is due to close at 10 pm AEDT on Saturday 12 December. On Thursday afternoon it stood at 224 entrants holding 38,178 tickets; check the Voyager page for its current status.",
+   "body": "The Drake Marauder LTI Game Package draw is due to close at 10 pm AEDT on Saturday 12 December. Late on Thursday it stood at 224 entrants holding 38,178 tickets; check the Voyager page for its current status.",
    "link": "voyager.html",
    "cta": "Check the giveaway"
   },
@@ -20,8 +20,8 @@
   },
   {
    "date": "2026-12-09",
-   "title": "MDA009 streams past midnight on Wednesday",
-   "body": "MDA009 went live at about 7:40 pm AEDT on Wednesday and kept going past 1 am Thursday. Chat fought the Dreadnought four times and won twice, with 28 pilots in the last fight.",
+   "title": "MDA009 plays Star Citizen past midnight on Wednesday",
+   "body": "MDA009 went live at about 7:40 pm AEDT on Wednesday and played Star Citizen for roughly 6 hours 25 minutes, wrapping up around 2 am Thursday. Chat fought the Dreadnought four times and won twice.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -78,6 +78,18 @@
  "gameNews": {
   "Star Citizen": [
    {
+    "date": "2026-12-09",
+    "source": "Roberts Space Industries",
+    "title": "Newest Alpha 5.0 PTU build, 13392454, posted for testers",
+    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-9/9293125"
+   },
+   {
+    "date": "2026-12-09",
+    "source": "Elyxir",
+    "title": "Luminalia opens 10 December with 13 days of daily gifts and Twitch Drops",
+    "url": "https://www.elyxir.gg/news/star-citizen/star-citizen-50-ptu-refines-missions-and-nyx-i-as-luminalia-returns"
+   },
+   {
     "date": "2026-12-08",
     "source": "Roberts Space Industries",
     "title": "This Week in Star Citizen sets out the week of 7 December",
@@ -91,24 +103,18 @@
    },
    {
     "date": "2026-12-05",
-    "source": "NoobFeed",
-    "title": "Alpha 5.0 brings two crafting vehicles, the Greycat MFC and Anvil Auxilia",
-    "url": "https://www.noobfeed.com/news/star-citizen-alpha-5-0-new-vehicles"
-   },
-   {
-    "date": "2026-12-05",
     "source": "Massively Overpowered",
     "title": "Alpha 5.0 previews cover FPS enemy AI, ground vehicles and ship interfaces",
     "url": "https://massivelyop.com/2026/12/05/star-citizen-discusses-alpha-5-0s-updates-to-fps-ai-ground-vehicles-and-ship-interfaces/"
-   },
-   {
-    "date": "2026-12-03",
-    "source": "Roberts Space Industries",
-    "title": "Luminalia 2956 Twitch Drops announced for the festive season",
-    "url": "https://robertsspaceindustries.com/comm-link/transmission/21470-Twitch-Drops-Luminalia-2956"
    }
   ],
   "EA Sports FC 27": [
+   {
+    "date": "2026-12-10",
+    "source": "SoccerGaming",
+    "title": "Title Update 1.3.1 targets a Manager Mode national team bug and stability",
+    "url": "https://soccergaming.com/fc-27-v1-3-1-update-fixes-manager-mode-issues/"
+   },
    {
     "date": "2026-12-09",
     "source": "FIFPlay",
@@ -132,15 +138,21 @@
     "source": "EA Sports",
     "title": "Premier League Barclaysmen campaign arrives in Ultimate Team",
     "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-barclaysmen"
-   },
-   {
-    "date": "2026-12-03",
-    "source": "EA Sports",
-    "title": "Season 3 detailed: new Heroes, a Season Token Store and Frozen Grounds events",
-    "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-season-3-pl-barclaysmen"
    }
   ],
   "World of Warcraft": [
+   {
+    "date": "2026-12-09",
+    "source": "Blizzard",
+    "title": "Hotfixes for 9 December cover Midnight, Classic and Hardcore",
+    "url": "https://worldofwarcraft.blizzard.com/news/24315749/hotfixes-december-9-2026"
+   },
+   {
+    "date": "2026-12-09",
+    "source": "Blizzard",
+    "title": "Forever gets its own round of 9 December bug fixes",
+    "url": "https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-december-9-2026"
+   },
    {
     "date": "2026-12-09",
     "source": "Blizzard",
@@ -148,31 +160,31 @@
     "url": "https://worldofwarcraft.blizzard.com/en-us/news/24320506"
    },
    {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "source": "Blizzard",
-    "title": "Hotfixes for 7 December cover Hunter pet slots, Vantus Runes and a raid mechanic",
-    "url": "https://news.blizzard.com/en-us/article/24315749/hotfixes-december-7-2026"
+    "title": "Celebration Bundle marks Battle.net's 30th anniversary with seven in-game items",
+    "url": "https://worldofwarcraft.blizzard.com/news/24319209/get-the-world-of-warcraft-celebration-bundle"
    },
    {
-    "date": "2026-12-07",
-    "source": "Wowhead",
-    "title": "Forever hotfixes retune five classes using level-60 data before raids open",
-    "url": "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-7-2026-world-of-warcraft-blizzard-news-24315281"
-   },
-   {
-    "date": "2026-12-04",
-    "source": "Warcraft Tavern",
-    "title": "Forever class tuning: Rogue buffs and Hunter nerfs land before raids open",
-    "url": "https://warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7"
-   },
-   {
-    "date": "2026-12-04",
-    "source": "Massively Overpowered",
-    "title": "Forever endgame opens with Barrow Deeps, Hyjal Summit and Onyxia's Lair",
-    "url": "https://massivelyop.com/2026/12/04/wow-forever-prepares-to-open-up-its-endgame-next-week-with-three-challenging-raids/"
+    "date": "2026-12-08",
+    "source": "Blizzard",
+    "title": "Astalor's Challenge joins Midnight Season 3 Delves on the test realm",
+    "url": "https://worldofwarcraft.blizzard.com/news/24316737/take-up-astalors-challenge-in-midnight-season-3-delves"
    }
   ],
   "Microsoft Flight Simulator": [
+   {
+    "date": "2026-12-09",
+    "source": "FSElite",
+    "title": "Flightbeam and JetStream Designs release Phoenix Sky Harbor for the 2024 sim",
+    "url": "https://fselite.net/content/flightbeam-and-jetstream-designs-release-phoenix-sky-harbor-for-msfs-2024/"
+   },
+   {
+    "date": "2026-12-09",
+    "source": "FSElite",
+    "title": "Seronix Simulations launches AviaPAX, a passenger and pilot simulation add-on",
+    "url": "https://fselite.net/content/seronix-simulations-aviapax-out-now-for-msfs/"
+   },
    {
     "date": "2026-12-08",
     "source": "Microsoft Flight Simulator",
@@ -182,20 +194,8 @@
    {
     "date": "2026-12-08",
     "source": "FSElite",
-    "title": "Working Title's Praetor 600 reaches the Marketplace at US$39.99",
-    "url": "https://fselite.net/content/working-title-praetor-600-available-msfs-2024"
-   },
-   {
-    "date": "2026-12-08",
-    "source": "FSElite",
     "title": "Sim Update 17 is out for the 2020 edition of the sim",
     "url": "https://fselite.net/content/sim-update-17-for-msfs-2020-available-now/"
-   },
-   {
-    "date": "2026-12-08",
-    "source": "FSElite",
-    "title": "Mouse and keyboard support comes to the sim on Xbox Cloud Gaming",
-    "url": "https://fselite.net/content/microsoft-mouse-keyboard-msfs-on-xbox-cloud/"
    },
    {
     "date": "2026-12-08",
@@ -239,6 +239,12 @@
   "Warframe": [
    {
     "date": "2026-12-09",
+    "source": "MP1st",
+    "title": "Update 45 rundown: Tau quest, Fornax and Perita regions, new missions and weapons",
+    "url": "https://mp1st.com/title-updates-and-patches/warframe-update-45-tau-released-on-december-9"
+   },
+   {
+    "date": "2026-12-09",
     "source": "Games Press",
     "title": "Tau update is out free on all platforms with Brysko and two new modes",
     "url": "https://www.gamespress.com/en-US/Warframe-Tau-is-Now-Available-for-Free-on-All-Platforms"
@@ -260,15 +266,21 @@
     "source": "Warframe",
     "title": "Official merch store opens its Winter Sale",
     "url": "https://www.warframe.com/en/news/merch-winter-sale-2026"
-   },
-   {
-    "date": "2026-12-04",
-    "source": "Into Indie Games",
-    "title": "December freebies: Tennobaum, a free Caliban and Twitch Drops before Tau on 9 December",
-    "url": "https://intoindiegames.com/features/warframe-all-free-rewards-in-december-2026-including-tennobaum-free-caliban-and-twitch-drops/"
    }
   ],
   "Rainbow Six Siege": [
+   {
+    "date": "2026-12-05",
+    "source": "Neowin",
+    "title": "Servers hit by a roughly two-hour outage before Ubisoft confirmed a fix",
+    "url": "https://www.neowin.net/news/rainbow-6-servers-still-down-after-nearly-two-hours-with-no-ubisoft-acknowledgement/"
+   },
+   {
+    "date": "2026-12-04",
+    "source": "SiegeGG",
+    "title": "Gold Dust bundle arrives for the MP5 used by Doc, Rook and Melusi",
+    "url": "https://siege.gg/news/rainbow-six-siege-release-gold-dust-bundle-for-mp5"
+   },
    {
     "date": "2026-12-04",
     "source": "Ubisoft",
@@ -286,32 +298,10 @@
     "source": "Ubisoft",
     "title": "Roadmap updated as Year 11 Season 4, Operation Vital Signal, goes live",
     "url": "https://www.ubisoft.com/en-au/game/rainbow-six/siege/news-updates/roadmap"
-   },
-   {
-    "date": "2026-12-01",
-    "source": "esports.gg",
-    "title": "Vital Signal guide: Bank update, Solo/Duo and Flex ranked, DOOM collaboration",
-    "url": "https://esports.gg/guides/rainbow-six-siege/r6-y11s4-vital-signal-overview/"
-   },
-   {
-    "date": "2026-12-01",
-    "source": "Ubisoft",
-    "title": "Y11S4 patch notes addendum covers Alpha Pack progression and Winter Daily Rewards",
-    "url": "https://www.ubisoft.com/en-ca/game/rainbow-six/siege/news-updates/4PteOtn82gTSOQKGvlvaTR/y11s4-patch-notes-addendum"
    }
   ]
  },
  "events": [
-  {
-   "date": "2026-12-10",
-   "title": "Star Citizen Luminalia Twitch Drops begin",
-   "note": "Started today; watch eligible streams for 2 and 4 hours"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "EA Sports FC 27 Xbox Free Play Days begin",
-   "note": "Runs 10 to 13 December on Xbox, as reported by Athlon Sports"
-  },
   {
    "date": "2026-12-11",
    "title": "The Game Awards 2026",
@@ -326,6 +316,11 @@
    "date": "2026-12-12",
    "title": "Drake Marauder LTI giveaway closes",
    "note": "Due 10 pm AEDT; enter with !entergiveaway on MDA009's stream"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "EA Sports FC 27 Xbox Free Play Days end",
+   "note": "Free on Xbox from 10 to 13 December, as reported by Athlon Sports"
   },
   {
    "date": "2026-12-14",
@@ -348,6 +343,11 @@
    "note": "Date reported by esports.gg"
   },
   {
+   "date": "2026-12-22",
+   "title": "Star Citizen Luminalia daily gifts wrap up",
+   "note": "13 days of daily gifts starting 10 December, per Elyxir"
+  },
+  {
    "date": "2026-12-24",
    "title": "Voyager Christmas 2026 season ends",
    "note": "11 pm AEDT on MDA009's stream"
@@ -356,11 +356,11 @@
  "partners": {
   "MDA009": {
    "lastStream": "2026-12-10",
-   "followers": 2939,
-   "playing": "",
-   "note": "Went live at about 7:40 pm AEDT on Wednesday 9 December and streamed past 1 am Thursday; game and replay not yet confirmed.",
-   "length": "",
-   "title": "",
+   "followers": 2942,
+   "playing": "Star Citizen",
+   "note": "Went live at about 7:40 pm AEDT on Wednesday 9 December with Star Citizen and ran for roughly 6 h 25 min, per StreamsCharts; replay link not confirmed.",
+   "length": "6 h 25 min",
+   "title": "DROPS INCOMING | LUMINALIA INCOMING | LTI DRAKE MARAUDER GIVEAWAY | THE UNPROFESSIONALS",
    "vod": ""
   },
   "BigBossRobinson": {
@@ -431,9 +431,9 @@
   {
    "name": "MDA009",
    "date": "2026-12-10",
-   "game": "",
-   "length": "",
-   "title": "",
+   "game": "Star Citizen",
+   "length": "6 h 25 min",
+   "title": "DROPS INCOMING | LUMINALIA INCOMING | LTI DRAKE MARAUDER GIVEAWAY | THE UNPROFESSIONALS",
    "vod": ""
   },
   {
