@@ -1,22 +1,29 @@
 {
  "schema": 1,
  "date": "2026-12-10",
- "generatedAt": "2026-12-10T00:35:43Z",
- "headline": "MDA009's Wednesday stream ran past midnight, and 28 pilots chased the Dreadnought in the final fight.",
+ "generatedAt": "2026-12-10T06:26:54Z",
+ "headline": "Two days left to enter the Marauder LTI giveaway, now at 224 entrants and 38,178 tickets.",
  "news": [
   {
-   "date": "2026-12-09",
-   "title": "MDA009 streams past midnight on Wednesday",
-   "body": "MDA009 went live at about 7:40 pm AEDT on Wednesday and kept going past midnight. Chat fought the Dreadnought four times and won twice, with 28 pilots in the last fight; the stream was off air by 2 am Thursday.",
-   "link": "watch.html",
-   "cta": "See who is live"
+   "date": "2026-12-10",
+   "title": "Two days left in the Marauder LTI giveaway",
+   "body": "The Drake Marauder LTI Game Package draw is due to close at 10 pm AEDT on Saturday 12 December. On Thursday afternoon it stood at 224 entrants holding 38,178 tickets; check the Voyager page for its current status.",
+   "link": "voyager.html",
+   "cta": "Check the giveaway"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Gold giveaway pool closes in on its target",
+   "body": "The Voyager community has pushed the Gold giveaway pool to 112,250 of 120,000 points. The Silver pool sits at 55,200 of 72,000.",
+   "link": "voyager.html",
+   "cta": "See the goals"
   },
   {
    "date": "2026-12-09",
-   "title": "Two days left in the Marauder LTI giveaway",
-   "body": "The Drake Marauder LTI Game Package draw is due to close at 10 pm AEDT on Saturday 12 December. Late on Wednesday it stood at 220 entrants holding 36,710 tickets; check the Voyager page for its current status.",
-   "link": "voyager.html",
-   "cta": "Check the giveaway"
+   "title": "MDA009 streams past midnight on Wednesday",
+   "body": "MDA009 went live at about 7:40 pm AEDT on Wednesday and kept going past 1 am Thursday. Chat fought the Dreadnought four times and won twice, with 28 pilots in the last fight.",
+   "link": "watch.html",
+   "cta": "See who is live"
   },
   {
    "date": "2026-12-08",
@@ -59,13 +66,6 @@
    "body": "Saturday's stream started at 7:48 pm AEDT and ran for 8 hours 12 minutes of GTA VI with Twitch Drops switched on. The replay is on Twitch.",
    "link": "https://www.twitch.tv/videos/2949730978",
    "cta": "Watch the replay"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "pogsone goes live with Ocarina of Time on Sunday",
-   "body": "pogsone started a Sunday stream at about 7 am AEDT and was still live after six hours.",
-   "link": "watch.html",
-   "cta": "See who is live"
   },
   {
    "date": "2026-12-06",
@@ -207,6 +207,12 @@
   "GTA VI": [
    {
     "date": "2026-12-09",
+    "source": "Rockstar Intel",
+    "title": "Guide covers how to play GTA VI without owning a console",
+    "url": "https://rockstarintel.com/you-can-now-play-gta-vi-without-a-console-and-heres-how/"
+   },
+   {
+    "date": "2026-12-09",
     "source": "Power Up Gaming",
     "title": "Latest patch also closes a stash bag money glitch and several camera exploits",
     "url": "https://powerupgaming.co.uk/2026/12/09/rockstar-quietly-patched-multiple-gta-6-glitches/"
@@ -228,12 +234,6 @@
     "source": "Screen Rant",
     "title": "Latest console patch improves autosaves and fixes pop-in and invisible characters",
     "url": "https://screenrant.com/gta-6-update-december-8-2026"
-   },
-   {
-    "date": "2026-12-08",
-    "source": "Rockstar Intel",
-    "title": "A hovering pigeon near a radio tower can reportedly crash the game",
-    "url": "https://rockstarintel.com/gta-vi-has-a-bird-that-can-crash-the-entire-game/"
    }
   ],
   "Warframe": [
@@ -244,10 +244,16 @@
     "url": "https://www.gamespress.com/en-US/Warframe-Tau-is-Now-Available-for-Free-on-All-Platforms"
    },
    {
-    "date": "2026-12-07",
-    "source": "Into Indie Games",
-    "title": "Weekly reset guide: what to save for Tau and Kullervo Prime on 9 December",
-    "url": "https://intoindiegames.com/walkthroughs/tips-tricks/warframe-weekly-reset-december-6th-13th-2026"
+    "date": "2026-12-09",
+    "source": "Warframe",
+    "title": "TennoGen Tau community cosmetics arrive alongside the update",
+    "url": "https://www.warframe.com/en/news/tennogen-tau-available-now"
+   },
+   {
+    "date": "2026-12-09",
+    "source": "Warframe",
+    "title": "HyperX headset giveaway opens to mark the Tau launch",
+    "url": "https://www.warframe.com/en/news/warframe-x-hyperx-headset-giveaway-2026"
    },
    {
     "date": "2026-12-04",
@@ -260,12 +266,6 @@
     "source": "Into Indie Games",
     "title": "December freebies: Tennobaum, a free Caliban and Twitch Drops before Tau on 9 December",
     "url": "https://intoindiegames.com/features/warframe-all-free-rewards-in-december-2026-including-tennobaum-free-caliban-and-twitch-drops/"
-   },
-   {
-    "date": "2026-12-01",
-    "source": "Warframe",
-    "title": "Tennobaum 2026 gifting season begins",
-    "url": "https://warframe.com/tennobaum"
    }
   ],
   "Rainbow Six Siege": [
@@ -325,7 +325,7 @@
   {
    "date": "2026-12-12",
    "title": "Drake Marauder LTI giveaway closes",
-   "note": "Due 10 pm AEDT; check the Voyager page for status"
+   "note": "Due 10 pm AEDT; enter with !entergiveaway on MDA009's stream"
   },
   {
    "date": "2026-12-14",
@@ -355,10 +355,10 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-09",
+   "lastStream": "2026-12-10",
    "followers": 2939,
    "playing": "",
-   "note": "Went live at about 7:40 pm AEDT on Wednesday 9 December and was still streaming at 11:29 pm.",
+   "note": "Went live at about 7:40 pm AEDT on Wednesday 9 December and streamed past 1 am Thursday; game and replay not yet confirmed.",
    "length": "",
    "title": "",
    "vod": ""
@@ -410,7 +410,7 @@
   },
   "BunnieBurrow": {
    "lastStream": null,
-   "followers": 683,
+   "followers": 684,
    "playing": "",
    "note": "",
    "length": "",
@@ -430,7 +430,7 @@
  "streams": [
   {
    "name": "MDA009",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "game": "",
    "length": "",
    "title": "",
