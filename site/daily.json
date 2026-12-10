@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "date": "2026-12-10",
- "generatedAt": "2026-12-09T18:30:43Z",
- "headline": "MDA009's Wednesday stream ran past midnight with four Dreadnought fights and two wins.",
+ "generatedAt": "2026-12-10T00:35:43Z",
+ "headline": "MDA009's Wednesday stream ran past midnight, and 28 pilots chased the Dreadnought in the final fight.",
  "news": [
   {
    "date": "2026-12-09",
    "title": "MDA009 streams past midnight on Wednesday",
-   "body": "MDA009 went live at about 7:40 pm AEDT on Wednesday and kept going past midnight. Chat fought the Dreadnought four times and won twice; the stream was off air by 2 am Thursday.",
+   "body": "MDA009 went live at about 7:40 pm AEDT on Wednesday and kept going past midnight. Chat fought the Dreadnought four times and won twice, with 28 pilots in the last fight; the stream was off air by 2 am Thursday.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -142,6 +142,12 @@
   ],
   "World of Warcraft": [
    {
+    "date": "2026-12-09",
+    "source": "Blizzard",
+    "title": "World of Warcraft: Forever raids are now live",
+    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24320506"
+   },
+   {
     "date": "2026-12-07",
     "source": "Blizzard",
     "title": "Hotfixes for 7 December cover Hunter pet slots, Vantus Runes and a raid mechanic",
@@ -164,12 +170,6 @@
     "source": "Massively Overpowered",
     "title": "Forever endgame opens with Barrow Deeps, Hyjal Summit and Onyxia's Lair",
     "url": "https://massivelyop.com/2026/12/04/wow-forever-prepares-to-open-up-its-endgame-next-week-with-three-challenging-raids/"
-   },
-   {
-    "date": "2026-12-03",
-    "source": "Blizzard",
-    "title": "World of Warcraft: Forever raids open on 9 December",
-    "url": "https://worldofwarcraft.blizzard.com/news/24320506/world-of-warcraft-forever-raids-go-live-9-december"
    }
   ],
   "Microsoft Flight Simulator": [
@@ -206,6 +206,12 @@
   ],
   "GTA VI": [
    {
+    "date": "2026-12-09",
+    "source": "Power Up Gaming",
+    "title": "Latest patch also closes a stash bag money glitch and several camera exploits",
+    "url": "https://powerupgaming.co.uk/2026/12/09/rockstar-quietly-patched-multiple-gta-6-glitches/"
+   },
+   {
     "date": "2026-12-08",
     "source": "Rockstar Intel",
     "title": "Fourth post-launch patch rolls out at once on Xbox and in waves on PS5",
@@ -228,12 +234,6 @@
     "source": "Rockstar Intel",
     "title": "A hovering pigeon near a radio tower can reportedly crash the game",
     "url": "https://rockstarintel.com/gta-vi-has-a-bird-that-can-crash-the-entire-game/"
-   },
-   {
-    "date": "2026-12-06",
-    "source": "Rockstar Intel",
-    "title": "Players spot a possible Liberty City hint inside GTA VI",
-    "url": "https://rockstarintel.com/first-potential-gta-7-liberty-city-hint-found-in-gta-vi/"
    }
   ],
   "Warframe": [
@@ -305,7 +305,7 @@
   {
    "date": "2026-12-10",
    "title": "Star Citizen Luminalia Twitch Drops begin",
-   "note": "Starts today; watch eligible streams for 2 and 4 hours"
+   "note": "Started today; watch eligible streams for 2 and 4 hours"
   },
   {
    "date": "2026-12-10",
