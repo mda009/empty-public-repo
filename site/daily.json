@@ -1,13 +1,20 @@
 {
  "schema": 1,
- "date": "2026-12-11",
- "generatedAt": "2026-12-11T12:31:26Z",
- "headline": "MDA009 is live with Star Citizen tonight, and the Marauder LTI giveaway closes at 10 pm Saturday.",
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-11T18:35:40Z",
+ "headline": "The Marauder LTI giveaway closes at 10 pm tonight after MDA009's Friday Star Citizen stream ran past midnight.",
  "news": [
   {
+   "date": "2026-12-12",
+   "title": "Marauder LTI giveaway closes at 10 pm tonight",
+   "body": "The Drake Marauder LTI Game Package draw is due to close at 10 pm AEDT on Saturday 12 December. Just after midnight it stood at 230 entrants holding 41,134 tickets; type !entergiveaway on MDA009's stream to join.",
+   "link": "voyager.html",
+   "cta": "Check the giveaway"
+  },
+  {
    "date": "2026-12-11",
-   "title": "MDA009 is live with Star Citizen on Friday night",
-   "body": "MDA009 went live at about 6:48 pm AEDT on Friday with Star Citizen and was still on air more than four and a half hours later. Chat chased the Dreadnought twice and it escaped both times.",
+   "title": "MDA009's Friday Star Citizen stream runs past midnight",
+   "body": "MDA009 went live at about 6:48 pm AEDT on Friday with Star Citizen and was still on air just after midnight, more than five and a quarter hours in. The Dreadnought escaped twice before 26 pilots brought it down at the third attempt.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -17,13 +24,6 @@
    "body": "CMDRSpaceRooster went live at 3:50 pm AEDT on Friday and played Dune: Awakening with drops enabled for 5 hours 22 minutes.",
    "link": "https://www.twitch.tv/videos/2955386397",
    "cta": "Watch the replay"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Marauder LTI giveaway closes Saturday night",
-   "body": "The Drake Marauder LTI Game Package draw is due to close at 10 pm AEDT on Saturday 12 December. Late on Friday it stood at 227 entrants holding 40,499 tickets; type !entergiveaway on MDA009's stream to join.",
-   "link": "voyager.html",
-   "cta": "Check the giveaway"
   },
   {
    "date": "2026-12-11",
@@ -358,7 +358,7 @@
    "lastStream": "2026-12-11",
    "followers": 2942,
    "playing": "Star Citizen",
-   "note": "Live on Friday 11 December from about 6:48 pm AEDT with Star Citizen, per the Voyager feed; still on air late in the evening.",
+   "note": "Live on Friday 11 December from about 6:48 pm AEDT with Star Citizen, per the Voyager feed; still on air just after midnight on Saturday, over five hours in.",
    "length": "",
    "title": "",
    "vod": ""
