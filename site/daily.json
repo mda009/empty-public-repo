@@ -1,22 +1,22 @@
 {
  "schema": 1,
- "date": "2026-12-12",
- "generatedAt": "2026-12-12T12:30:41Z",
- "headline": "MDA009 is live with a Super Saturday Star Citizen stream as Marauder LTI ticket collection closes.",
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-12T18:35:51Z",
+ "headline": "MDA009's Super Saturday ran past midnight and the Drake Marauder LTI package found its winner.",
  "news": [
   {
-   "date": "2026-12-12",
-   "title": "MDA009 live with a Super Saturday Star Citizen stream",
-   "body": "MDA009 went live at about 6:50 pm AEDT on Saturday with Star Citizen and was still on air at 11:30 pm, more than four and a half hours in. The Dreadnought got away from 32 pilots during the evening.",
-   "link": "watch.html",
-   "cta": "See who is live"
+   "date": "2026-12-13",
+   "title": "Drake Marauder LTI Game Package has a winner",
+   "body": "The Drake Marauder LTI Game Package was drawn just before 1 am AEDT on Sunday and went to Twitch viewer CinnagarSoulforge. Saturday's stream also gave away a First Flight Starter Pack and a Derivation monthly bundle.",
+   "link": "voyager.html",
+   "cta": "See the winners"
   },
   {
    "date": "2026-12-12",
-   "title": "Marauder LTI ticket collection closes at 241 entrants",
-   "body": "Ticket collection for the Drake Marauder LTI Game Package has closed with 241 entrants holding 43,143 tickets; no winner was listed by late Saturday night. A First Flight Starter Pack giveaway was also open on stream, entered with !enter.",
-   "link": "voyager.html",
-   "cta": "Check the giveaway"
+   "title": "MDA009's Super Saturday Star Citizen stream runs to 1 am",
+   "body": "MDA009 went live at about 6:50 pm AEDT on Saturday with Star Citizen and stayed on air for roughly 6 hours 10 minutes, signing off around 1 am Sunday. The Dreadnought got away from 32 pilots during the evening.",
+   "link": "watch.html",
+   "cta": "See who is live"
   },
   {
    "date": "2026-12-11",
@@ -143,27 +143,27 @@
   "World of Warcraft": [
    {
     "date": "2026-12-11",
+    "source": "Blizzard",
+    "title": "Hotfixes for 11 December cover Midnight, Classic, Season of Discovery and Hardcore",
+    "url": "https://worldofwarcraft.blizzard.com/news/24315749/hotfixes-december-11-2026"
+   },
+   {
+    "date": "2026-12-11",
+    "source": "Blizzard",
+    "title": "Forever picks up another round of fixes on 11 December",
+    "url": "https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-december-11-2026"
+   },
+   {
+    "date": "2026-12-11",
     "source": "Wowhead",
     "title": "Weekly recap covers Forever raids, a new podcast and Season 3 delve trials",
     "url": "https://www.wowhead.com/news/wow-forever-raids-forever-podcast-midnight-season-3-delves-wow-weekly-384197"
    },
    {
     "date": "2026-12-09",
-    "source": "Blizzard",
-    "title": "Hotfixes for 9 December cover Midnight, Classic and Hardcore",
-    "url": "https://worldofwarcraft.blizzard.com/news/24315749/hotfixes-december-9-2026"
-   },
-   {
-    "date": "2026-12-09",
     "source": "Wowhead",
     "title": "Latest hotfixes buff Talebound classes and cut enemy health and damage",
     "url": "https://www.wowhead.com/news/talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-december-9-384173"
-   },
-   {
-    "date": "2026-12-09",
-    "source": "Blizzard",
-    "title": "Forever gets its own round of 9 December bug fixes",
-    "url": "https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-december-9-2026"
    },
    {
     "date": "2026-12-09",
@@ -178,6 +178,12 @@
     "source": "FSElite",
     "title": "iniBuilds details its free A350 V2 upgrade, promised before Christmas",
     "url": "https://fselite.net/content/new-inibuilds-a350-v2-details-msfs-2024/"
+   },
+   {
+    "date": "2026-12-11",
+    "source": "FSElite",
+    "title": "A freeware Tupolev Tu-154M airliner is released for the sim",
+    "url": "https://fselite.net/content/freeware-tupolev-tu-154m-released-for-msfs/"
    },
    {
     "date": "2026-12-10",
@@ -196,12 +202,6 @@
     "source": "FSElite",
     "title": "Fly2High releases version 2 of Jacksonville International for the 2024 sim",
     "url": "https://fselite.net/content/fly2high-releases-jacksonville-international-airport-v2-for-msfs-2024/"
-   },
-   {
-    "date": "2026-12-09",
-    "source": "MP1st",
-    "title": "Sim Update 7.3 for the 2024 sim fixes lobby and WASM crashes",
-    "url": "https://mp1st.com/title-updates-and-patches/microsoft-flight-simulator-2024-update-1-009-036"
    }
   ],
   "GTA VI": [
@@ -355,11 +355,11 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-12",
+   "lastStream": "2026-12-13",
    "followers": 2945,
    "playing": "Star Citizen",
-   "note": "Live with Star Citizen on Saturday 12 December from about 6:50 pm AEDT and still streaming at 11:30 pm, per StreamsCharts.",
-   "length": "",
+   "note": "Streamed Star Citizen on Saturday 12 December from about 6:50 pm AEDT to around 1 am Sunday, with a brief restart early on, per StreamsCharts.",
+   "length": "6 h 10 min",
    "title": "DROPS | GIVEAWAY TODAY | SUPER SATURDAY | LTI DRAKE MARAUDER GIVEAWAY | THE UNPROFESSIONALS",
    "vod": ""
   },
@@ -430,9 +430,9 @@
  "streams": [
   {
    "name": "MDA009",
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "game": "Star Citizen",
-   "length": "",
+   "length": "6 h 10 min",
    "title": "DROPS | GIVEAWAY TODAY | SUPER SATURDAY | LTI DRAKE MARAUDER GIVEAWAY | THE UNPROFESSIONALS",
    "vod": ""
   },
