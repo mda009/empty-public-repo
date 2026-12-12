@@ -1,13 +1,20 @@
 {
  "schema": 1,
  "date": "2026-12-12",
- "generatedAt": "2026-12-12T06:35:04Z",
- "headline": "The Marauder LTI giveaway closes at 10 pm tonight with 230 entrants and 41,134 tickets in play.",
+ "generatedAt": "2026-12-12T12:30:41Z",
+ "headline": "MDA009 is live with a Super Saturday Star Citizen stream as Marauder LTI ticket collection closes.",
  "news": [
   {
    "date": "2026-12-12",
-   "title": "Marauder LTI giveaway closes at 10 pm tonight",
-   "body": "The Drake Marauder LTI Game Package draw is due to close at 10 pm AEDT on Saturday 12 December. Late on Saturday afternoon it stood at 230 entrants holding 41,134 tickets; type !entergiveaway on MDA009's stream to join.",
+   "title": "MDA009 live with a Super Saturday Star Citizen stream",
+   "body": "MDA009 went live at about 6:50 pm AEDT on Saturday with Star Citizen and was still on air at 11:30 pm, more than four and a half hours in. The Dreadnought got away from 32 pilots during the evening.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Marauder LTI ticket collection closes at 241 entrants",
+   "body": "Ticket collection for the Drake Marauder LTI Game Package has closed with 241 entrants holding 43,143 tickets; no winner was listed by late Saturday night. A First Flight Starter Pack giveaway was also open on stream, entered with !enter.",
    "link": "voyager.html",
    "cta": "Check the giveaway"
   },
@@ -45,13 +52,6 @@
    "body": "BigBossRobinson started a Ready or Not stream at about 6:00 am AEDT on Tuesday and was still live nearly three hours in.",
    "link": "watch.html",
    "cta": "See who is live"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "MDA009 plays GTA VI late into Sunday night",
-   "body": "MDA009 went live at 7:19 pm AEDT on Sunday and played GTA VI for 5 hours 19 minutes with Twitch Drops on. Ten pilots chased the Dreadnought, which got away.",
-   "link": "https://www.twitch.tv/videos/2950854280",
-   "cta": "Watch the replay"
   },
   {
    "date": "2026-12-07",
@@ -142,6 +142,12 @@
   ],
   "World of Warcraft": [
    {
+    "date": "2026-12-11",
+    "source": "Wowhead",
+    "title": "Weekly recap covers Forever raids, a new podcast and Season 3 delve trials",
+    "url": "https://www.wowhead.com/news/wow-forever-raids-forever-podcast-midnight-season-3-delves-wow-weekly-384197"
+   },
+   {
     "date": "2026-12-09",
     "source": "Blizzard",
     "title": "Hotfixes for 9 December cover Midnight, Classic and Hardcore",
@@ -164,15 +170,15 @@
     "source": "Blizzard",
     "title": "World of Warcraft: Forever raids are now live",
     "url": "https://worldofwarcraft.blizzard.com/en-us/news/24320506"
-   },
-   {
-    "date": "2026-12-08",
-    "source": "Blizzard",
-    "title": "Celebration Bundle marks Battle.net's 30th anniversary with seven in-game items",
-    "url": "https://worldofwarcraft.blizzard.com/news/24319209/get-the-world-of-warcraft-celebration-bundle"
    }
   ],
   "Microsoft Flight Simulator": [
+   {
+    "date": "2026-12-12",
+    "source": "FSElite",
+    "title": "iniBuilds details its free A350 V2 upgrade, promised before Christmas",
+    "url": "https://fselite.net/content/new-inibuilds-a350-v2-details-msfs-2024/"
+   },
    {
     "date": "2026-12-10",
     "source": "Microsoft Flight Simulator",
@@ -196,12 +202,6 @@
     "source": "MP1st",
     "title": "Sim Update 7.3 for the 2024 sim fixes lobby and WASM crashes",
     "url": "https://mp1st.com/title-updates-and-patches/microsoft-flight-simulator-2024-update-1-009-036"
-   },
-   {
-    "date": "2026-12-09",
-    "source": "FSElite",
-    "title": "Flightbeam and JetStream Designs release Phoenix Sky Harbor for the 2024 sim",
-    "url": "https://fselite.net/content/flightbeam-and-jetstream-designs-release-phoenix-sky-harbor-for-msfs-2024/"
    }
   ],
   "GTA VI": [
@@ -244,6 +244,12 @@
     "url": "https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/"
    },
    {
+    "date": "2026-12-10",
+    "source": "Warframe",
+    "title": "Hotfix 45.0.2 tones down Fornax lightning flashes and clears more quest blockers",
+    "url": "https://www.warframe.com/en/patch-notes/pc/45-0-2"
+   },
+   {
     "date": "2026-12-09",
     "source": "MP1st",
     "title": "Update 45 rundown: Tau quest, Fornax and Perita regions, new missions and weapons",
@@ -260,12 +266,6 @@
     "source": "Warframe",
     "title": "TennoGen Tau community cosmetics arrive alongside the update",
     "url": "https://www.warframe.com/en/news/tennogen-tau-available-now"
-   },
-   {
-    "date": "2026-12-09",
-    "source": "Warframe",
-    "title": "First Tau hotfix, 45.0.1, tackles quest soft locks, crashes and missing Omnia Fissures",
-    "url": "https://www.warframe.com/en/patch-notes/pc/45-0-1"
    }
   ],
   "Rainbow Six Siege": [
@@ -302,11 +302,6 @@
   ]
  },
  "events": [
-  {
-   "date": "2026-12-12",
-   "title": "Drake Marauder LTI giveaway closes",
-   "note": "Due 10 pm AEDT; enter with !entergiveaway on MDA009's stream"
-  },
   {
    "date": "2026-12-13",
    "title": "EA Sports FC 27 Xbox Free Play Days end",
@@ -348,6 +343,11 @@
    "note": "11 pm AEDT on MDA009's stream"
   },
   {
+   "date": "2027-01-05",
+   "title": "WoW Celebration Bundle offer ends",
+   "note": "Battle.net 30th anniversary bundle, available through 5 January per Wowhead"
+  },
+  {
    "date": "2027-01-06",
    "title": "Warframe Tennobaum 2026 ends",
    "note": "Seasonal gifting event that began on 1 December"
@@ -358,9 +358,9 @@
    "lastStream": "2026-12-12",
    "followers": 2945,
    "playing": "Star Citizen",
-   "note": "Streamed Star Citizen on Friday 11 December from about 6:45 pm AEDT for 5 h 15 min, ending around midnight, per StreamsCharts.",
-   "length": "5 h 15 min",
-   "title": "DROPS | LUMINALIA | LTI DRAKE MARAUDER GIVEAWAY | ANVIL AUXILIA | THE UNPROFESSIONALS",
+   "note": "Live with Star Citizen on Saturday 12 December from about 6:50 pm AEDT and still streaming at 11:30 pm, per StreamsCharts.",
+   "length": "",
+   "title": "DROPS | GIVEAWAY TODAY | SUPER SATURDAY | LTI DRAKE MARAUDER GIVEAWAY | THE UNPROFESSIONALS",
    "vod": ""
   },
   "BigBossRobinson": {
@@ -428,6 +428,14 @@
   }
  },
  "streams": [
+  {
+   "name": "MDA009",
+   "date": "2026-12-12",
+   "game": "Star Citizen",
+   "length": "",
+   "title": "DROPS | GIVEAWAY TODAY | SUPER SATURDAY | LTI DRAKE MARAUDER GIVEAWAY | THE UNPROFESSIONALS",
+   "vod": ""
+  },
   {
    "name": "MDA009",
    "date": "2026-12-12",
