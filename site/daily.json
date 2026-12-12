@@ -1,20 +1,20 @@
 {
  "schema": 1,
  "date": "2026-12-12",
- "generatedAt": "2026-12-11T18:35:40Z",
- "headline": "The Marauder LTI giveaway closes at 10 pm tonight after MDA009's Friday Star Citizen stream ran past midnight.",
+ "generatedAt": "2026-12-12T00:40:52Z",
+ "headline": "The Marauder LTI giveaway closes at 10 pm tonight, hours after MDA009's Friday Star Citizen stream wrapped up.",
  "news": [
   {
    "date": "2026-12-12",
    "title": "Marauder LTI giveaway closes at 10 pm tonight",
-   "body": "The Drake Marauder LTI Game Package draw is due to close at 10 pm AEDT on Saturday 12 December. Just after midnight it stood at 230 entrants holding 41,134 tickets; type !entergiveaway on MDA009's stream to join.",
+   "body": "The Drake Marauder LTI Game Package draw is due to close at 10 pm AEDT on Saturday 12 December. On Saturday morning it stood at 230 entrants holding 41,134 tickets; type !entergiveaway on MDA009's stream to join.",
    "link": "voyager.html",
    "cta": "Check the giveaway"
   },
   {
    "date": "2026-12-11",
    "title": "MDA009's Friday Star Citizen stream runs past midnight",
-   "body": "MDA009 went live at about 6:48 pm AEDT on Friday with Star Citizen and was still on air just after midnight, more than five and a quarter hours in. The Dreadnought escaped twice before 26 pilots brought it down at the third attempt.",
+   "body": "MDA009 went live at about 6:48 pm AEDT on Friday with Star Citizen and signed off shortly after midnight, roughly five and a quarter hours later. The Dreadnought escaped twice before 26 pilots brought it down at the third attempt.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -355,10 +355,10 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-11",
+   "lastStream": "2026-12-12",
    "followers": 2942,
    "playing": "Star Citizen",
-   "note": "Live on Friday 11 December from about 6:48 pm AEDT with Star Citizen, per the Voyager feed; still on air just after midnight on Saturday, over five hours in.",
+   "note": "Streamed Star Citizen on Friday 11 December from about 6:48 pm AEDT, per the Voyager feed, wrapping up shortly after midnight on Saturday after roughly five and a quarter hours.",
    "length": "",
    "title": "",
    "vod": ""
@@ -430,7 +430,7 @@
  "streams": [
   {
    "name": "MDA009",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "game": "Star Citizen",
    "length": "",
    "title": "",
