@@ -1,9 +1,16 @@
 {
  "schema": 1,
  "date": "2026-12-13",
- "generatedAt": "2026-12-13T00:30:58Z",
- "headline": "Nate10250 passes 50,000 Christmas season points after MDA009's Super Saturday giveaway night.",
+ "generatedAt": "2026-12-13T06:31:07Z",
+ "headline": "A Gold giveaway opened for Voyager members on Sunday as Nate10250 keeps the Christmas season lead.",
  "news": [
+  {
+   "date": "2026-12-13",
+   "title": "Gold giveaway opens for Voyager members",
+   "body": "A Gold giveaway opened at about 4:45 pm AEDT on Sunday. Gold and Platinum Voyager members are entered automatically, so there is no chat command to type.",
+   "link": "voyager.html",
+   "cta": "See the giveaways"
+  },
   {
    "date": "2026-12-13",
    "title": "Drake Marauder LTI Game Package has a winner",
@@ -42,16 +49,9 @@
   {
    "date": "2026-12-11",
    "title": "Gold giveaway pool passes its target",
-   "body": "The Voyager community has filled the Gold giveaway pool, now at 123,050 points against a 120,000 target. Silver sits at 57,600 of 72,000 and Platinum at 119,000 of 200,000.",
+   "body": "The Voyager community has filled the Gold giveaway pool, now at 124,850 points against a 120,000 target. Silver sits at 58,800 of 72,000 and Platinum at 119,000 of 200,000.",
    "link": "voyager.html",
    "cta": "See the goals"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "MDA009 plays Star Citizen past midnight on Wednesday",
-   "body": "MDA009 went live at about 7:40 pm AEDT on Wednesday and played Star Citizen for roughly 6 hours 25 minutes, wrapping up around 2 am Thursday. Chat fought the Dreadnought four times and won twice.",
-   "link": "watch.html",
-   "cta": "See who is live"
   },
   {
    "date": "2026-12-08",
@@ -110,6 +110,12 @@
   ],
   "EA Sports FC 27": [
    {
+    "date": "2026-12-11",
+    "source": "EA",
+    "title": "Festive Showdowns brings daily knockouts and upgrades tied to 17-22 December matches",
+    "url": "https://www.ea.com/ko/games/ea-sports-fc/fc-27/news/fc-27-festive-showdowns-series"
+   },
+   {
     "date": "2026-12-10",
     "source": "SoccerGaming",
     "title": "Title Update 1.3.1 targets a Manager Mode national team bug and stability",
@@ -132,12 +138,6 @@
     "source": "Xbox Wire",
     "title": "EA Sports Week on Xbox cuts FC 27 by up to 60% until 6 January",
     "url": "https://news.xbox.com/en-us/2026/12/09/ea-sports-week/"
-   },
-   {
-    "date": "2026-12-08",
-    "source": "FIFPlay",
-    "title": "Winter Wildcards campaign is confirmed to start on 18 December",
-    "url": "https://www.fifplay.com/fc-27-winter-wildcards/"
    }
   ],
   "World of Warcraft": [
@@ -206,6 +206,12 @@
   ],
   "GTA VI": [
    {
+    "date": "2026-12-12",
+    "source": "TweakTown",
+    "title": "A modder gets Vice City running on the in-game smartphone",
+    "url": "https://www.tweaktown.com/news/115251/someone-got-gta-vice-city-running-on-gta-vis-in-game-smartphone-because-why-not/index.html"
+   },
+   {
     "date": "2026-12-11",
     "source": "VGC",
     "title": "GTA VI takes Game of the Year and a run of other Game Awards trophies",
@@ -219,21 +225,15 @@
    },
    {
     "date": "2026-12-10",
+    "source": "TweakTown",
+    "title": "Sales reported at 60 million in the first month",
+    "url": "https://www.tweaktown.com/news/115211/gta-6-hits-60-million-sales-in-a-month-it-took-gta-5-over-800-days-to-do-the-same/index.html"
+   },
+   {
+    "date": "2026-12-10",
     "source": "PlayStation LifeStyle",
     "title": "Unconfirmed report says the online mode is not due before mid-2027",
     "url": "https://www.playstationlifestyle.net/2026/12/10/gta-6-online-multiplayer-release-date-window-leak"
-   },
-   {
-    "date": "2026-12-09",
-    "source": "Techloy",
-    "title": "8 December title update fixes three story missions that could block progress",
-    "url": "https://www.techloy.com/gta-6-update-patch-notes-december-2026/"
-   },
-   {
-    "date": "2026-12-09",
-    "source": "Power Up Gaming",
-    "title": "Latest patch also closes a stash bag money glitch and several camera exploits",
-    "url": "https://powerupgaming.co.uk/2026/12/09/rockstar-quietly-patched-multiple-gta-6-glitches/"
    }
   ],
   "Warframe": [
@@ -323,6 +323,11 @@
    "note": "Goes on sale in the in-sim Marketplace from 10 am PT (5 am AEDT on 18 December)"
   },
   {
+   "date": "2026-12-17",
+   "title": "FC 27 Festive Showdowns and Team of the Year voting",
+   "note": "Ultimate Team event covers matches from 17 to 22 December; TOTY voting opens in-game, per EA"
+  },
+  {
    "date": "2026-12-18",
    "title": "FC 27 Winter Wildcards begins",
    "note": "Ultimate Team campaign, per FIFPlay; The Grounds also gets a Festive Fixtures takeover"
@@ -341,11 +346,6 @@
    "date": "2026-12-24",
    "title": "Voyager Christmas 2026 season ends",
    "note": "11 pm AEDT on MDA009's stream"
-  },
-  {
-   "date": "2027-01-05",
-   "title": "WoW Celebration Bundle offer ends",
-   "note": "Battle.net 30th anniversary bundle, available through 5 January per Wowhead"
   },
   {
    "date": "2027-01-06",
@@ -419,7 +419,7 @@
   },
   "Nate10250": {
    "lastStream": null,
-   "followers": 109,
+   "followers": 110,
    "playing": "",
    "note": "Leads the Voyager Christmas 2026 season standings on MDA009's stream with more than 50,000 points.",
    "length": "",
