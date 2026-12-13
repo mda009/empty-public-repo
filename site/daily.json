@@ -1,29 +1,29 @@
 {
  "schema": 1,
- "date": "2026-12-13",
- "generatedAt": "2026-12-13T12:31:32Z",
- "headline": "MDA009 is live with a Stellar Sunday Star Citizen stream as the Monthly Grand Giveaway opens.",
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-13T18:36:02Z",
+ "headline": "MDA009's Stellar Sunday Star Citizen stream ran nearly six hours as Monthly Grand Giveaway tickets build.",
  "news": [
   {
-   "date": "2026-12-13",
-   "title": "MDA009 live with a Stellar Sunday Star Citizen stream",
-   "body": "MDA009 went live at about 6:55 pm AEDT on Sunday with Star Citizen and was still on air four and a half hours later. The Dreadnought has already escaped twice tonight.",
+   "date": "2026-12-14",
+   "title": "MDA009's Stellar Sunday Star Citizen stream runs past midnight",
+   "body": "MDA009 went live at about 6:55 pm AEDT on Sunday with Star Citizen and stayed on air for roughly 5 hours 45 minutes, signing off around 12:40 am Monday. The Dreadnought escaped all three times it appeared.",
    "link": "watch.html",
    "cta": "See who is live"
   },
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened just after 7 pm AEDT on Sunday and already has more than 100 entrants. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened just after 7 pm AEDT on Sunday and ended its first night with 118 entrants and 2,186 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
   {
    "date": "2026-12-13",
-   "title": "Gold giveaway opens for Voyager members",
-   "body": "A Gold giveaway opened at about 4:45 pm AEDT on Sunday. Gold and Platinum Voyager members are entered automatically, so there is no chat command to type.",
+   "title": "Gold giveaway pool climbs past its target",
+   "body": "The Gold giveaway pool on MDA009's stream stands at 129,650 points against a 120,000 target. Gold and Platinum Voyager members are entered into Gold giveaways automatically.",
    "link": "voyager.html",
-   "cta": "See the giveaways"
+   "cta": "See the goals"
   },
   {
    "date": "2026-12-13",
@@ -35,7 +35,7 @@
   {
    "date": "2026-12-13",
    "title": "Nate10250 passes 50,000 Christmas season points",
-   "body": "Partner Nate10250 has stretched the lead in the Voyager Christmas 2026 season on MDA009's stream to 50,730 points, about 11,000 clear of second place. The season runs until 24 December.",
+   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 50,734 points, about 11,000 clear of second place. The season runs until 24 December.",
    "link": "voyager.html",
    "cta": "See the standings"
   },
@@ -78,6 +78,12 @@
  "gameNews": {
   "Star Citizen": [
    {
+    "date": "2026-12-11",
+    "source": "Roberts Space Industries",
+    "title": "Alpha 5.0 PTU steps up to build 13416434 for all waves",
+    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes-1"
+   },
+   {
     "date": "2026-12-10",
     "source": "Roberts Space Industries",
     "title": "Alpha 5.0 PTU moves to build 13405004 for all waves",
@@ -90,22 +96,16 @@
     "url": "https://robertsspaceindustries.com/comm-link/transmission/21461-Luminalia-2956"
    },
    {
+    "date": "2026-12-10",
+    "source": "Roberts Space Industries",
+    "title": "Luminalia screenshot contest opens for community entries",
+    "url": "https://robertsspaceindustries.com/en/Luminalia-2956-Spirit-of-Tsikti-Efanga-Contest"
+   },
+   {
     "date": "2026-12-09",
     "source": "Roberts Space Industries",
     "title": "Newest Alpha 5.0 PTU build, 13392454, posted for testers",
     "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-9/9293125"
-   },
-   {
-    "date": "2026-12-09",
-    "source": "Elyxir",
-    "title": "Luminalia opens 10 December with 13 days of daily gifts and Twitch Drops",
-    "url": "https://www.elyxir.gg/news/star-citizen/star-citizen-50-ptu-refines-missions-and-nyx-i-as-luminalia-returns"
-   },
-   {
-    "date": "2026-12-08",
-    "source": "Roberts Space Industries",
-    "title": "This Week in Star Citizen sets out the week of 7 December",
-    "url": "https://robertsspaceindustries.com/comm-link/transmission/21481-This-Week-In-Star-Citizen"
    }
   ],
   "EA Sports FC 27": [
@@ -308,11 +308,6 @@
    "note": "Flight sim ATC add-on; date reported by FSElite"
   },
   {
-   "date": "2026-12-14",
-   "title": "Voyager weekly missions reset",
-   "note": "Midnight AEDT; finish this week's missions on MDA009's stream first"
-  },
-  {
    "date": "2026-12-17",
    "title": "Free week for MSFS Dune Ornithopter expansion ends",
    "note": "Goes on sale in the in-sim Marketplace from 10 am PT (5 am AEDT on 18 December)"
@@ -323,9 +318,9 @@
    "note": "Ultimate Team event covers matches from 17 to 22 December; TOTY voting opens in-game, per EA"
   },
   {
-   "date": "2026-12-18",
-   "title": "FC 27 Winter Wildcards begins",
-   "note": "Ultimate Team campaign, per FIFPlay; The Grounds also gets a Festive Fixtures takeover"
+   "date": "2026-12-21",
+   "title": "Voyager weekly missions reset",
+   "note": "Midnight AEDT as Sunday ends; finish this week's missions on MDA009's stream first"
   },
   {
    "date": "2026-12-22",
@@ -343,6 +338,11 @@
    "note": "11 pm AEDT on MDA009's stream"
   },
   {
+   "date": "2027-01-02",
+   "title": "Star Citizen Luminalia Twitch Drops end",
+   "note": "Drops campaign runs 10 December to 2 January, per The Impound"
+  },
+  {
    "date": "2027-01-06",
    "title": "Warframe Tennobaum 2026 ends",
    "note": "Seasonal gifting event that began on 1 December"
@@ -355,11 +355,11 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-13",
-   "followers": 2956,
+   "lastStream": "2026-12-14",
+   "followers": 2957,
    "playing": "Star Citizen",
-   "note": "Live with Star Citizen on Sunday 13 December from about 6:55 pm AEDT and still streaming at 11:25 pm.",
-   "length": "",
+   "note": "Streamed Star Citizen on Sunday 13 December from about 6:55 pm AEDT for roughly 5 h 45 min, ending around 12:40 am Monday.",
+   "length": "5 h 45 min",
    "title": "DROPS | GIVEAWAY TODAY RSI HERMES | STELLAR SUNDAY | THE UNPROFESSIONALS",
    "vod": ""
   },
@@ -430,9 +430,9 @@
  "streams": [
   {
    "name": "MDA009",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "Star Citizen",
-   "length": "",
+   "length": "5 h 45 min",
    "title": "DROPS | GIVEAWAY TODAY RSI HERMES | STELLAR SUNDAY | THE UNPROFESSIONALS",
    "vod": ""
   },
