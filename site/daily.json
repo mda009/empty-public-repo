@@ -1,9 +1,23 @@
 {
  "schema": 1,
  "date": "2026-12-13",
- "generatedAt": "2026-12-13T06:31:07Z",
- "headline": "A Gold giveaway opened for Voyager members on Sunday as Nate10250 keeps the Christmas season lead.",
+ "generatedAt": "2026-12-13T12:31:32Z",
+ "headline": "MDA009 is live with a Stellar Sunday Star Citizen stream as the Monthly Grand Giveaway opens.",
  "news": [
+  {
+   "date": "2026-12-13",
+   "title": "MDA009 live with a Stellar Sunday Star Citizen stream",
+   "body": "MDA009 went live at about 6:55 pm AEDT on Sunday with Star Citizen and was still on air four and a half hours later. The Dreadnought has already escaped twice tonight.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Monthly Grand Giveaway opens for ticket collecting",
+   "body": "The Blue tier Monthly Grand Giveaway opened just after 7 pm AEDT on Sunday and already has more than 100 entrants. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "link": "voyager.html",
+   "cta": "See the giveaways"
+  },
   {
    "date": "2026-12-13",
    "title": "Gold giveaway opens for Voyager members",
@@ -21,42 +35,28 @@
   {
    "date": "2026-12-13",
    "title": "Nate10250 passes 50,000 Christmas season points",
-   "body": "Partner Nate10250 has stretched the lead in the Voyager Christmas 2026 season on MDA009's stream to 50,221 points, more than 10,000 clear of second place. The season runs until 24 December.",
+   "body": "Partner Nate10250 has stretched the lead in the Voyager Christmas 2026 season on MDA009's stream to 50,730 points, about 11,000 clear of second place. The season runs until 24 December.",
    "link": "voyager.html",
    "cta": "See the standings"
   },
   {
    "date": "2026-12-12",
-   "title": "MDA009's Super Saturday Star Citizen stream runs to 1 am",
-   "body": "MDA009 went live at about 6:50 pm AEDT on Saturday with Star Citizen and stayed on air for roughly 6 hours 10 minutes, signing off around 1 am Sunday. The Dreadnought got away from 32 pilots during the evening.",
-   "link": "watch.html",
-   "cta": "See who is live"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "MDA009's Friday Star Citizen stream runs past midnight",
-   "body": "MDA009 went live at about 6:45 pm AEDT on Friday with Star Citizen and signed off around midnight, 5 hours 15 minutes later. The Dreadnought escaped twice before 26 pilots brought it down at the third attempt.",
-   "link": "watch.html",
-   "cta": "See who is live"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "CMDRSpaceRooster spends Friday afternoon in Dune: Awakening",
-   "body": "CMDRSpaceRooster went live at 3:50 pm AEDT on Friday and played Dune: Awakening with drops enabled for 5 hours 22 minutes.",
-   "link": "https://www.twitch.tv/videos/2955386397",
+   "title": "CMDRSpaceRooster heads back into Dune: Awakening",
+   "body": "CMDRSpaceRooster has a new Dune: Awakening broadcast saved on the channel, recorded after Friday's session. The replay is up now.",
+   "link": "https://www.twitch.tv/videos/2956087451",
    "cta": "Watch the replay"
   },
   {
-   "date": "2026-12-11",
-   "title": "Gold giveaway pool passes its target",
-   "body": "The Voyager community has filled the Gold giveaway pool, now at 124,850 points against a 120,000 target. Silver sits at 58,800 of 72,000 and Platinum at 119,000 of 200,000.",
-   "link": "voyager.html",
-   "cta": "See the goals"
+   "date": "2026-12-12",
+   "title": "BigBossRobinson takes on the new Ready or Not DLC",
+   "body": "BigBossRobinson's latest saved broadcast is a Ready or Not session chasing S ranks on hard mode in the new DLC, with a giveaway running.",
+   "link": "https://www.twitch.tv/videos/2955851078",
+   "cta": "Watch the replay"
   },
   {
-   "date": "2026-12-08",
-   "title": "BigBossRobinson goes live with Ready or Not",
-   "body": "BigBossRobinson started a Ready or Not stream at about 6:00 am AEDT on Tuesday and was still live nearly three hours in.",
+   "date": "2026-12-12",
+   "title": "MDA009's Super Saturday Star Citizen stream runs to 1 am",
+   "body": "MDA009 went live at about 6:50 pm AEDT on Saturday with Star Citizen and stayed on air for roughly 6 hours 10 minutes, signing off around 1 am Sunday. The Dreadnought got away from 32 pilots during the evening.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -174,6 +174,12 @@
   ],
   "Microsoft Flight Simulator": [
    {
+    "date": "2026-12-13",
+    "source": "FSElite",
+    "title": "MM Simulations announces Akureyri Airport in Iceland",
+    "url": "https://fselite.net/content/mmsimulations-tease-akureyri/"
+   },
+   {
     "date": "2026-12-12",
     "source": "FSElite",
     "title": "iniBuilds details its free A350 V2 upgrade, promised before Christmas",
@@ -196,12 +202,6 @@
     "source": "FSElite",
     "title": "KwikFlight announces an F-117 Nighthawk for the 2024 sim",
     "url": "https://fselite.net/content/kwikflight-announces-f-117-nighthawk-for-msfs-2024/"
-   },
-   {
-    "date": "2026-12-10",
-    "source": "FSElite",
-    "title": "Fly2High releases version 2 of Jacksonville International for the 2024 sim",
-    "url": "https://fselite.net/content/fly2high-releases-jacksonville-international-airport-v2-for-msfs-2024/"
    }
   ],
   "GTA VI": [
@@ -219,6 +219,12 @@
    },
    {
     "date": "2026-12-11",
+    "source": "TweakTown",
+    "title": "A character-swap mod lets players put Mandy in Lucia's place",
+    "url": "https://www.tweaktown.com/news/115232/gta-6-mod-swaps-lucia-for-mandy-making-it-possible-to-completely-remove-lucia/index.html"
+   },
+   {
+    "date": "2026-12-11",
     "source": "GamesRadar+",
     "title": "Rockstar uses its Game Awards win to back single-player games of every size",
     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/"
@@ -228,12 +234,6 @@
     "source": "TweakTown",
     "title": "Sales reported at 60 million in the first month",
     "url": "https://www.tweaktown.com/news/115211/gta-6-hits-60-million-sales-in-a-month-it-took-gta-5-over-800-days-to-do-the-same/index.html"
-   },
-   {
-    "date": "2026-12-10",
-    "source": "PlayStation LifeStyle",
-    "title": "Unconfirmed report says the online mode is not due before mid-2027",
-    "url": "https://www.playstationlifestyle.net/2026/12/10/gta-6-online-multiplayer-release-date-window-leak"
    }
   ],
   "Warframe": [
@@ -303,11 +303,6 @@
  },
  "events": [
   {
-   "date": "2026-12-13",
-   "title": "EA Sports FC 27 Xbox Free Play Days end",
-   "note": "Free on Xbox from 10 to 13 December, as reported by Athlon Sports"
-  },
-  {
    "date": "2026-12-14",
    "title": "BeyondATC leaves early access",
    "note": "Flight sim ATC add-on; date reported by FSElite"
@@ -351,35 +346,40 @@
    "date": "2027-01-06",
    "title": "Warframe Tennobaum 2026 ends",
    "note": "Seasonal gifting event that began on 1 December"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "Monthly Grand Giveaway ticket collection closes",
+   "note": "11 pm AEDT; collect tickets with !entergiveaway on MDA009's stream"
   }
  ],
  "partners": {
   "MDA009": {
    "lastStream": "2026-12-13",
-   "followers": 2944,
+   "followers": 2956,
    "playing": "Star Citizen",
-   "note": "Streamed Star Citizen on Saturday 12 December from about 6:50 pm AEDT to around 1 am Sunday, with a brief restart early on, per StreamsCharts.",
-   "length": "6 h 10 min",
-   "title": "DROPS | GIVEAWAY TODAY | SUPER SATURDAY | LTI DRAKE MARAUDER GIVEAWAY | THE UNPROFESSIONALS",
+   "note": "Live with Star Citizen on Sunday 13 December from about 6:55 pm AEDT and still streaming at 11:25 pm.",
+   "length": "",
+   "title": "DROPS | GIVEAWAY TODAY RSI HERMES | STELLAR SUNDAY | THE UNPROFESSIONALS",
    "vod": ""
   },
   "BigBossRobinson": {
-   "lastStream": "2026-12-08",
+   "lastStream": "2026-12-12",
    "followers": 1232,
    "playing": "Ready or Not",
-   "note": "Went live with Ready or Not at about 6:00 am AEDT on Tuesday 8 December and was still streaming close to three hours later.",
+   "note": "Latest saved broadcast is a Ready or Not session on the new DLC from around Saturday 12 December; exact start time and length were not available.",
    "length": "",
-   "title": "",
-   "vod": ""
+   "title": "GIVEAWAY | NEW DLC | S RANK | HARD MODE | READY OR NOT",
+   "vod": "https://www.twitch.tv/videos/2955851078"
   },
   "CMDRSpaceRooster": {
-   "lastStream": "2026-12-11",
+   "lastStream": "2026-12-12",
    "followers": 1243,
    "playing": "Dune: Awakening",
-   "note": "Streamed Dune: Awakening with drops enabled on Friday 11 December from 3:50 pm AEDT, finishing around 10:13 pm.",
-   "length": "5 h 22 min",
-   "title": "[DROPS] It's A Little Nippy Outside | Dune",
-   "vod": "https://www.twitch.tv/videos/2955386397"
+   "note": "Latest saved broadcast is another Dune: Awakening session from around Saturday 12 December; exact start time and length were not available.",
+   "length": "",
+   "title": "Back In The Cold | Dune",
+   "vod": "https://www.twitch.tv/videos/2956087451"
   },
   "pogsone": {
    "lastStream": "2026-12-06",
@@ -401,9 +401,9 @@
   },
   "CorsairChef": {
    "lastStream": "2026-10-23",
-   "followers": 1001,
+   "followers": 1000,
    "playing": "American Truck Simulator",
-   "note": "Most recent saved broadcast is an Unprofessionals convoy race day in American Truck Simulator. Now past 1,000 Twitch followers.",
+   "note": "Most recent saved broadcast is an Unprofessionals convoy race day in American Truck Simulator. Sitting at about 1,000 Twitch followers.",
    "length": "3 h 53 min",
    "title": "Race Day! Unprofessionals Pacific Coast Pole Position!",
    "vod": "https://www.twitch.tv/videos/2907760596"
@@ -419,7 +419,7 @@
   },
   "Nate10250": {
    "lastStream": null,
-   "followers": 110,
+   "followers": 109,
    "playing": "",
    "note": "Leads the Voyager Christmas 2026 season standings on MDA009's stream with more than 50,000 points.",
    "length": "",
@@ -432,9 +432,33 @@
    "name": "MDA009",
    "date": "2026-12-13",
    "game": "Star Citizen",
+   "length": "",
+   "title": "DROPS | GIVEAWAY TODAY RSI HERMES | STELLAR SUNDAY | THE UNPROFESSIONALS",
+   "vod": ""
+  },
+  {
+   "name": "MDA009",
+   "date": "2026-12-13",
+   "game": "Star Citizen",
    "length": "6 h 10 min",
    "title": "DROPS | GIVEAWAY TODAY | SUPER SATURDAY | LTI DRAKE MARAUDER GIVEAWAY | THE UNPROFESSIONALS",
    "vod": ""
+  },
+  {
+   "name": "CMDRSpaceRooster",
+   "date": "2026-12-12",
+   "game": "Dune: Awakening",
+   "length": "",
+   "title": "Back In The Cold | Dune",
+   "vod": "https://www.twitch.tv/videos/2956087451"
+  },
+  {
+   "name": "BigBossRobinson",
+   "date": "2026-12-12",
+   "game": "Ready or Not",
+   "length": "",
+   "title": "GIVEAWAY | NEW DLC | S RANK | HARD MODE | READY OR NOT",
+   "vod": "https://www.twitch.tv/videos/2955851078"
   },
   {
    "name": "MDA009",
