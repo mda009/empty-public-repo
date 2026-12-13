@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2026-12-13",
- "generatedAt": "2026-12-12T18:35:51Z",
- "headline": "MDA009's Super Saturday ran past midnight and the Drake Marauder LTI package found its winner.",
+ "generatedAt": "2026-12-13T00:30:58Z",
+ "headline": "Nate10250 passes 50,000 Christmas season points after MDA009's Super Saturday giveaway night.",
  "news": [
   {
    "date": "2026-12-13",
@@ -10,6 +10,13 @@
    "body": "The Drake Marauder LTI Game Package was drawn just before 1 am AEDT on Sunday and went to Twitch viewer CinnagarSoulforge. Saturday's stream also gave away a First Flight Starter Pack and a Derivation monthly bundle.",
    "link": "voyager.html",
    "cta": "See the winners"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Nate10250 passes 50,000 Christmas season points",
+   "body": "Partner Nate10250 has stretched the lead in the Voyager Christmas 2026 season on MDA009's stream to 50,221 points, more than 10,000 clear of second place. The season runs until 24 December.",
+   "link": "voyager.html",
+   "cta": "See the standings"
   },
   {
    "date": "2026-12-12",
@@ -66,13 +73,6 @@
    "body": "The crew's 48-hour charity raid train in September raised $2,051 for Friends of Firefighters. The recap page has the numbers and who took part.",
    "link": "coffee-run.html",
    "cta": "Read the recap"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Nate10250 leads the Voyager Christmas season",
-   "body": "Partner Nate10250 sits on top of the Christmas 2026 season standings on MDA009's stream. The season runs until 24 December.",
-   "link": "voyager.html",
-   "cta": "See the standings"
   }
  ],
  "gameNews": {
@@ -356,7 +356,7 @@
  "partners": {
   "MDA009": {
    "lastStream": "2026-12-13",
-   "followers": 2945,
+   "followers": 2944,
    "playing": "Star Citizen",
    "note": "Streamed Star Citizen on Saturday 12 December from about 6:50 pm AEDT to around 1 am Sunday, with a brief restart early on, per StreamsCharts.",
    "length": "6 h 10 min",
@@ -421,7 +421,7 @@
    "lastStream": null,
    "followers": 109,
    "playing": "",
-   "note": "Leads the Voyager Christmas 2026 season standings on MDA009's stream.",
+   "note": "Leads the Voyager Christmas 2026 season standings on MDA009's stream with more than 50,000 points.",
    "length": "",
    "title": "",
    "vod": ""
