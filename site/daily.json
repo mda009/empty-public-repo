@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "date": "2026-12-14",
- "generatedAt": "2026-12-14T00:29:58Z",
+ "generatedAt": "2026-12-14T06:30:25Z",
  "headline": "MDA009's Stellar Sunday Star Citizen stream ran nearly six hours as Monthly Grand Giveaway tickets build.",
  "news": [
   {
@@ -206,6 +206,12 @@
   ],
   "GTA VI": [
    {
+    "date": "2026-12-13",
+    "source": "GamesRadar+",
+    "title": "Rockstar says Red Dead 2's random encounters shaped a more consistent GTA VI world",
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/"
+   },
+   {
     "date": "2026-12-12",
     "source": "TweakTown",
     "title": "A modder gets Vice City running on the in-game smartphone",
@@ -228,12 +234,6 @@
     "source": "GamesRadar+",
     "title": "Rockstar uses its Game Awards win to back single-player games of every size",
     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/"
-   },
-   {
-    "date": "2026-12-10",
-    "source": "TweakTown",
-    "title": "Sales reported at 60 million in the first month",
-    "url": "https://www.tweaktown.com/news/115211/gta-6-hits-60-million-sales-in-a-month-it-took-gta-5-over-800-days-to-do-the-same/index.html"
    }
   ],
   "Warframe": [
