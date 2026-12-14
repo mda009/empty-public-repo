@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2026-12-14",
- "generatedAt": "2026-12-14T06:30:25Z",
- "headline": "MDA009's Stellar Sunday Star Citizen stream ran nearly six hours as Monthly Grand Giveaway tickets build.",
+ "generatedAt": "2026-12-14T12:30:31Z",
+ "headline": "MDA009 was off air on Monday night while Monthly Grand Giveaway tickets stay open until 9 January.",
  "news": [
   {
    "date": "2026-12-14",
@@ -176,6 +176,12 @@
    {
     "date": "2026-12-13",
     "source": "FSElite",
+    "title": "Review looks at dfflyer direct's Cleveland Burke Lakefront Airport scenery",
+    "url": "https://fselite.net/content/review-dfflyer-direct-cleveland-burke-lakefront-airport-kbkl-for-msfs-and-msfs-2024/"
+   },
+   {
+    "date": "2026-12-13",
+    "source": "FSElite",
     "title": "MM Simulations announces Akureyri Airport in Iceland",
     "url": "https://fselite.net/content/mmsimulations-tease-akureyri/"
    },
@@ -196,12 +202,6 @@
     "source": "Microsoft Flight Simulator",
     "title": "Final Weekly Briefing of 2026: Dune Ornithopter expansion free for a week",
     "url": "https://www.flightsimulator.com/december-10-2026-weekly-briefing/"
-   },
-   {
-    "date": "2026-12-10",
-    "source": "FSElite",
-    "title": "KwikFlight announces an F-117 Nighthawk for the 2024 sim",
-    "url": "https://fselite.net/content/kwikflight-announces-f-117-nighthawk-for-msfs-2024/"
    }
   ],
   "GTA VI": [
