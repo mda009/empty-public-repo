@@ -1,22 +1,22 @@
 {
  "schema": 1,
- "date": "2026-12-15",
- "generatedAt": "2026-12-15T12:34:47Z",
- "headline": "MDA009 is live with Star Citizen tonight as Monthly Grand Giveaway tickets pass 4,000.",
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-15T18:45:00Z",
+ "headline": "MDA009's Tuesday Star Citizen stream ran nearly seven hours and ended with an RSI Hermes winner.",
  "news": [
   {
-   "date": "2026-12-15",
-   "title": "MDA009 is live with Star Citizen on Tuesday night",
-   "body": "MDA009 went live at about 7:02 pm AEDT on Tuesday with Star Citizen and was still on air after 11:30 pm, more than four and a half hours in.",
+   "date": "2026-12-16",
+   "title": "MDA009's Tuesday Star Citizen stream runs nearly seven hours",
+   "body": "MDA009 went live at about 7:02 pm AEDT on Tuesday with Star Citizen and stayed on air for roughly 6 hours 50 minutes, signing off a little before 2 am Wednesday. No replay is saved yet.",
    "link": "watch.html",
    "cta": "See who is live"
   },
   {
-   "date": "2026-12-14",
-   "title": "Gold giveaway for an RSI Hermes is open",
-   "body": "A Gold giveaway for an RSI Hermes opened on Monday night with 46 members entered so far; Gold and Platinum Voyager members go in automatically. The Gold pool stands at 139,250 points against its 120,000 target.",
+   "date": "2026-12-16",
+   "title": "Gold giveaway RSI Hermes has a winner",
+   "body": "The Gold members giveaway for an RSI Hermes was drawn at about 1:20 am AEDT on Wednesday from 46 entries and went to Twitch viewer PaglaMia. The Gold pool has reset and starts building toward the next 120,000 target.",
    "link": "voyager.html",
-   "cta": "See the giveaways"
+   "cta": "See the winners"
   },
   {
    "date": "2026-12-14",
@@ -28,7 +28,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 147 entrants and 4,139 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 152 entrants and 5,348 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -42,7 +42,7 @@
   {
    "date": "2026-12-13",
    "title": "Nate10250 passes 50,000 Christmas season points",
-   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 50,734 points, about 11,000 clear of second place. The season runs until 24 December.",
+   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 50,747 points, about 11,000 clear of second place. The season runs until 24 December.",
    "link": "voyager.html",
    "cta": "See the standings"
   },
@@ -176,6 +176,24 @@
    {
     "date": "2026-12-14",
     "source": "FSElite",
+    "title": "efbX electronic flight bag opens in Priority Access with its first updates",
+    "url": "https://fselite.net/content/efbx-now-available-in-priority-access-first-updates-released/"
+   },
+   {
+    "date": "2026-12-14",
+    "source": "FSElite",
+    "title": "FlightControlReplay 6 December update widens third-party aircraft support",
+    "url": "https://fselite.net/content/flightcontrolreplay-6-december-update-improves-third-party-aircraft-support/"
+   },
+   {
+    "date": "2026-12-14",
+    "source": "FSElite",
+    "title": "Fly2High announces Bradley International scenery for MSFS 2024",
+    "url": "https://fselite.net/content/fly2high-announces-kbdl-for-msfs24/"
+   },
+   {
+    "date": "2026-12-14",
+    "source": "FSElite",
     "title": "BeyondATC air traffic control add-on leaves early access",
     "url": "https://fselite.net/content/beyondatc-officially-out-of-early-access/"
    },
@@ -184,27 +202,21 @@
     "source": "FSElite",
     "title": "VECTOR pushes its 787-9 back to the first half of 2027",
     "url": "https://fselite.net/content/vector-delays-787-9-to-first-half-of-2027/"
-   },
-   {
-    "date": "2026-12-13",
-    "source": "FSElite",
-    "title": "Review looks at dfflyer direct's Cleveland Burke Lakefront Airport scenery",
-    "url": "https://fselite.net/content/review-dfflyer-direct-cleveland-burke-lakefront-airport-kbkl-for-msfs-and-msfs-2024/"
-   },
-   {
-    "date": "2026-12-13",
-    "source": "FSElite",
-    "title": "MM Simulations announces Akureyri Airport in Iceland",
-    "url": "https://fselite.net/content/mmsimulations-tease-akureyri/"
-   },
-   {
-    "date": "2026-12-12",
-    "source": "FSElite",
-    "title": "iniBuilds details its free A350 V2 upgrade, promised before Christmas",
-    "url": "https://fselite.net/content/new-inibuilds-a350-v2-details-msfs-2024/"
    }
   ],
   "GTA VI": [
+   {
+    "date": "2026-12-15",
+    "source": "TweakTown",
+    "title": "Epic Games executives suggest AI could build a GTA VI-scale game in months",
+    "url": "https://www.tweaktown.com/news/115304/rockstar-spent-a-decade-making-gta-6-but-epic-games-execs-think-ai-could-do-it-in-months/index.html"
+   },
+   {
+    "date": "2026-12-14",
+    "source": "TweakTown",
+    "title": "Interview with a player 50 hours into an unofficial GTA VI PC port",
+    "url": "https://www.tweaktown.com/news/115286/exclusive-chat-with-a-gamer-who-has-spent-50-plus-hours-in-an-unofficial-gta-vi-pc-port/index.html"
+   },
    {
     "date": "2026-12-14",
     "source": "TweakTown",
@@ -222,18 +234,6 @@
     "source": "TweakTown",
     "title": "Custom PS2 emulator runs Vice City Stories on the in-game console",
     "url": "https://www.tweaktown.com/news/115269/vice-city-stories-runs-on-gta-6s-in-game-console-with-custom-ps2-emulator/index.html"
-   },
-   {
-    "date": "2026-12-13",
-    "source": "GamesRadar+",
-    "title": "Rockstar says Red Dead 2's random encounters shaped a more consistent GTA VI world",
-    "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/"
-   },
-   {
-    "date": "2026-12-12",
-    "source": "TweakTown",
-    "title": "A modder gets Vice City running on the in-game smartphone",
-    "url": "https://www.tweaktown.com/news/115251/someone-got-gta-vice-city-running-on-gta-vis-in-game-smartphone-because-why-not/index.html"
    }
   ],
   "Warframe": [
@@ -355,11 +355,11 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-15",
+   "lastStream": "2026-12-16",
    "followers": 2957,
    "playing": "Star Citizen",
-   "note": "Live on Tuesday 15 December from about 7:02 pm AEDT with Star Citizen, still on air late in the evening.",
-   "length": "",
+   "note": "Star Citizen stream from about 7:02 pm AEDT on Tuesday 15 December ran roughly 6 h 50 min, ending just before 2 am Wednesday with an RSI Hermes Gold giveaway draw.",
+   "length": "6 h 50 min",
    "title": "",
    "vod": ""
   },
@@ -430,9 +430,9 @@
  "streams": [
   {
    "name": "MDA009",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "game": "Star Citizen",
-   "length": "",
+   "length": "6 h 50 min",
    "title": "",
    "vod": ""
   },
