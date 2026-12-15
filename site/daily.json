@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2026-12-15",
- "generatedAt": "2026-12-15T00:35:04Z",
- "headline": "Nate10250 leads the Voyager Christmas season on 50,734 points with nine days left until it ends.",
+ "generatedAt": "2026-12-15T06:35:22Z",
+ "headline": "A new Alpha 5.0 PTU build lands as the Voyager Christmas season enters its final nine days.",
  "news": [
   {
    "date": "2026-12-14",
@@ -78,6 +78,18 @@
  "gameNews": {
   "Star Citizen": [
    {
+    "date": "2026-12-14",
+    "source": "Roberts Space Industries",
+    "title": "Alpha 5.0 PTU moves to build 13429580 for all waves",
+    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes"
+   },
+   {
+    "date": "2026-12-14",
+    "source": "Roberts Space Industries",
+    "title": "This Week in Star Citizen sets out the week of 14 December",
+    "url": "https://robertsspaceindustries.com/comm-link/transmission/21488-This-Week-In-Star-Citizen"
+   },
+   {
     "date": "2026-12-12",
     "source": "Cavalera News",
     "title": "Latest Alpha 5.0 PTU build boosts missile damage and names the MISC Raptor reward",
@@ -94,18 +106,6 @@
     "source": "Roberts Space Industries",
     "title": "Alpha 5.0 PTU moves to build 13405004 for all waves",
     "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-20"
-   },
-   {
-    "date": "2026-12-10",
-    "source": "Roberts Space Industries",
-    "title": "Luminalia 2956 festival post goes up as the daily gifts begin",
-    "url": "https://robertsspaceindustries.com/comm-link/transmission/21461-Luminalia-2956"
-   },
-   {
-    "date": "2026-12-10",
-    "source": "Roberts Space Industries",
-    "title": "Luminalia screenshot contest opens for community entries",
-    "url": "https://robertsspaceindustries.com/en/Luminalia-2956-Spirit-of-Tsikti-Efanga-Contest"
    }
   ],
   "EA Sports FC 27": [
@@ -114,6 +114,12 @@
     "source": "RealSport101",
     "title": "Team of the Week 14 predictions tip Nicolas Jackson and Lautaro Martinez",
     "url": "https://realsport101.com/article/fc-27-team-of-the-week-14-predictions-nicolas-jackson-lautaro-martnez-headline-squad"
+   },
+   {
+    "date": "2026-12-14",
+    "source": "FIFAUTeam",
+    "title": "Winter Wildcards listed to run from 18 December to 1 January",
+    "url": "https://fifauteam.com/fc-27-winter-wildcards/"
    },
    {
     "date": "2026-12-11",
@@ -132,15 +138,15 @@
     "source": "EA",
     "title": "The Grounds notes detail Party Finder, winter takeovers and a cross-server trial",
     "url": "https://www.ea.com/en/games/ea-sports-fc/fc-27/news/fc27-december-the-grounds-developer-notes"
-   },
-   {
-    "date": "2026-12-09",
-    "source": "FIFPlay",
-    "title": "Team of the Week 13 is out, led by 90-rated Bruno Fernandes and Nuno Mendes",
-    "url": "https://www.fifplay.com/fc-27-totw-13/"
    }
   ],
   "World of Warcraft": [
+   {
+    "date": "2026-12-14",
+    "source": "Blizzard",
+    "title": "Blizzard outlines Eclipse and what comes next for the Worldsoul Saga",
+    "url": "https://worldofwarcraft.blizzard.com/news/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga"
+   },
    {
     "date": "2026-12-11",
     "source": "Blizzard",
@@ -164,12 +170,6 @@
     "source": "Wowhead",
     "title": "Latest hotfixes buff Talebound classes and cut enemy health and damage",
     "url": "https://www.wowhead.com/news/talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-december-9-384173"
-   },
-   {
-    "date": "2026-12-09",
-    "source": "Blizzard",
-    "title": "World of Warcraft: Forever raids are now live",
-    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24320506"
    }
   ],
   "Microsoft Flight Simulator": [
@@ -206,6 +206,24 @@
   ],
   "GTA VI": [
    {
+    "date": "2026-12-14",
+    "source": "TweakTown",
+    "title": "Report claims GTA VI pushed 2.1 million PS4 owners to move to PS5",
+    "url": "https://www.tweaktown.com/news/115259/gta-6-convinced-2-1-million-ps4-players-to-finally-upgrade-to-ps5-report-claims/index.html"
+   },
+   {
+    "date": "2026-12-14",
+    "source": "TweakTown",
+    "title": "Xbox says players were wrongly banned over a rudely named GTA VI achievement",
+    "url": "https://www.tweaktown.com/news/115273/xbox-admits-it-banned-players-by-accident-for-unlocking-crudely-named-gta-6-achievement/index.html"
+   },
+   {
+    "date": "2026-12-14",
+    "source": "TweakTown",
+    "title": "Custom PS2 emulator runs Vice City Stories on the in-game console",
+    "url": "https://www.tweaktown.com/news/115269/vice-city-stories-runs-on-gta-6s-in-game-console-with-custom-ps2-emulator/index.html"
+   },
+   {
     "date": "2026-12-13",
     "source": "GamesRadar+",
     "title": "Rockstar says Red Dead 2's random encounters shaped a more consistent GTA VI world",
@@ -216,24 +234,6 @@
     "source": "TweakTown",
     "title": "A modder gets Vice City running on the in-game smartphone",
     "url": "https://www.tweaktown.com/news/115251/someone-got-gta-vice-city-running-on-gta-vis-in-game-smartphone-because-why-not/index.html"
-   },
-   {
-    "date": "2026-12-11",
-    "source": "VGC",
-    "title": "GTA VI takes Game of the Year and a run of other Game Awards trophies",
-    "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
-   },
-   {
-    "date": "2026-12-11",
-    "source": "TweakTown",
-    "title": "A character-swap mod lets players put Mandy in Lucia's place",
-    "url": "https://www.tweaktown.com/news/115232/gta-6-mod-swaps-lucia-for-mandy-making-it-possible-to-completely-remove-lucia/index.html"
-   },
-   {
-    "date": "2026-12-11",
-    "source": "GamesRadar+",
-    "title": "Rockstar uses its Game Awards win to back single-player games of every size",
-    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/"
    }
   ],
   "Warframe": [
@@ -314,8 +314,8 @@
   },
   {
    "date": "2026-12-18",
-   "title": "FC 27 Winter Wildcards expected to begin",
-   "note": "Follows Festive Showdowns in Ultimate Team; dates reported by FUTEvolution, not confirmed by EA"
+   "title": "FC 27 Winter Wildcards begins",
+   "note": "Ultimate Team event listed by FIFAUTeam as running 18 December to 1 January; not yet posted by EA"
   },
   {
    "date": "2026-12-21",
