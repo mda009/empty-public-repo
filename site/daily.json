@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T06:31:10Z",
- "headline": "MDA009 is live with a Star Citizen day stream that started just before noon on Wednesday.",
+ "generatedAt": "2026-12-16T12:30:34Z",
+ "headline": "MDA009's Star Citizen day stream is still going more than eleven hours after its late-morning start.",
  "news": [
   {
    "date": "2026-12-16",
-   "title": "MDA009 is live with a Star Citizen day stream",
-   "body": "MDA009 went live at about 11:55 am AEDT on Wednesday with Star Citizen and was still on air more than five and a half hours later. The Silver giveaway pool sits at 70,800 of its 72,000 target.",
+   "title": "MDA009's Star Citizen day stream passes eleven hours",
+   "body": "MDA009 went live at about 11:55 am AEDT on Wednesday with Star Citizen and was still on air at 11:30 pm. The Dreadnought turned up three times and got away each time, and the Silver giveaway pool has passed its 72,000 target at 76,800.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -35,7 +35,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 180 entrants and 8,143 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 194 entrants and 12,119 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -78,6 +78,12 @@
  "gameNews": {
   "Star Citizen": [
    {
+    "date": "2026-12-15",
+    "source": "Roberts Space Industries",
+    "title": "Alpha 5.0 PTU advances to build 13441759 for all waves",
+    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes-2"
+   },
+   {
     "date": "2026-12-14",
     "source": "Roberts Space Industries",
     "title": "Alpha 5.0 PTU moves to build 13429580 for all waves",
@@ -100,12 +106,6 @@
     "source": "Cavalera News",
     "title": "Latest Alpha 5.0 PTU build boosts missile damage and names the MISC Raptor reward",
     "url": "https://cavalera.news/articles/2026-12-12/alpha-5-0-ptu-missiles-et-torpilles-145-misc-raptor-et-pelican-nommes"
-   },
-   {
-    "date": "2026-12-11",
-    "source": "Roberts Space Industries",
-    "title": "Alpha 5.0 PTU steps up to build 13416434 for all waves",
-    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes-1"
    }
   ],
   "EA Sports FC 27": [
@@ -358,7 +358,7 @@
    "lastStream": "2026-12-16",
    "followers": 2957,
    "playing": "Star Citizen",
-   "note": "Live with a Star Citizen day stream from about 11:55 am AEDT on Wednesday 16 December; still on air at 5:30 pm.",
+   "note": "Live with a Star Citizen day stream from about 11:55 am AEDT on Wednesday 16 December; still on air at 11:30 pm, more than eleven hours in.",
    "length": "",
    "title": "DROPS | DAY STREAM | THE UNPROFESSIONALS",
    "vod": ""
