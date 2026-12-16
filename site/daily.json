@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "date": "2026-12-16",
- "generatedAt": "2026-12-15T18:45:00Z",
+ "generatedAt": "2026-12-16T00:30:15Z",
  "headline": "MDA009's Tuesday Star Citizen stream ran nearly seven hours and ended with an RSI Hermes winner.",
  "news": [
   {
@@ -90,6 +90,12 @@
     "url": "https://robertsspaceindustries.com/comm-link/transmission/21488-This-Week-In-Star-Citizen"
    },
    {
+    "date": "2026-12-14",
+    "source": "The Impound",
+    "title": "Newest Alpha 5.0 PTU build adjusts ship wakes, Nyx I weather and Pelican rewards",
+    "url": "https://theimpound.com/en-de/blogs/star-citizen-news/star-citizen-alpha-5-0-ptu-water-nyx-weather-pelican-rewards"
+   },
+   {
     "date": "2026-12-12",
     "source": "Cavalera News",
     "title": "Latest Alpha 5.0 PTU build boosts missile damage and names the MISC Raptor reward",
@@ -100,12 +106,6 @@
     "source": "Roberts Space Industries",
     "title": "Alpha 5.0 PTU steps up to build 13416434 for all waves",
     "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes-1"
-   },
-   {
-    "date": "2026-12-10",
-    "source": "Roberts Space Industries",
-    "title": "Alpha 5.0 PTU moves to build 13405004 for all waves",
-    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-20"
    }
   ],
   "EA Sports FC 27": [
