@@ -1,9 +1,16 @@
 {
  "schema": 1,
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T00:30:15Z",
- "headline": "MDA009's Tuesday Star Citizen stream ran nearly seven hours and ended with an RSI Hermes winner.",
+ "generatedAt": "2026-12-16T06:31:10Z",
+ "headline": "MDA009 is live with a Star Citizen day stream that started just before noon on Wednesday.",
  "news": [
+  {
+   "date": "2026-12-16",
+   "title": "MDA009 is live with a Star Citizen day stream",
+   "body": "MDA009 went live at about 11:55 am AEDT on Wednesday with Star Citizen and was still on air more than five and a half hours later. The Silver giveaway pool sits at 70,800 of its 72,000 target.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
   {
    "date": "2026-12-16",
    "title": "MDA009's Tuesday Star Citizen stream runs nearly seven hours",
@@ -28,7 +35,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 152 entrants and 5,348 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 180 entrants and 8,143 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -42,7 +49,7 @@
   {
    "date": "2026-12-13",
    "title": "Nate10250 passes 50,000 Christmas season points",
-   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 50,747 points, about 11,000 clear of second place. The season runs until 24 December.",
+   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 52,749 points, more than 12,000 clear of second place. The season runs until 24 December.",
    "link": "voyager.html",
    "cta": "See the standings"
   },
@@ -51,13 +58,6 @@
    "title": "CMDRSpaceRooster heads back into Dune: Awakening",
    "body": "CMDRSpaceRooster has a new Dune: Awakening broadcast saved on the channel, recorded after Friday's session. The replay is up now.",
    "link": "https://www.twitch.tv/videos/2956087451",
-   "cta": "Watch the replay"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "BigBossRobinson takes on the new Ready or Not DLC",
-   "body": "BigBossRobinson's latest saved broadcast is a Ready or Not session chasing S ranks on hard mode in the new DLC, with a giveaway running.",
-   "link": "https://www.twitch.tv/videos/2955851078",
    "cta": "Watch the replay"
   },
   {
@@ -142,6 +142,18 @@
   ],
   "World of Warcraft": [
    {
+    "date": "2026-12-15",
+    "source": "Icy Veins",
+    "title": "Midnight 12.2 PTR notes add housing showcase tools and class tuning",
+    "url": "https://www.icy-veins.com/wow/news/big-housing-update-class-tuning-profession-tweaks-midnight-12-2-ptr-development-notes-december-15th/"
+   },
+   {
+    "date": "2026-12-15",
+    "source": "Icy Veins",
+    "title": "Hotfixes boost Folio runes and restore lost Nightfallen reputation",
+    "url": "https://www.icy-veins.com/wow/news/free-nightborne-exalted-big-folio-rune-buffs-talebound-tuning-midnight-12-1-7-hotfixes-december-15th/"
+   },
+   {
     "date": "2026-12-14",
     "source": "Blizzard",
     "title": "Blizzard outlines Eclipse and what comes next for the Worldsoul Saga",
@@ -158,44 +170,32 @@
     "source": "Blizzard",
     "title": "Forever picks up another round of fixes on 11 December",
     "url": "https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-december-11-2026"
-   },
-   {
-    "date": "2026-12-11",
-    "source": "Wowhead",
-    "title": "Weekly recap covers Forever raids, a new podcast and Season 3 delve trials",
-    "url": "https://www.wowhead.com/news/wow-forever-raids-forever-podcast-midnight-season-3-delves-wow-weekly-384197"
-   },
-   {
-    "date": "2026-12-09",
-    "source": "Wowhead",
-    "title": "Latest hotfixes buff Talebound classes and cut enemy health and damage",
-    "url": "https://www.wowhead.com/news/talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-december-9-384173"
    }
   ],
   "Microsoft Flight Simulator": [
+   {
+    "date": "2026-12-15",
+    "source": "FSElite",
+    "title": "iniBuilds confirms an A330neo and shows off its A350 v2",
+    "url": "https://fselite.net/content/inibuilds-confirms-a330neo-in-development-showcases-a350-v2-trailer-and-confirms-release/"
+   },
+   {
+    "date": "2026-12-15",
+    "source": "FSElite",
+    "title": "iniBuilds A380 becomes available through the iniManager",
+    "url": "https://fselite.net/content/inibuilds-a380-released-on-inimanager/"
+   },
+   {
+    "date": "2026-12-15",
+    "source": "FSElite",
+    "title": "FSLTL traffic add-on gets its own installer for easier updates",
+    "url": "https://fselite.net/content/fsltl-launches-useful-new-installer/"
+   },
    {
     "date": "2026-12-14",
     "source": "FSElite",
     "title": "efbX electronic flight bag opens in Priority Access with its first updates",
     "url": "https://fselite.net/content/efbx-now-available-in-priority-access-first-updates-released/"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "FSElite",
-    "title": "FlightControlReplay 6 December update widens third-party aircraft support",
-    "url": "https://fselite.net/content/flightcontrolreplay-6-december-update-improves-third-party-aircraft-support/"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "FSElite",
-    "title": "Fly2High announces Bradley International scenery for MSFS 2024",
-    "url": "https://fselite.net/content/fly2high-announces-kbdl-for-msfs24/"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "FSElite",
-    "title": "BeyondATC air traffic control add-on leaves early access",
-    "url": "https://fselite.net/content/beyondatc-officially-out-of-early-access/"
    },
    {
     "date": "2026-12-14",
@@ -238,6 +238,12 @@
   ],
   "Warframe": [
    {
+    "date": "2026-12-15",
+    "source": "Warframe",
+    "title": "Hotfix 45.0.3 stops runaway status effects and reverts Mag's Magnetize change",
+    "url": "https://www.warframe.com/patch-notes/switch/45-0-3"
+   },
+   {
     "date": "2026-12-11",
     "source": "GamesRadar+",
     "title": "Tau expansion gets a spot in The Game Awards 2026 show",
@@ -260,12 +266,6 @@
     "source": "Games Press",
     "title": "Tau update is out free on all platforms with Brysko and two new modes",
     "url": "https://www.gamespress.com/en-US/Warframe-Tau-is-Now-Available-for-Free-on-All-Platforms"
-   },
-   {
-    "date": "2026-12-09",
-    "source": "Warframe",
-    "title": "TennoGen Tau community cosmetics arrive alongside the update",
-    "url": "https://www.warframe.com/en/news/tennogen-tau-available-now"
    }
   ],
   "Rainbow Six Siege": [
@@ -358,9 +358,9 @@
    "lastStream": "2026-12-16",
    "followers": 2957,
    "playing": "Star Citizen",
-   "note": "Star Citizen stream from about 7:02 pm AEDT on Tuesday 15 December ran roughly 6 h 50 min, ending just before 2 am Wednesday with an RSI Hermes Gold giveaway draw.",
-   "length": "6 h 50 min",
-   "title": "",
+   "note": "Live with a Star Citizen day stream from about 11:55 am AEDT on Wednesday 16 December; still on air at 5:30 pm.",
+   "length": "",
+   "title": "DROPS | DAY STREAM | THE UNPROFESSIONALS",
    "vod": ""
   },
   "BigBossRobinson": {
@@ -432,8 +432,16 @@
    "name": "MDA009",
    "date": "2026-12-16",
    "game": "Star Citizen",
+   "length": "",
+   "title": "DROPS | DAY STREAM | THE UNPROFESSIONALS",
+   "vod": ""
+  },
+  {
+   "name": "MDA009",
+   "date": "2026-12-16",
+   "game": "Star Citizen",
    "length": "6 h 50 min",
-   "title": "",
+   "title": "DROPS | REROLL GIVEAWAY TODAY RSI HERMES | THE UNPROFESSIONALS",
    "vod": ""
   },
   {
