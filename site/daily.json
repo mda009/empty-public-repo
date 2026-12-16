@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "date": "2026-12-16",
- "generatedAt": "2026-12-16T12:30:34Z",
- "headline": "MDA009's Star Citizen day stream is still going more than eleven hours after its late-morning start.",
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-16T18:30:41Z",
+ "headline": "MDA009's Star Citizen day stream ran past fourteen hours, wrapping up after 2 am Thursday.",
  "news": [
   {
-   "date": "2026-12-16",
-   "title": "MDA009's Star Citizen day stream passes eleven hours",
-   "body": "MDA009 went live at about 11:55 am AEDT on Wednesday with Star Citizen and was still on air at 11:30 pm. The Dreadnought turned up three times and got away each time, and the Silver giveaway pool has passed its 72,000 target at 76,800.",
+   "date": "2026-12-17",
+   "title": "MDA009's Star Citizen day stream runs past fourteen hours",
+   "body": "MDA009 went live at about 11:55 am AEDT on Wednesday with Star Citizen and stayed on air for roughly 14 hours 15 minutes, wrapping up a little after 2 am Thursday. The Dreadnought got away three times and the Silver giveaway pool has climbed to 78,000.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -35,7 +35,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 194 entrants and 12,119 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 199 entrants and 14,072 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -315,7 +315,7 @@
   {
    "date": "2026-12-18",
    "title": "FC 27 Winter Wildcards begins",
-   "note": "Ultimate Team event listed by FIFAUTeam as running 18 December to 1 January; not yet posted by EA"
+   "note": "Ultimate Team event runs 18 December to 1 January; dates confirmed by EA, per FIFPlay"
   },
   {
    "date": "2026-12-21",
@@ -355,11 +355,11 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-16",
+   "lastStream": "2026-12-17",
    "followers": 2957,
    "playing": "Star Citizen",
-   "note": "Live with a Star Citizen day stream from about 11:55 am AEDT on Wednesday 16 December; still on air at 11:30 pm, more than eleven hours in.",
-   "length": "",
+   "note": "Star Citizen day stream started about 11:55 am AEDT on Wednesday 16 December and ran roughly 14 hours 15 minutes, ending a little after 2 am Thursday. No replay is saved.",
+   "length": "14 h 15 min",
    "title": "DROPS | DAY STREAM | THE UNPROFESSIONALS",
    "vod": ""
   },
@@ -430,9 +430,9 @@
  "streams": [
   {
    "name": "MDA009",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "game": "Star Citizen",
-   "length": "",
+   "length": "14 h 15 min",
    "title": "DROPS | DAY STREAM | THE UNPROFESSIONALS",
    "vod": ""
   },
