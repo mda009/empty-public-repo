@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "date": "2026-12-17",
- "generatedAt": "2026-12-17T06:26:30Z",
- "headline": "MDA009 is back live with Star Citizen this afternoon, and the crew downed the Dreadnought.",
+ "generatedAt": "2026-12-17T12:31:32Z",
+ "headline": "MDA009 is still live with Star Citizen late Thursday, with three Dreadnought wins on the day.",
  "news": [
   {
    "date": "2026-12-17",
-   "title": "MDA009 back live with Star Citizen on Thursday afternoon",
-   "body": "MDA009 went live again at about 12 pm AEDT on Thursday with Star Citizen and was still on air after 5 pm. The crew beat the Dreadnought at about 1:20 pm, and the Silver giveaway pool has passed its 72,000 target.",
+   "title": "MDA009's Thursday Star Citizen stream runs late into the night",
+   "body": "MDA009 went live at about 12 pm AEDT on Thursday with Star Citizen and was still on air after 11 pm. The crew beat the Dreadnought three times, at about 1:20 pm, 10:22 pm and 10:42 pm, and the Silver giveaway pool sits at 79,200 against its 72,000 target.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -20,8 +20,8 @@
   },
   {
    "date": "2026-12-17",
-   "title": "Nate10250 passes 60,000 Christmas season points",
-   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 60,950 points, more than 20,000 clear of second place. The season runs until 24 December.",
+   "title": "Nate10250 passes 65,000 Christmas season points",
+   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 65,381 points, about 25,000 clear of second place. The season runs until 24 December.",
    "link": "voyager.html",
    "cta": "See the standings"
   },
@@ -49,7 +49,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 217 entrants and 17,266 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 229 entrants and 21,890 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -174,6 +174,12 @@
   ],
   "Microsoft Flight Simulator": [
    {
+    "date": "2026-12-17",
+    "source": "FSElite",
+    "title": "X-Codr Designs announces Telluride Regional Airport for MSFS 2024",
+    "url": "https://fselite.net/content/x-codr-designs-announces-telluride-regional-airport-ktex-for-msfs-2024/"
+   },
+   {
     "date": "2026-12-15",
     "source": "FSElite",
     "title": "iniBuilds confirms an A330neo and shows off its A350 v2",
@@ -196,12 +202,6 @@
     "source": "FSElite",
     "title": "efbX electronic flight bag opens in Priority Access with its first updates",
     "url": "https://fselite.net/content/efbx-now-available-in-priority-access-first-updates-released/"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "FSElite",
-    "title": "VECTOR pushes its 787-9 back to the first half of 2027",
-    "url": "https://fselite.net/content/vector-delays-787-9-to-first-half-of-2027/"
    }
   ],
   "GTA VI": [
@@ -270,6 +270,12 @@
   ],
   "Rainbow Six Siege": [
    {
+    "date": "2026-12-15",
+    "source": "MP1st",
+    "title": "Y11S4.1 update tweaks Osa, Flores and Thorn and speeds up PC launch",
+    "url": "https://mp1st.com/title-updates-and-patches/rainbow-six-siege-update-y11s4-1-released-december-15"
+   },
+   {
     "date": "2026-12-14",
     "source": "Ubisoft",
     "title": "Third wave of Year 11 Season 4 pro team skins lands in the store",
@@ -292,12 +298,6 @@
     "source": "Ubisoft",
     "title": "Dev blog explains the split into Ranked Solo/Duo and Ranked Flex",
     "url": "https://www.ubisoft.com/en-au/game/rainbow-six/siege/news-updates/374ks7gA7HjpWypiMzxzWp/dev-blog-ranked-soloduo-and-ranked-flex"
-   },
-   {
-    "date": "2026-12-03",
-    "source": "The Loadout",
-    "title": "Doc rework replaces the Stim Pistol with a remote-healing E-HEAL Monitor",
-    "url": "https://theloadout.com/rainbow-six-siege-doc-rework-swaps-stim-pistol-for-e-heal-monitor"
    }
   ]
  },
@@ -358,7 +358,7 @@
    "lastStream": "2026-12-17",
    "followers": 2979,
    "playing": "Star Citizen",
-   "note": "Live with Star Citizen from about 12 pm AEDT on Thursday 17 December and still on air after 5 pm. The previous day stream ran about 14 hours 15 minutes.",
+   "note": "Live with Star Citizen from about 12 pm AEDT on Thursday 17 December and still on air after 11 pm. The previous day stream ran about 14 hours 15 minutes.",
    "length": "",
    "title": "",
    "vod": ""
@@ -419,9 +419,9 @@
   },
   "Nate10250": {
    "lastStream": null,
-   "followers": 119,
+   "followers": 118,
    "playing": "",
-   "note": "Leads the Voyager Christmas 2026 season standings on MDA009's stream with more than 50,000 points.",
+   "note": "Leads the Voyager Christmas 2026 season standings on MDA009's stream with more than 65,000 points.",
    "length": "",
    "title": "",
    "vod": ""
