@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "date": "2026-12-17",
- "generatedAt": "2026-12-17T12:31:32Z",
- "headline": "MDA009 is still live with Star Citizen late Thursday, with three Dreadnought wins on the day.",
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-17T18:40:45Z",
+ "headline": "MDA009's Thursday Star Citizen stream ran close to twelve hours with three Dreadnought wins.",
  "news": [
   {
    "date": "2026-12-17",
-   "title": "MDA009's Thursday Star Citizen stream runs late into the night",
-   "body": "MDA009 went live at about 12 pm AEDT on Thursday with Star Citizen and was still on air after 11 pm. The crew beat the Dreadnought three times, at about 1:20 pm, 10:22 pm and 10:42 pm, and the Silver giveaway pool sits at 79,200 against its 72,000 target.",
+   "title": "MDA009's Thursday Star Citizen stream runs nearly twelve hours",
+   "body": "MDA009 went live at about 12:10 pm AEDT on Thursday with Star Citizen and stayed on air for roughly 11 hours 40 minutes, signing off around midnight. The crew beat the Dreadnought three times and the Silver giveaway pool sits at 79,200 against its 72,000 target.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -21,7 +21,7 @@
   {
    "date": "2026-12-17",
    "title": "Nate10250 passes 65,000 Christmas season points",
-   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 65,381 points, about 25,000 clear of second place. The season runs until 24 December.",
+   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 65,382 points, about 25,000 clear of second place, and took Stream MVP again on Thursday. The season runs until 24 December.",
    "link": "voyager.html",
    "cta": "See the standings"
   },
@@ -49,7 +49,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 229 entrants and 21,890 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 231 entrants and 22,324 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -142,6 +142,18 @@
   ],
   "World of Warcraft": [
    {
+    "date": "2026-12-17",
+    "source": "Wowhead",
+    "title": "Review questions the Balance Druid tier set coming in Patch 12.2",
+    "url": "https://wowhead.com/news/will-void-damage-throw-off-the-balance-of-balance-druids-patch-12-2-tier-set-384274"
+   },
+   {
+    "date": "2026-12-16",
+    "source": "Blizzard",
+    "title": "WoW: Forever hotfixes ease Barrow Deeps encounters and fix a Fury Warrior bug",
+    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
+   },
+   {
     "date": "2026-12-16",
     "source": "Wowhead",
     "title": "Second DDoS attack in two days hits Midnight and Forever for about an hour",
@@ -158,18 +170,6 @@
     "source": "Icy Veins",
     "title": "Hotfixes boost Folio runes and restore lost Nightfallen reputation",
     "url": "https://www.icy-veins.com/wow/news/free-nightborne-exalted-big-folio-rune-buffs-talebound-tuning-midnight-12-1-7-hotfixes-december-15th/"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "Blizzard",
-    "title": "Blizzard outlines Eclipse and what comes next for the Worldsoul Saga",
-    "url": "https://worldofwarcraft.blizzard.com/news/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga"
-   },
-   {
-    "date": "2026-12-11",
-    "source": "Blizzard",
-    "title": "Hotfixes for 11 December cover Midnight, Classic, Season of Discovery and Hardcore",
-    "url": "https://worldofwarcraft.blizzard.com/news/24315749/hotfixes-december-11-2026"
    }
   ],
   "Microsoft Flight Simulator": [
@@ -206,6 +206,12 @@
   ],
   "GTA VI": [
    {
+    "date": "2026-12-17",
+    "source": "TweakTown",
+    "title": "GTA VI credited with helping push US games spending to a record month",
+    "url": "https://www.tweaktown.com/news/115346/gta-6-helps-drive-record-dollars7-1-billion-spend-in-us-market/index.html"
+   },
+   {
     "date": "2026-12-15",
     "source": "TweakTown",
     "title": "Unofficial PC port update claims up to 20 percent better performance",
@@ -228,12 +234,6 @@
     "source": "TweakTown",
     "title": "Report claims GTA VI pushed 2.1 million PS4 owners to move to PS5",
     "url": "https://www.tweaktown.com/news/115259/gta-6-convinced-2-1-million-ps4-players-to-finally-upgrade-to-ps5-report-claims/index.html"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "TweakTown",
-    "title": "Xbox says players were wrongly banned over a rudely named GTA VI achievement",
-    "url": "https://www.tweaktown.com/news/115273/xbox-admits-it-banned-players-by-accident-for-unlocking-crudely-named-gta-6-achievement/index.html"
    }
   ],
   "Warframe": [
@@ -303,19 +303,9 @@
  },
  "events": [
   {
-   "date": "2026-12-17",
-   "title": "Free week for MSFS Dune Ornithopter expansion ends",
-   "note": "Goes on sale in the in-sim Marketplace from 10 am PT (5 am AEDT on 18 December)"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "FC 27 Festive Showdowns and Team of the Year voting",
-   "note": "Ultimate Team event covers matches from 17 to 22 December; TOTY voting opens in-game, per EA"
-  },
-  {
    "date": "2026-12-18",
    "title": "FC 27 Winter Wildcards begins",
-   "note": "Ultimate Team event runs 18 December to 1 January; dates confirmed by EA, per FIFPlay"
+   "note": "Ultimate Team event runs 18 December to 1 January; first team expected about 5 am AEDT on 19 December, per FIFPlay"
   },
   {
    "date": "2026-12-21",
@@ -331,6 +321,11 @@
    "date": "2026-12-22",
    "title": "Star Citizen Luminalia daily gifts wrap up",
    "note": "13 days of daily gifts starting 10 December, per Elyxir"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "FC 27 Festive Showdowns match window closes",
+   "note": "Ultimate Team event tied to real matches from 17 to 22 December, per EA"
   },
   {
    "date": "2026-12-24",
@@ -358,8 +353,8 @@
    "lastStream": "2026-12-17",
    "followers": 2979,
    "playing": "Star Citizen",
-   "note": "Live with Star Citizen from about 12 pm AEDT on Thursday 17 December and still on air after 11 pm. The previous day stream ran about 14 hours 15 minutes.",
-   "length": "",
+   "note": "Went live with Star Citizen at about 12:10 pm AEDT on Thursday 17 December and ran roughly 11 hours 40 minutes, ending around midnight. No replay is saved.",
+   "length": "11 h 40 min",
    "title": "",
    "vod": ""
   },
@@ -432,7 +427,7 @@
    "name": "MDA009",
    "date": "2026-12-17",
    "game": "Star Citizen",
-   "length": "",
+   "length": "11 h 40 min",
    "title": "",
    "vod": ""
   },
