@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "date": "2026-12-17",
- "generatedAt": "2026-12-16T18:30:41Z",
+ "generatedAt": "2026-12-17T00:35:30Z",
  "headline": "MDA009's Star Citizen day stream ran past fourteen hours, wrapping up after 2 am Thursday.",
  "news": [
   {
@@ -78,6 +78,18 @@
  "gameNews": {
   "Star Citizen": [
    {
+    "date": "2026-12-16",
+    "source": "Roberts Space Industries",
+    "title": "Roadmap Roundup for 16 December posted ahead of Alpha 5.0",
+    "url": "https://robertsspaceindustries.com/comm-link/transmission/21487-Roadmap-Roundup-December-16-2026"
+   },
+   {
+    "date": "2026-12-16",
+    "source": "Roberts Space Industries",
+    "title": "Behind the Ships episode turns to the Origin M60",
+    "url": "https://robertsspaceindustries.com/comm-link/transmission/21493-Behind-The-Ships"
+   },
+   {
     "date": "2026-12-15",
     "source": "Roberts Space Industries",
     "title": "Alpha 5.0 PTU advances to build 13441759 for all waves",
@@ -94,18 +106,6 @@
     "source": "Roberts Space Industries",
     "title": "This Week in Star Citizen sets out the week of 14 December",
     "url": "https://robertsspaceindustries.com/comm-link/transmission/21488-This-Week-In-Star-Citizen"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "The Impound",
-    "title": "Newest Alpha 5.0 PTU build adjusts ship wakes, Nyx I weather and Pelican rewards",
-    "url": "https://theimpound.com/en-de/blogs/star-citizen-news/star-citizen-alpha-5-0-ptu-water-nyx-weather-pelican-rewards"
-   },
-   {
-    "date": "2026-12-12",
-    "source": "Cavalera News",
-    "title": "Latest Alpha 5.0 PTU build boosts missile damage and names the MISC Raptor reward",
-    "url": "https://cavalera.news/articles/2026-12-12/alpha-5-0-ptu-missiles-et-torpilles-145-misc-raptor-et-pelican-nommes"
    }
   ],
   "EA Sports FC 27": [
@@ -208,6 +208,12 @@
    {
     "date": "2026-12-15",
     "source": "TweakTown",
+    "title": "Unofficial PC port update claims up to 20 percent better performance",
+    "url": "https://www.tweaktown.com/news/115303/gta-6-unofficial-vodka-pc-port-gains-up-to-20-percent-performance-and-exceeds-40-fps-with-ray-tracing-on-rtx-5080/index.html"
+   },
+   {
+    "date": "2026-12-15",
+    "source": "TweakTown",
     "title": "Epic Games executives suggest AI could build a GTA VI-scale game in months",
     "url": "https://www.tweaktown.com/news/115304/rockstar-spent-a-decade-making-gta-6-but-epic-games-execs-think-ai-could-do-it-in-months/index.html"
    },
@@ -228,15 +234,15 @@
     "source": "TweakTown",
     "title": "Xbox says players were wrongly banned over a rudely named GTA VI achievement",
     "url": "https://www.tweaktown.com/news/115273/xbox-admits-it-banned-players-by-accident-for-unlocking-crudely-named-gta-6-achievement/index.html"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "TweakTown",
-    "title": "Custom PS2 emulator runs Vice City Stories on the in-game console",
-    "url": "https://www.tweaktown.com/news/115269/vice-city-stories-runs-on-gta-6s-in-game-console-with-custom-ps2-emulator/index.html"
    }
   ],
   "Warframe": [
+   {
+    "date": "2026-12-16",
+    "source": "Warframe",
+    "title": "Hotfix 45.0.4 undoes the status chance change and lifts Tau mod drop rates",
+    "url": "https://www.warframe.com/patch-notes/pc/45-0-4"
+   },
    {
     "date": "2026-12-15",
     "source": "Warframe",
@@ -260,12 +266,6 @@
     "source": "MP1st",
     "title": "Update 45 rundown: Tau quest, Fornax and Perita regions, new missions and weapons",
     "url": "https://mp1st.com/title-updates-and-patches/warframe-update-45-tau-released-on-december-9"
-   },
-   {
-    "date": "2026-12-09",
-    "source": "Games Press",
-    "title": "Tau update is out free on all platforms with Brysko and two new modes",
-    "url": "https://www.gamespress.com/en-US/Warframe-Tau-is-Now-Available-for-Free-on-All-Platforms"
    }
   ],
   "Rainbow Six Siege": [
