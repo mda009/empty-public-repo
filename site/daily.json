@@ -1,15 +1,29 @@
 {
  "schema": 1,
  "date": "2026-12-17",
- "generatedAt": "2026-12-17T00:35:30Z",
- "headline": "MDA009's Star Citizen day stream ran past fourteen hours, wrapping up after 2 am Thursday.",
+ "generatedAt": "2026-12-17T06:26:30Z",
+ "headline": "MDA009 is back live with Star Citizen this afternoon, and the crew downed the Dreadnought.",
  "news": [
+  {
+   "date": "2026-12-17",
+   "title": "MDA009 back live with Star Citizen on Thursday afternoon",
+   "body": "MDA009 went live again at about 12 pm AEDT on Thursday with Star Citizen and was still on air after 5 pm. The crew beat the Dreadnought at about 1:20 pm, and the Silver giveaway pool has passed its 72,000 target.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
   {
    "date": "2026-12-17",
    "title": "MDA009's Star Citizen day stream runs past fourteen hours",
    "body": "MDA009 went live at about 11:55 am AEDT on Wednesday with Star Citizen and stayed on air for roughly 14 hours 15 minutes, wrapping up a little after 2 am Thursday. The Dreadnought got away three times and the Silver giveaway pool has climbed to 78,000.",
    "link": "watch.html",
    "cta": "See who is live"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Nate10250 passes 60,000 Christmas season points",
+   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 60,950 points, more than 20,000 clear of second place. The season runs until 24 December.",
+   "link": "voyager.html",
+   "cta": "See the standings"
   },
   {
    "date": "2026-12-16",
@@ -35,7 +49,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 199 entrants and 14,072 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 217 entrants and 17,266 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -45,20 +59,6 @@
    "body": "The Drake Marauder LTI Game Package was drawn just before 1 am AEDT on Sunday and went to Twitch viewer CinnagarSoulforge. Saturday's stream also gave away a First Flight Starter Pack and a Derivation monthly bundle.",
    "link": "voyager.html",
    "cta": "See the winners"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Nate10250 passes 50,000 Christmas season points",
-   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 52,749 points, more than 12,000 clear of second place. The season runs until 24 December.",
-   "link": "voyager.html",
-   "cta": "See the standings"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "CMDRSpaceRooster heads back into Dune: Awakening",
-   "body": "CMDRSpaceRooster has a new Dune: Awakening broadcast saved on the channel, recorded after Friday's session. The replay is up now.",
-   "link": "https://www.twitch.tv/videos/2956087451",
-   "cta": "Watch the replay"
   },
   {
    "date": "2026-12-07",
@@ -90,16 +90,16 @@
     "url": "https://robertsspaceindustries.com/comm-link/transmission/21493-Behind-The-Ships"
    },
    {
+    "date": "2026-12-16",
+    "source": "Roberts Space Industries",
+    "title": "Origin M60 revealed with its own Q&A post",
+    "url": "https://robertsspaceindustries.com/comm-link/transmission/21468-Origin-M60"
+   },
+   {
     "date": "2026-12-15",
     "source": "Roberts Space Industries",
     "title": "Alpha 5.0 PTU advances to build 13441759 for all waves",
     "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes-2"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "Roberts Space Industries",
-    "title": "Alpha 5.0 PTU moves to build 13429580 for all waves",
-    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes"
    },
    {
     "date": "2026-12-14",
@@ -110,10 +110,10 @@
   ],
   "EA Sports FC 27": [
    {
-    "date": "2026-12-14",
-    "source": "RealSport101",
-    "title": "Team of the Week 14 predictions tip Nicolas Jackson and Lautaro Martinez",
-    "url": "https://realsport101.com/article/fc-27-team-of-the-week-14-predictions-nicolas-jackson-lautaro-martnez-headline-squad"
+    "date": "2026-12-16",
+    "source": "SoccerGaming",
+    "title": "Team of the Week 14 arrives with a 90-rated Claudia Pina in front",
+    "url": "https://soccergaming.com/fc-27-team-of-the-week-14-full-player-list"
    },
    {
     "date": "2026-12-14",
@@ -142,6 +142,12 @@
   ],
   "World of Warcraft": [
    {
+    "date": "2026-12-16",
+    "source": "Wowhead",
+    "title": "Second DDoS attack in two days hits Midnight and Forever for about an hour",
+    "url": "https://www.wowhead.com/news/blizzard-under-ddos-attack-december-16th-384266"
+   },
+   {
     "date": "2026-12-15",
     "source": "Icy Veins",
     "title": "Midnight 12.2 PTR notes add housing showcase tools and class tuning",
@@ -164,12 +170,6 @@
     "source": "Blizzard",
     "title": "Hotfixes for 11 December cover Midnight, Classic, Season of Discovery and Hardcore",
     "url": "https://worldofwarcraft.blizzard.com/news/24315749/hotfixes-december-11-2026"
-   },
-   {
-    "date": "2026-12-11",
-    "source": "Blizzard",
-    "title": "Forever picks up another round of fixes on 11 December",
-    "url": "https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-december-11-2026"
    }
   ],
   "Microsoft Flight Simulator": [
@@ -356,11 +356,11 @@
  "partners": {
   "MDA009": {
    "lastStream": "2026-12-17",
-   "followers": 2957,
+   "followers": 2979,
    "playing": "Star Citizen",
-   "note": "Star Citizen day stream started about 11:55 am AEDT on Wednesday 16 December and ran roughly 14 hours 15 minutes, ending a little after 2 am Thursday. No replay is saved.",
-   "length": "14 h 15 min",
-   "title": "DROPS | DAY STREAM | THE UNPROFESSIONALS",
+   "note": "Live with Star Citizen from about 12 pm AEDT on Thursday 17 December and still on air after 5 pm. The previous day stream ran about 14 hours 15 minutes.",
+   "length": "",
+   "title": "",
    "vod": ""
   },
   "BigBossRobinson": {
@@ -428,6 +428,14 @@
   }
  },
  "streams": [
+  {
+   "name": "MDA009",
+   "date": "2026-12-17",
+   "game": "Star Citizen",
+   "length": "",
+   "title": "",
+   "vod": ""
+  },
   {
    "name": "MDA009",
    "date": "2026-12-17",
