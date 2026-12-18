@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "date": "2026-12-18",
- "generatedAt": "2026-12-18T06:30:22Z",
- "headline": "MDA009 is live with a Star Citizen day stream on Friday while the crew waits for Alpha 5.0.",
+ "generatedAt": "2026-12-18T12:35:09Z",
+ "headline": "MDA009's Friday Star Citizen day stream has passed eleven hours and is still going late tonight.",
  "news": [
   {
    "date": "2026-12-18",
-   "title": "MDA009 live with a Friday Star Citizen day stream",
-   "body": "MDA009 went live at about 12:15 pm AEDT on Friday with Star Citizen and was still on air more than five hours later, around 5:30 pm. The Dreadnought has escaped twice so far today.",
+   "title": "MDA009's Friday Star Citizen stream passes eleven hours",
+   "body": "MDA009 went live at about 12:15 pm AEDT on Friday with Star Citizen and was still on air more than eleven hours later, around 11:30 pm. The Dreadnought has escaped four times today and the Silver giveaway pool is up to 80,400.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -28,7 +28,7 @@
   {
    "date": "2026-12-17",
    "title": "Nate10250 passes 65,000 Christmas season points",
-   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 65,382 points, about 25,000 clear of second place, and took Stream MVP again on Thursday. The season runs until 24 December.",
+   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 65,459 points, more than 23,000 clear of second place. The season runs until 24 December.",
    "link": "voyager.html",
    "cta": "See the standings"
   },
@@ -49,7 +49,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 244 entrants and 25,132 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 258 entrants and 29,528 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -92,6 +92,12 @@
    {
     "date": "2026-12-16",
     "source": "The Impound",
+    "title": "Alpha 5.0 PTU sends impounded Nyx I ships to a different station",
+    "url": "https://theimpound.com/en-de/blogs/star-citizen-news/star-citizen-5-0-ptu-nyx-i-impounded-ships-delta"
+   },
+   {
+    "date": "2026-12-16",
+    "source": "The Impound",
     "title": "Squadron 42 passes a million pre-sales; owners get an M60 paint",
     "url": "https://theimpound.com/en-de/blogs/star-citizen-news/squadron-42-one-million-pre-sales-m60-agent-noir"
    },
@@ -100,12 +106,6 @@
     "source": "The Impound",
     "title": "Squadron 42 gets a 30 June 2027 release date",
     "url": "https://theimpound.com/en-de/blogs/star-citizen-news/squadron-42-release-date-30-june-2027"
-   },
-   {
-    "date": "2026-12-16",
-    "source": "Roberts Space Industries",
-    "title": "Behind the Ships episode turns to the Origin M60",
-    "url": "https://robertsspaceindustries.com/comm-link/transmission/21493-Behind-The-Ships"
    }
   ],
   "EA Sports FC 27": [
@@ -148,10 +148,16 @@
     "url": "https://wowhead.com/news/will-void-damage-throw-off-the-balance-of-balance-druids-patch-12-2-tier-set-384274"
    },
    {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "Blizzard",
-    "title": "WoW: Forever hotfixes ease Barrow Deeps encounters and fix a Fury Warrior bug",
-    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
+    "title": "Players reminded to finish Midnight Season 2 tasks before the season ends",
+    "url": "https://worldofwarcraft.blizzard.com/news/24315651/complete-your-wow-midnight-season-2-tasks-before-time-runs-out"
+   },
+   {
+    "date": "2026-12-17",
+    "source": "Blizzard",
+    "title": "WoW: Forever hotfix notes updated for 17 December",
+    "url": "https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-december-17-2026"
    },
    {
     "date": "2026-12-16",
@@ -164,12 +170,6 @@
     "source": "Blizzard",
     "title": "WoW: Forever Hardcore ruleset dated for 4 February",
     "url": "https://worldofwarcraft.blizzard.com/news/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-4-february"
-   },
-   {
-    "date": "2026-12-15",
-    "source": "Icy Veins",
-    "title": "Midnight 12.2 PTR notes add housing showcase tools and class tuning",
-    "url": "https://www.icy-veins.com/wow/news/big-housing-update-class-tuning-profession-tweaks-midnight-12-2-ptr-development-notes-december-15th/"
    }
   ],
   "Microsoft Flight Simulator": [
@@ -178,6 +178,12 @@
     "source": "FSElite",
     "title": "Aerosoft pushes out a fresh update for its A330neo",
     "url": "https://fselite.net/content/aerosoft-a330neo-gets-new-update/"
+   },
+   {
+    "date": "2026-12-17",
+    "source": "FSElite",
+    "title": "StrataSim Designs outlines its StrataFx effects and previews a control app",
+    "url": "https://fselite.net/content/stratasim-designs-details-stratafx-and-previews-stratactrl-app/"
    },
    {
     "date": "2026-12-17",
@@ -196,12 +202,6 @@
     "source": "FSElite",
     "title": "iniBuilds A380 becomes available through the iniManager",
     "url": "https://fselite.net/content/inibuilds-a380-released-on-inimanager/"
-   },
-   {
-    "date": "2026-12-15",
-    "source": "FSElite",
-    "title": "FSLTL traffic add-on gets its own installer for easier updates",
-    "url": "https://fselite.net/content/fsltl-launches-useful-new-installer/"
    }
   ],
   "GTA VI": [
@@ -238,6 +238,12 @@
   ],
   "Warframe": [
    {
+    "date": "2026-12-17",
+    "source": "Warframe",
+    "title": "Hotfix 45.0.5 boosts Fornax enemy spawns and Chimeric Distillate drops",
+    "url": "https://www.warframe.com/patch-notes/xbox/45-0-5"
+   },
+   {
     "date": "2026-12-16",
     "source": "Warframe",
     "title": "Hotfix 45.0.4 undoes the status chance change and lifts Tau mod drop rates",
@@ -260,12 +266,6 @@
     "source": "Warframe",
     "title": "Hotfix 45.0.2 tones down Fornax lightning flashes and clears more quest blockers",
     "url": "https://www.warframe.com/en/patch-notes/pc/45-0-2"
-   },
-   {
-    "date": "2026-12-09",
-    "source": "MP1st",
-    "title": "Update 45 rundown: Tau quest, Fornax and Perita regions, new missions and weapons",
-    "url": "https://mp1st.com/title-updates-and-patches/warframe-update-45-tau-released-on-december-9"
    }
   ],
   "Rainbow Six Siege": [
@@ -333,19 +333,24 @@
    "note": "11 pm AEDT on MDA009's stream"
   },
   {
+   "date": "2026-12-25",
+   "title": "FC 27 Winter Wildcards Team 2 expected",
+   "note": "Second squad anticipated on 25 December but not confirmed by EA, per FIFPlay"
+  },
+  {
    "date": "2027-01-02",
    "title": "Star Citizen Luminalia Twitch Drops end",
    "note": "Drops campaign runs 10 December to 2 January, per The Impound"
   },
   {
+   "date": "2027-01-05",
+   "title": "World of Warcraft holiday sale ends",
+   "note": "Up to 50 percent off Midnight and more through 5 January, per Blizzard"
+  },
+  {
    "date": "2027-01-06",
    "title": "Warframe Tennobaum 2026 ends",
    "note": "Seasonal gifting event that began on 1 December"
-  },
-  {
-   "date": "2027-01-09",
-   "title": "Monthly Grand Giveaway ticket collection closes",
-   "note": "11 pm AEDT; collect tickets with !entergiveaway on MDA009's stream"
   }
  ],
  "partners": {
@@ -353,7 +358,7 @@
    "lastStream": "2026-12-18",
    "followers": 2979,
    "playing": "Star Citizen",
-   "note": "Went live with Star Citizen at about 12:15 pm AEDT on Friday 18 December and was still on air at about 5:30 pm.",
+   "note": "Went live with Star Citizen at about 12:15 pm AEDT on Friday 18 December and was still on air at about 11:30 pm.",
    "length": "",
    "title": "DROPS | 5.0 WAITING ROOM | DAY STREAM | THE UNPROFESSIONALS",
    "vod": ""
