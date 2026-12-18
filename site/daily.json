@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "date": "2026-12-18",
- "generatedAt": "2026-12-18T12:35:09Z",
- "headline": "MDA009's Friday Star Citizen day stream has passed eleven hours and is still going late tonight.",
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-18T18:30:15Z",
+ "headline": "Alpha 5.0 is at release candidate stage and the Voyager Christmas season ends on Thursday.",
  "news": [
   {
    "date": "2026-12-18",
@@ -78,6 +78,18 @@
  "gameNews": {
   "Star Citizen": [
    {
+    "date": "2026-12-18",
+    "source": "The Impound",
+    "title": "Alpha 5.0 release candidate widens Nyx I mining and repairs empty mission boards",
+    "url": "https://theimpound.com/en-de/blogs/star-citizen-news/star-citizen-alpha-5-0-rc1-nyx-mining-and-mission-boards"
+   },
+   {
+    "date": "2026-12-18",
+    "source": "The Impound",
+    "title": "Alpha 5.0 VR work adds a Theatre Mode and its own graphics settings",
+    "url": "https://theimpound.com/en-de/blogs/star-citizen-news/star-citizen-5-0-vr-theatre-mode-graphics-settings"
+   },
+   {
     "date": "2026-12-17",
     "source": "Roberts Space Industries",
     "title": "Alpha 5.0 reaches its first release candidate on the PTU for all waves",
@@ -88,18 +100,6 @@
     "source": "Roberts Space Industries",
     "title": "Roadmap Roundup for 16 December posted ahead of Alpha 5.0",
     "url": "https://robertsspaceindustries.com/comm-link/transmission/21487-Roadmap-Roundup-December-16-2026"
-   },
-   {
-    "date": "2026-12-16",
-    "source": "The Impound",
-    "title": "Alpha 5.0 PTU sends impounded Nyx I ships to a different station",
-    "url": "https://theimpound.com/en-de/blogs/star-citizen-news/star-citizen-5-0-ptu-nyx-i-impounded-ships-delta"
-   },
-   {
-    "date": "2026-12-16",
-    "source": "The Impound",
-    "title": "Squadron 42 passes a million pre-sales; owners get an M60 paint",
-    "url": "https://theimpound.com/en-de/blogs/star-citizen-news/squadron-42-one-million-pre-sales-m60-agent-noir"
    },
    {
     "date": "2026-12-16",
@@ -142,6 +142,18 @@
   ],
   "World of Warcraft": [
    {
+    "date": "2026-12-18",
+    "source": "Wowhead",
+    "title": "Logs suggest the listed Elder Minderel nerf in Forever's Hyjal Summit never applied",
+    "url": "https://wowhead.com/forever/news/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all-384294"
+   },
+   {
+    "date": "2026-12-17",
+    "source": "Wowhead",
+    "title": "Shop adds a pick-four bundle of mounts and pets that had been removed",
+    "url": "https://www.wowhead.com/news/previously-removed-shop-mounts-return-in-blizzards-build-a-bundle-384283"
+   },
+   {
     "date": "2026-12-17",
     "source": "Wowhead",
     "title": "Review questions the Balance Druid tier set coming in Patch 12.2",
@@ -158,18 +170,6 @@
     "source": "Blizzard",
     "title": "WoW: Forever hotfix notes updated for 17 December",
     "url": "https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-december-17-2026"
-   },
-   {
-    "date": "2026-12-16",
-    "source": "Wowhead",
-    "title": "Second DDoS attack in two days hits Midnight and Forever for about an hour",
-    "url": "https://www.wowhead.com/news/blizzard-under-ddos-attack-december-16th-384266"
-   },
-   {
-    "date": "2026-12-16",
-    "source": "Blizzard",
-    "title": "WoW: Forever Hardcore ruleset dated for 4 February",
-    "url": "https://worldofwarcraft.blizzard.com/news/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-4-february"
    }
   ],
   "Microsoft Flight Simulator": [
@@ -270,6 +270,12 @@
   ],
   "Rainbow Six Siege": [
    {
+    "date": "2026-12-17",
+    "source": "Ubisoft",
+    "title": "Ubisoft outlines 2027 esports changes covering Majors and prize money",
+    "url": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/news-updates/3SbeGDAsZ51dKXVOsta2qI/r6se-upcoming-changes-for-r6-esports-in-2027-updates-on-majors-and-cash-prize"
+   },
+   {
     "date": "2026-12-15",
     "source": "MP1st",
     "title": "Y11S4.1 update tweaks Osa, Flores and Thorn and speeds up PC launch",
@@ -292,21 +298,10 @@
     "source": "SiegeGG",
     "title": "Gold Dust bundle arrives for the MP5 used by Doc, Rook and Melusi",
     "url": "https://siege.gg/news/rainbow-six-siege-release-gold-dust-bundle-for-mp5"
-   },
-   {
-    "date": "2026-12-04",
-    "source": "Ubisoft",
-    "title": "Dev blog explains the split into Ranked Solo/Duo and Ranked Flex",
-    "url": "https://www.ubisoft.com/en-au/game/rainbow-six/siege/news-updates/374ks7gA7HjpWypiMzxzWp/dev-blog-ranked-soloduo-and-ranked-flex"
    }
   ]
  },
  "events": [
-  {
-   "date": "2026-12-18",
-   "title": "FC 27 Winter Wildcards begins",
-   "note": "Ultimate Team event runs 18 December to 1 January; first team expected about 5 am AEDT on 19 December, per FIFPlay"
-  },
   {
    "date": "2026-12-21",
    "title": "Voyager weekly missions reset",
