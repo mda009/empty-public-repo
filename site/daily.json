@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "date": "2026-12-18",
- "generatedAt": "2026-12-17T18:40:45Z",
+ "generatedAt": "2026-12-18T00:30:44Z",
  "headline": "MDA009's Thursday Star Citizen stream ran close to twelve hours with three Dreadnought wins.",
  "news": [
   {
@@ -78,6 +78,12 @@
  "gameNews": {
   "Star Citizen": [
    {
+    "date": "2026-12-17",
+    "source": "Roberts Space Industries",
+    "title": "Alpha 5.0 reaches its first release candidate on the PTU for all waves",
+    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes-3"
+   },
+   {
     "date": "2026-12-16",
     "source": "Roberts Space Industries",
     "title": "Roadmap Roundup for 16 December posted ahead of Alpha 5.0",
@@ -85,21 +91,15 @@
    },
    {
     "date": "2026-12-16",
-    "source": "Roberts Space Industries",
-    "title": "Behind the Ships episode turns to the Origin M60",
-    "url": "https://robertsspaceindustries.com/comm-link/transmission/21493-Behind-The-Ships"
+    "source": "The Impound",
+    "title": "Squadron 42 gets a 30 June 2027 release date",
+    "url": "https://theimpound.com/en-de/blogs/star-citizen-news/squadron-42-release-date-30-june-2027"
    },
    {
     "date": "2026-12-16",
     "source": "Roberts Space Industries",
-    "title": "Origin M60 revealed with its own Q&A post",
-    "url": "https://robertsspaceindustries.com/comm-link/transmission/21468-Origin-M60"
-   },
-   {
-    "date": "2026-12-15",
-    "source": "Roberts Space Industries",
-    "title": "Alpha 5.0 PTU advances to build 13441759 for all waves",
-    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes-2"
+    "title": "Behind the Ships episode turns to the Origin M60",
+    "url": "https://robertsspaceindustries.com/comm-link/transmission/21493-Behind-The-Ships"
    },
    {
     "date": "2026-12-14",
@@ -160,16 +160,16 @@
     "url": "https://www.wowhead.com/news/blizzard-under-ddos-attack-december-16th-384266"
    },
    {
-    "date": "2026-12-15",
-    "source": "Icy Veins",
-    "title": "Midnight 12.2 PTR notes add housing showcase tools and class tuning",
-    "url": "https://www.icy-veins.com/wow/news/big-housing-update-class-tuning-profession-tweaks-midnight-12-2-ptr-development-notes-december-15th/"
+    "date": "2026-12-16",
+    "source": "Blizzard",
+    "title": "WoW: Forever Hardcore ruleset dated for 4 February",
+    "url": "https://worldofwarcraft.blizzard.com/news/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-4-february"
    },
    {
     "date": "2026-12-15",
     "source": "Icy Veins",
-    "title": "Hotfixes boost Folio runes and restore lost Nightfallen reputation",
-    "url": "https://www.icy-veins.com/wow/news/free-nightborne-exalted-big-folio-rune-buffs-talebound-tuning-midnight-12-1-7-hotfixes-december-15th/"
+    "title": "Midnight 12.2 PTR notes add housing showcase tools and class tuning",
+    "url": "https://www.icy-veins.com/wow/news/big-housing-update-class-tuning-profession-tweaks-midnight-12-2-ptr-development-notes-december-15th/"
    }
   ],
   "Microsoft Flight Simulator": [
