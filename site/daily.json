@@ -1,9 +1,16 @@
 {
  "schema": 1,
  "date": "2026-12-18",
- "generatedAt": "2026-12-18T00:30:44Z",
- "headline": "MDA009's Thursday Star Citizen stream ran close to twelve hours with three Dreadnought wins.",
+ "generatedAt": "2026-12-18T06:30:22Z",
+ "headline": "MDA009 is live with a Star Citizen day stream on Friday while the crew waits for Alpha 5.0.",
  "news": [
+  {
+   "date": "2026-12-18",
+   "title": "MDA009 live with a Friday Star Citizen day stream",
+   "body": "MDA009 went live at about 12:15 pm AEDT on Friday with Star Citizen and was still on air more than five hours later, around 5:30 pm. The Dreadnought has escaped twice so far today.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
   {
    "date": "2026-12-17",
    "title": "MDA009's Thursday Star Citizen stream runs nearly twelve hours",
@@ -40,16 +47,9 @@
    "cta": "See the winners"
   },
   {
-   "date": "2026-12-14",
-   "title": "MDA009's Stellar Sunday Star Citizen stream runs past midnight",
-   "body": "MDA009 went live at about 6:55 pm AEDT on Sunday with Star Citizen and stayed on air for roughly 5 hours 45 minutes, signing off around 12:40 am Monday. The Dreadnought escaped all three times it appeared.",
-   "link": "watch.html",
-   "cta": "See who is live"
-  },
-  {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 231 entrants and 22,324 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 244 entrants and 25,132 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -92,6 +92,12 @@
    {
     "date": "2026-12-16",
     "source": "The Impound",
+    "title": "Squadron 42 passes a million pre-sales; owners get an M60 paint",
+    "url": "https://theimpound.com/en-de/blogs/star-citizen-news/squadron-42-one-million-pre-sales-m60-agent-noir"
+   },
+   {
+    "date": "2026-12-16",
+    "source": "The Impound",
     "title": "Squadron 42 gets a 30 June 2027 release date",
     "url": "https://theimpound.com/en-de/blogs/star-citizen-news/squadron-42-release-date-30-june-2027"
    },
@@ -100,12 +106,6 @@
     "source": "Roberts Space Industries",
     "title": "Behind the Ships episode turns to the Origin M60",
     "url": "https://robertsspaceindustries.com/comm-link/transmission/21493-Behind-The-Ships"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "Roberts Space Industries",
-    "title": "This Week in Star Citizen sets out the week of 14 December",
-    "url": "https://robertsspaceindustries.com/comm-link/transmission/21488-This-Week-In-Star-Citizen"
    }
   ],
   "EA Sports FC 27": [
@@ -176,6 +176,12 @@
    {
     "date": "2026-12-17",
     "source": "FSElite",
+    "title": "Aerosoft pushes out a fresh update for its A330neo",
+    "url": "https://fselite.net/content/aerosoft-a330neo-gets-new-update/"
+   },
+   {
+    "date": "2026-12-17",
+    "source": "FSElite",
     "title": "X-Codr Designs announces Telluride Regional Airport for MSFS 2024",
     "url": "https://fselite.net/content/x-codr-designs-announces-telluride-regional-airport-ktex-for-msfs-2024/"
    },
@@ -196,12 +202,6 @@
     "source": "FSElite",
     "title": "FSLTL traffic add-on gets its own installer for easier updates",
     "url": "https://fselite.net/content/fsltl-launches-useful-new-installer/"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "FSElite",
-    "title": "efbX electronic flight bag opens in Priority Access with its first updates",
-    "url": "https://fselite.net/content/efbx-now-available-in-priority-access-first-updates-released/"
    }
   ],
   "GTA VI": [
@@ -350,12 +350,12 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-17",
+   "lastStream": "2026-12-18",
    "followers": 2979,
    "playing": "Star Citizen",
-   "note": "Went live with Star Citizen at about 12:10 pm AEDT on Thursday 17 December and ran roughly 11 hours 40 minutes, ending around midnight. No replay is saved.",
-   "length": "11 h 40 min",
-   "title": "",
+   "note": "Went live with Star Citizen at about 12:15 pm AEDT on Friday 18 December and was still on air at about 5:30 pm.",
+   "length": "",
+   "title": "DROPS | 5.0 WAITING ROOM | DAY STREAM | THE UNPROFESSIONALS",
    "vod": ""
   },
   "BigBossRobinson": {
@@ -425,10 +425,18 @@
  "streams": [
   {
    "name": "MDA009",
+   "date": "2026-12-18",
+   "game": "Star Citizen",
+   "length": "",
+   "title": "DROPS | 5.0 WAITING ROOM | DAY STREAM | THE UNPROFESSIONALS",
+   "vod": ""
+  },
+  {
+   "name": "MDA009",
    "date": "2026-12-17",
    "game": "Star Citizen",
    "length": "11 h 40 min",
-   "title": "",
+   "title": "DROPS | ORIGIN M60 | DAY STREAM | THE UNPROFESSIONALS",
    "vod": ""
   },
   {
