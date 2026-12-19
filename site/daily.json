@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "date": "2026-12-19",
- "generatedAt": "2026-12-18T18:30:15Z",
- "headline": "Alpha 5.0 is at release candidate stage and the Voyager Christmas season ends on Thursday.",
+ "generatedAt": "2026-12-19T00:27:56Z",
+ "headline": "MDA009's Friday Star Citizen stream ran about twelve and a half hours, wrapping up early Saturday.",
  "news": [
   {
-   "date": "2026-12-18",
-   "title": "MDA009's Friday Star Citizen stream passes eleven hours",
-   "body": "MDA009 went live at about 12:15 pm AEDT on Friday with Star Citizen and was still on air more than eleven hours later, around 11:30 pm. The Dreadnought has escaped four times today and the Silver giveaway pool is up to 80,400.",
+   "date": "2026-12-19",
+   "title": "MDA009's Friday Star Citizen stream runs past twelve hours",
+   "body": "MDA009 went live at about 12:15 pm AEDT on Friday with Star Citizen and stayed on air for roughly 12 hours 35 minutes, signing off a little before 1 am Saturday. The Dreadnought got away four times and no replay is saved yet.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -79,6 +79,12 @@
   "Star Citizen": [
    {
     "date": "2026-12-18",
+    "source": "Roberts Space Industries",
+    "title": "CIG introduces game telemetry and a free StarDeck plugin for Stream Deck",
+    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21500-Introducing-Telemetry-StarDeck"
+   },
+   {
+    "date": "2026-12-18",
     "source": "The Impound",
     "title": "Alpha 5.0 release candidate widens Nyx I mining and repairs empty mission boards",
     "url": "https://theimpound.com/en-de/blogs/star-citizen-news/star-citizen-alpha-5-0-rc1-nyx-mining-and-mission-boards"
@@ -100,15 +106,15 @@
     "source": "Roberts Space Industries",
     "title": "Roadmap Roundup for 16 December posted ahead of Alpha 5.0",
     "url": "https://robertsspaceindustries.com/comm-link/transmission/21487-Roadmap-Roundup-December-16-2026"
-   },
-   {
-    "date": "2026-12-16",
-    "source": "The Impound",
-    "title": "Squadron 42 gets a 30 June 2027 release date",
-    "url": "https://theimpound.com/en-de/blogs/star-citizen-news/squadron-42-release-date-30-june-2027"
    }
   ],
   "EA Sports FC 27": [
+   {
+    "date": "2026-12-18",
+    "source": "FUTEvolution",
+    "title": "Winter Wildcards Team 1 goes live alongside a Jairzinho Icon squad challenge",
+    "url": "https://www.futevolution.com/news/winter-wildcards-team-1-fc-27"
+   },
    {
     "date": "2026-12-16",
     "source": "SoccerGaming",
@@ -132,12 +138,6 @@
     "source": "SoccerGaming",
     "title": "Title Update 1.3.1 targets a Manager Mode national team bug and stability",
     "url": "https://soccergaming.com/fc-27-v1-3-1-update-fixes-manager-mode-issues/"
-   },
-   {
-    "date": "2026-12-09",
-    "source": "EA",
-    "title": "The Grounds notes detail Party Finder, winter takeovers and a cross-server trial",
-    "url": "https://www.ea.com/en/games/ea-sports-fc/fc-27/news/fc27-december-the-grounds-developer-notes"
    }
   ],
   "World of Warcraft": [
@@ -192,16 +192,16 @@
     "url": "https://fselite.net/content/x-codr-designs-announces-telluride-regional-airport-ktex-for-msfs-2024/"
    },
    {
-    "date": "2026-12-15",
-    "source": "FSElite",
-    "title": "iniBuilds confirms an A330neo and shows off its A350 v2",
-    "url": "https://fselite.net/content/inibuilds-confirms-a330neo-in-development-showcases-a350-v2-trailer-and-confirms-release/"
+    "date": "2026-12-17",
+    "source": "Flightsim.to",
+    "title": "Thanzo City Traffic add-on fills night-time streets with moving cars",
+    "url": "https://flightsim.to/news/852/thanzo-city-traffic-brings-nighttime-streets-to-life-in-microsoft-flight-simulator-2024"
    },
    {
     "date": "2026-12-15",
     "source": "FSElite",
-    "title": "iniBuilds A380 becomes available through the iniManager",
-    "url": "https://fselite.net/content/inibuilds-a380-released-on-inimanager/"
+    "title": "iniBuilds confirms an A330neo and shows off its A350 v2",
+    "url": "https://fselite.net/content/inibuilds-confirms-a330neo-in-development-showcases-a350-v2-trailer-and-confirms-release/"
    }
   ],
   "GTA VI": [
@@ -330,7 +330,7 @@
   {
    "date": "2026-12-25",
    "title": "FC 27 Winter Wildcards Team 2 expected",
-   "note": "Second squad anticipated on 25 December but not confirmed by EA, per FIFPlay"
+   "note": "Second squad reported for 25 December with a third on 26 December, per FUTEvolution; not confirmed by EA"
   },
   {
    "date": "2027-01-02",
@@ -350,11 +350,11 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-18",
+   "lastStream": "2026-12-19",
    "followers": 2979,
    "playing": "Star Citizen",
-   "note": "Went live with Star Citizen at about 12:15 pm AEDT on Friday 18 December and was still on air at about 11:30 pm.",
-   "length": "",
+   "note": "Went live with Star Citizen at about 12:15 pm AEDT on Friday 18 December and ran for roughly twelve and a half hours, ending a little before 1 am Saturday.",
+   "length": "12 h 35 min",
    "title": "DROPS | 5.0 WAITING ROOM | DAY STREAM | THE UNPROFESSIONALS",
    "vod": ""
   },
@@ -425,9 +425,9 @@
  "streams": [
   {
    "name": "MDA009",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "game": "Star Citizen",
-   "length": "",
+   "length": "12 h 35 min",
    "title": "DROPS | 5.0 WAITING ROOM | DAY STREAM | THE UNPROFESSIONALS",
    "vod": ""
   },
