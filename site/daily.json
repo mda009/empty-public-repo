@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "date": "2026-12-19",
- "generatedAt": "2026-12-19T06:31:29Z",
- "headline": "MDA009 is live with Star Citizen on Alpha 5.0 launch weekend, with a Derivation bundle giveaway open.",
+ "generatedAt": "2026-12-19T12:40:25Z",
+ "headline": "MDA009's Alpha 5.0 Super Saturday stream has passed nine hours, with a First Flight Starter Pack giveaway open.",
  "news": [
   {
    "date": "2026-12-19",
-   "title": "MDA009 live for Super Saturday as Alpha 5.0 lands",
-   "body": "MDA009 went on air at around 2 pm AEDT on Saturday with Star Citizen, now on the freshly released Alpha 5.0, and was still live at 5:30 pm. A Derivation Monthly Bundle giveaway is open in chat with 89 entries so far; type !enter to join.",
+   "title": "MDA009's Super Saturday on Alpha 5.0 passes nine hours",
+   "body": "MDA009 went on air at around 2 pm AEDT on Saturday with Star Citizen on the new Alpha 5.0 and was still live at 11:30 pm. Two Derivation Monthly Bundles went to Twitch viewers sinisterpurge and Fledger, and a First Flight Starter Pack giveaway is open with 135 entries; type !enter to join.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -17,6 +17,13 @@
    "body": "MDA009 went live at about 12:15 pm AEDT on Friday with Star Citizen and stayed on air for roughly 12 hours 35 minutes, signing off a little before 1 am Saturday. The Dreadnought got away four times and no replay is saved yet.",
    "link": "watch.html",
    "cta": "See who is live"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Nate10250 passes 80,000 Christmas season points",
+   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 80,186 points, nearly 30,000 clear of second place. The season runs until 11 pm AEDT on 24 December.",
+   "link": "voyager.html",
+   "cta": "See the standings"
   },
   {
    "date": "2026-12-17",
@@ -33,13 +40,6 @@
    "cta": "See who is live"
   },
   {
-   "date": "2026-12-17",
-   "title": "Nate10250 passes 65,000 Christmas season points",
-   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 65,459 points, more than 23,000 clear of second place. The season runs until 24 December.",
-   "link": "voyager.html",
-   "cta": "See the standings"
-  },
-  {
    "date": "2026-12-16",
    "title": "Gold giveaway RSI Hermes has a winner",
    "body": "The Gold members giveaway for an RSI Hermes was drawn at about 1:20 am AEDT on Wednesday from 46 entries and went to Twitch viewer PaglaMia. The Gold pool has reset and starts building toward the next 120,000 target.",
@@ -49,7 +49,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 264 entrants and 32,089 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 284 entrants and 36,638 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -79,6 +79,12 @@
   "Star Citizen": [
    {
     "date": "2026-12-18",
+    "source": "Roberts Space Industries",
+    "title": "Official Alpha 5.0 patch notes published as the update reaches live",
+    "url": "https://robertsspaceindustries.com/comm-link/Patch-Notes/21486-Star-Citizen-Alpha-50"
+   },
+   {
+    "date": "2026-12-18",
     "source": "Simulation Daily",
     "title": "Alpha 5.0 quietly reaches the live servers with Nyx I and Genesis planet tech",
     "url": "https://simulationdaily.com/news/star-citizen-alpha-5-0-released-quietly/"
@@ -100,12 +106,6 @@
     "source": "The Impound",
     "title": "Alpha 5.0 VR work adds a Theatre Mode and its own graphics settings",
     "url": "https://theimpound.com/en-de/blogs/star-citizen-news/star-citizen-5-0-vr-theatre-mode-graphics-settings"
-   },
-   {
-    "date": "2026-12-17",
-    "source": "Roberts Space Industries",
-    "title": "Alpha 5.0 reaches its first release candidate on the PTU for all waves",
-    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes-3"
    }
   ],
   "EA Sports FC 27": [
@@ -114,6 +114,12 @@
     "source": "FUTEvolution",
     "title": "Winter Wildcards Team 1 goes live alongside a Jairzinho Icon squad challenge",
     "url": "https://www.futevolution.com/news/winter-wildcards-team-1-fc-27"
+   },
+   {
+    "date": "2026-12-18",
+    "source": "FIFPlay",
+    "title": "Winter Wonderland League live event starts alongside Winter Wildcards Team 1",
+    "url": "https://www.fifplay.com/fc-27-winter-wildcards/"
    },
    {
     "date": "2026-12-16",
@@ -132,12 +138,6 @@
     "source": "EA",
     "title": "Festive Showdowns brings daily knockouts and upgrades tied to 17-22 December matches",
     "url": "https://www.ea.com/ko/games/ea-sports-fc/fc-27/news/fc-27-festive-showdowns-series"
-   },
-   {
-    "date": "2026-12-10",
-    "source": "SoccerGaming",
-    "title": "Title Update 1.3.1 targets a Manager Mode national team bug and stability",
-    "url": "https://soccergaming.com/fc-27-v1-3-1-update-fixes-manager-mode-issues/"
    }
   ],
   "World of Warcraft": [
@@ -192,16 +192,16 @@
     "url": "https://fselite.net/content/impulse-simulations-releases-avalon-airport-for-msfs-2024/"
    },
    {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "source": "FSElite",
-    "title": "Aerosoft pushes out a fresh update for its A330neo",
-    "url": "https://fselite.net/content/aerosoft-a330neo-gets-new-update/"
+    "title": "FlightSim Studio ships E-Jets v1.1.1 as its last major MSFS 2020 update",
+    "url": "https://fselite.net/content/flightsim-studio-releases-e-jets-v1-1-1-marking-final-major-update-for-msfs-2020/"
    },
    {
     "date": "2026-12-17",
     "source": "FSElite",
-    "title": "StrataSim Designs outlines its StrataFx effects and previews a control app",
-    "url": "https://fselite.net/content/stratasim-designs-details-stratafx-and-previews-stratactrl-app/"
+    "title": "Aerosoft pushes out a fresh update for its A330neo",
+    "url": "https://fselite.net/content/aerosoft-a330neo-gets-new-update/"
    }
   ],
   "GTA VI": [
@@ -314,11 +314,6 @@
   },
   {
    "date": "2026-12-22",
-   "title": "Star Citizen Luminalia daily gifts wrap up",
-   "note": "13 days of daily gifts starting 10 December, per Elyxir"
-  },
-  {
-   "date": "2026-12-22",
    "title": "FC 27 Festive Showdowns match window closes",
    "note": "Ultimate Team event tied to real matches from 17 to 22 December, per EA"
   },
@@ -351,6 +346,11 @@
    "date": "2027-01-06",
    "title": "Warframe Tennobaum 2026 ends",
    "note": "Seasonal gifting event that began on 1 December"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "Monthly Grand Giveaway closes",
+   "note": "11 pm AEDT; type !entergiveaway on MDA009's stream to collect tickets"
   }
  ],
  "partners": {
@@ -358,7 +358,7 @@
    "lastStream": "2026-12-19",
    "followers": 2979,
    "playing": "Star Citizen",
-   "note": "On air on Saturday 19 December from around 2 pm AEDT with Star Citizen on the new Alpha 5.0, and still live at 5:30 pm; start time is estimated from Voyager feed activity.",
+   "note": "On air on Saturday 19 December from around 2 pm AEDT with Star Citizen on the new Alpha 5.0, and still live at 11:30 pm; start time is estimated from Voyager feed activity.",
    "length": "",
    "title": "DROPS | SUPER SATURDAY | GIVEAWAY TODAY | 5.0 LIVE | DAY STREAM | THE UNPROFESSIONALS",
    "vod": ""
