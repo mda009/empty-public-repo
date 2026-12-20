@@ -1,29 +1,29 @@
 {
  "schema": 1,
- "date": "2026-12-20",
- "generatedAt": "2026-12-20T12:30:44Z",
- "headline": "MDA009's Stellar Sunday Star Citizen stream passes eight hours, with a First Flight Starter Pack giveaway open.",
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-20T18:36:06Z",
+ "headline": "MDA009's Stellar Sunday Star Citizen stream ran about thirteen hours, with Silver and Starter Pack winners drawn.",
  "news": [
   {
-   "date": "2026-12-20",
-   "title": "MDA009's Stellar Sunday stream passes eight hours",
-   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 3:10 pm AEDT on Sunday and was still on air after 11:30 pm, more than eight hours in. The final length and any replay will be added once the stream wraps up.",
+   "date": "2026-12-21",
+   "title": "MDA009's Stellar Sunday stream runs about thirteen hours",
+   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 3:10 pm AEDT on Sunday and was still on air after 4 am Monday, roughly 13 hours in. The exact finish time is not confirmed and no replay is saved yet.",
    "link": "watch.html",
    "cta": "See who is live"
   },
   {
-   "date": "2026-12-20",
-   "title": "Sunday bundle winner drawn and a new Starter Pack giveaway opens",
-   "body": "A Derivation Monthly Bundle went to Twitch viewer SynTally at about 10:15 pm AEDT on Sunday. A First Flight Starter Pack giveaway opened straight after with 110 entries so far; type !enter in chat on Twitch, YouTube or Kick.",
+   "date": "2026-12-21",
+   "title": "Silver giveaway and a Starter Pack both find winners",
+   "body": "The Silver members giveaway was drawn at about 3:30 am AEDT on Monday from 92 entries and went to Twitch viewer linucyan, resetting the Silver pool. A First Flight Starter Pack went to Twitch viewer thanatos_1tv at about 1:15 am.",
    "link": "voyager.html",
-   "cta": "See the giveaways"
+   "cta": "See the winners"
   },
   {
    "date": "2026-12-20",
-   "title": "Silver members giveaway opens on Sunday's stream",
-   "body": "A Silver giveaway opened at about 4:35 pm AEDT on Sunday for Silver, Gold and Platinum members. No winner had been posted by late Sunday evening, and the Silver pool sits at 91,200 points against its 72,000 target.",
+   "title": "Sunday's Derivation Monthly Bundle goes to SynTally",
+   "body": "A Derivation Monthly Bundle was drawn at about 10:15 pm AEDT on Sunday's stream and went to Twitch viewer SynTally.",
    "link": "voyager.html",
-   "cta": "See the giveaways"
+   "cta": "See the winners"
   },
   {
    "date": "2026-12-20",
@@ -49,7 +49,7 @@
   {
    "date": "2026-12-19",
    "title": "Nate10250 passes 80,000 Christmas season points",
-   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 83,590 points, more than 30,000 clear of second place. The season runs until 11 pm AEDT on 24 December.",
+   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 83,622 points, more than 30,000 clear of second place. The season runs until 11 pm AEDT on 24 December.",
    "link": "voyager.html",
    "cta": "See the standings"
   },
@@ -63,7 +63,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 299 entrants and 45,148 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 304 entrants and 48,490 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -161,15 +161,15 @@
    },
    {
     "date": "2026-12-17",
-    "source": "Wowhead",
-    "title": "Review questions the Balance Druid tier set coming in Patch 12.2",
-    "url": "https://wowhead.com/news/will-void-damage-throw-off-the-balance-of-balance-druids-patch-12-2-tier-set-384274"
-   },
-   {
-    "date": "2026-12-17",
     "source": "Blizzard",
     "title": "Players reminded to finish Midnight Season 2 tasks before the season ends",
     "url": "https://worldofwarcraft.blizzard.com/news/24315651/complete-your-wow-midnight-season-2-tasks-before-time-runs-out"
+   },
+   {
+    "date": "2026-12-14",
+    "source": "Blizzard",
+    "title": "Eclipse patch 12.2 pushed back, with 16 February 2027 now the likely date",
+    "url": "https://worldofwarcraft.blizzard.com/news/24317870"
    }
   ],
   "Microsoft Flight Simulator": [
@@ -270,6 +270,12 @@
   ],
   "Rainbow Six Siege": [
    {
+    "date": "2026-12-18",
+    "source": "Ubisoft",
+    "title": "Year 11 retrospective looks back at Ranked 3.0, Noor and the Solid Snake crossover",
+    "url": "https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/2CAC86lOMeOrA5ukFFWErW/rainbow-six-siege-year-11-retrospective-solid-snake-collaboration-ranked-30-noor-and-more"
+   },
+   {
     "date": "2026-12-17",
     "source": "Ubisoft",
     "title": "Ubisoft outlines 2027 esports changes covering Majors and prize money",
@@ -292,12 +298,6 @@
     "source": "Ubisoft",
     "title": "Third wave of Year 11 Season 4 pro team skins lands in the store",
     "url": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/news-updates/5odiJVfDgTKgpy6DVNwjOF/r6se-y11s4-r6-esports-pro-team-bundles"
-   },
-   {
-    "date": "2026-12-05",
-    "source": "Neowin",
-    "title": "Servers hit by a roughly two-hour outage before Ubisoft confirmed a fix",
-    "url": "https://www.neowin.net/news/rainbow-6-servers-still-down-after-nearly-two-hours-with-no-ubisoft-acknowledgement/"
    }
   ]
  },
@@ -355,10 +355,10 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-20",
+   "lastStream": "2026-12-21",
    "followers": 3042,
    "playing": "Star Citizen",
-   "note": "Live with Star Citizen on Alpha 5.0 from about 3:10 pm AEDT on Sunday 20 December and still on air after 11:30 pm. Saturday's stream ran about 12 h 55 min.",
+   "note": "Went live with Star Citizen on Alpha 5.0 at about 3:10 pm AEDT on Sunday 20 December and was still on air after 4 am Monday, about 13 hours; exact end time not confirmed.",
    "length": "",
    "title": "DROPS | STELLAR SUNDAY | SILVER GIVEAWAY | 5.0 LIVE | THE UNPROFESSIONALS",
    "vod": ""
@@ -421,7 +421,7 @@
    "lastStream": null,
    "followers": 118,
    "playing": "",
-   "note": "Leads the Voyager Christmas 2026 season standings on MDA009's stream with more than 65,000 points.",
+   "note": "Leads the Voyager Christmas 2026 season standings on MDA009's stream with more than 83,000 points.",
    "length": "",
    "title": "",
    "vod": ""
@@ -430,7 +430,7 @@
  "streams": [
   {
    "name": "MDA009",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "game": "Star Citizen",
    "length": "",
    "title": "DROPS | STELLAR SUNDAY | SILVER GIVEAWAY | 5.0 LIVE | THE UNPROFESSIONALS",
