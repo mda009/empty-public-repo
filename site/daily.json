@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2026-12-20",
- "generatedAt": "2026-12-19T18:36:05Z",
- "headline": "MDA009's Alpha 5.0 Super Saturday ran close to thirteen hours and ended with a Starter Pack winner.",
+ "generatedAt": "2026-12-20T00:30:44Z",
+ "headline": "MDA009 has passed 3,000 Twitch followers after a near thirteen-hour Alpha 5.0 Super Saturday.",
  "news": [
   {
    "date": "2026-12-20",
@@ -17,6 +17,13 @@
    "body": "Saturday's First Flight Starter Pack giveaway was drawn at about 2:45 am AEDT on Sunday from 187 entries and went to Kick viewer Kaiberious777. Two Derivation Monthly Bundles were also won earlier in the stream by sinisterpurge and Fledger.",
    "link": "voyager.html",
    "cta": "See the winners"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "MDA009 passes 3,000 Twitch followers",
+   "body": "Founder MDA009's Twitch channel has moved past the 3,000 follower mark, with TwitchMetrics showing 3,008 as of Saturday.",
+   "link": "crew.html",
+   "cta": "Meet the crew"
   },
   {
    "date": "2026-12-19",
@@ -52,13 +59,6 @@
    "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 286 entrants and 39,407 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Drake Marauder LTI Game Package has a winner",
-   "body": "The Drake Marauder LTI Game Package was drawn just before 1 am AEDT on Sunday and went to Twitch viewer CinnagarSoulforge. Saturday's stream also gave away a First Flight Starter Pack and a Derivation monthly bundle.",
-   "link": "voyager.html",
-   "cta": "See the winners"
   },
   {
    "date": "2026-12-07",
@@ -144,6 +144,12 @@
    {
     "date": "2026-12-18",
     "source": "Wowhead",
+    "title": "Xbox and Skydance confirm a Warcraft television series is in development",
+    "url": "https://www.wowhead.com/news/xbox-announces-warcraft-television-series-384308"
+   },
+   {
+    "date": "2026-12-18",
+    "source": "Wowhead",
     "title": "Logs suggest the listed Elder Minderel nerf in Forever's Hyjal Summit never applied",
     "url": "https://wowhead.com/forever/news/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all-384294"
    },
@@ -164,12 +170,6 @@
     "source": "Blizzard",
     "title": "Players reminded to finish Midnight Season 2 tasks before the season ends",
     "url": "https://worldofwarcraft.blizzard.com/news/24315651/complete-your-wow-midnight-season-2-tasks-before-time-runs-out"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "Blizzard",
-    "title": "Patch 12.2 pushed from late January to mid-February for extra polish",
-    "url": "https://worldofwarcraft.blizzard.com/ko-kr/news/24317870"
    }
   ],
   "Microsoft Flight Simulator": [
@@ -200,8 +200,8 @@
    {
     "date": "2026-12-18",
     "source": "FSElite",
-    "title": "FlightFX posts a progress update on its Challenger 350",
-    "url": "https://fselite.net/content/flightfx-shares-challenger-350-development-update/"
+    "title": "PXN sets a 21 December launch for its NAVOS FX20 HOTAS",
+    "url": "https://fselite.net/content/pxn-launching-navos-fx20-hotas-system-on-december-21st-for-169/"
    }
   ],
   "GTA VI": [
@@ -356,7 +356,7 @@
  "partners": {
   "MDA009": {
    "lastStream": "2026-12-20",
-   "followers": 2979,
+   "followers": 3008,
    "playing": "Star Citizen",
    "note": "Star Citizen on the new Alpha 5.0 from about 2:10 pm AEDT on Saturday 19 December until around 3 am Sunday; times come from Voyager feed activity and the length is approximate.",
    "length": "12 h 45 min",
