@@ -1,27 +1,34 @@
 {
  "schema": 1,
  "date": "2026-12-20",
- "generatedAt": "2026-12-20T06:30:55Z",
- "headline": "MDA009 is live again this Sunday afternoon, with a Silver members giveaway open on stream.",
+ "generatedAt": "2026-12-20T12:30:44Z",
+ "headline": "MDA009's Stellar Sunday Star Citizen stream passes eight hours, with a First Flight Starter Pack giveaway open.",
  "news": [
   {
    "date": "2026-12-20",
-   "title": "MDA009 back on air for Sunday afternoon",
-   "body": "MDA009 went live again at about 3:10 pm AEDT on Sunday, roughly twelve hours after Saturday's marathon ended, and was still on air after 5:30 pm. The game and length will be filled in once the stream wraps up.",
+   "title": "MDA009's Stellar Sunday stream passes eight hours",
+   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 3:10 pm AEDT on Sunday and was still on air after 11:30 pm, more than eight hours in. The final length and any replay will be added once the stream wraps up.",
    "link": "watch.html",
    "cta": "See who is live"
   },
   {
    "date": "2026-12-20",
+   "title": "Sunday bundle winner drawn and a new Starter Pack giveaway opens",
+   "body": "A Derivation Monthly Bundle went to Twitch viewer SynTally at about 10:15 pm AEDT on Sunday. A First Flight Starter Pack giveaway opened straight after with 110 entries so far; type !enter in chat on Twitch, YouTube or Kick.",
+   "link": "voyager.html",
+   "cta": "See the giveaways"
+  },
+  {
+   "date": "2026-12-20",
    "title": "Silver members giveaway opens on Sunday's stream",
-   "body": "A Silver giveaway opened at about 4:35 pm AEDT on Sunday with 85 members entered automatically. It is open to Silver, Gold and Platinum members, and the Silver pool sits at 90,000 points against its 72,000 target.",
+   "body": "A Silver giveaway opened at about 4:35 pm AEDT on Sunday for Silver, Gold and Platinum members. No winner had been posted by late Sunday evening, and the Silver pool sits at 91,200 points against its 72,000 target.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
   {
    "date": "2026-12-20",
    "title": "MDA009's Super Saturday on Alpha 5.0 runs nearly thirteen hours",
-   "body": "MDA009 went live at about 2:10 pm AEDT on Saturday with Star Citizen on the new Alpha 5.0 and stayed on air for roughly 12 hours 45 minutes, wrapping up around 3 am Sunday. The crew beat the Dreadnought once in three attempts and no replay is saved yet.",
+   "body": "MDA009 went live at about 2 pm AEDT on Saturday with Star Citizen on the new Alpha 5.0 and stayed on air for close to 13 hours, wrapping up around 3 am Sunday. The crew beat the Dreadnought once in three attempts and no replay is saved yet.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -35,14 +42,14 @@
   {
    "date": "2026-12-20",
    "title": "MDA009 passes 3,000 Twitch followers",
-   "body": "Founder MDA009's Twitch channel has moved past the 3,000 follower mark, with TwitchMetrics showing 3,023 on Sunday.",
+   "body": "Founder MDA009's Twitch channel has moved past the 3,000 follower mark, with StreamsCharts showing 3,042 on Sunday.",
    "link": "crew.html",
    "cta": "Meet the crew"
   },
   {
    "date": "2026-12-19",
    "title": "Nate10250 passes 80,000 Christmas season points",
-   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 82,587 points, more than 30,000 clear of second place. The season runs until 11 pm AEDT on 24 December.",
+   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 83,590 points, more than 30,000 clear of second place. The season runs until 11 pm AEDT on 24 December.",
    "link": "voyager.html",
    "cta": "See the standings"
   },
@@ -56,7 +63,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 290 entrants and 40,931 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 299 entrants and 45,148 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -66,13 +73,6 @@
    "body": "Partner CorsairChef's channel has ticked past the 1,000 follower mark, sitting at 1,001 on Monday.",
    "link": "crew.html",
    "cta": "Meet the crew"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Quantum Coffee Run recap added to the site",
-   "body": "The crew's 48-hour charity raid train in September raised $2,051 for Friends of Firefighters. The recap page has the numbers and who took part.",
-   "link": "coffee-run.html",
-   "cta": "Read the recap"
   }
  ],
  "gameNews": {
@@ -303,11 +303,6 @@
  },
  "events": [
   {
-   "date": "2026-12-21",
-   "title": "Voyager weekly missions reset",
-   "note": "Midnight AEDT as Sunday ends; finish this week's missions on MDA009's stream first"
-  },
-  {
    "date": "2026-12-22",
    "title": "Rainbow Six Siege DOOM collaboration",
    "note": "Doom Slayer elite skin for Tachanka; date reported by Strafe and esports.gg"
@@ -333,6 +328,11 @@
    "note": "Second squad reported for 25 December with a third on 26 December, per FUTEvolution; not confirmed by EA"
   },
   {
+   "date": "2026-12-28",
+   "title": "Voyager weekly missions reset",
+   "note": "Midnight AEDT as Sunday 27 December ends; finish the week's missions on MDA009's stream first"
+  },
+  {
    "date": "2027-01-02",
    "title": "Star Citizen Luminalia Twitch Drops end",
    "note": "Drops campaign runs 10 December to 2 January, per The Impound"
@@ -356,11 +356,11 @@
  "partners": {
   "MDA009": {
    "lastStream": "2026-12-20",
-   "followers": 3023,
-   "playing": "",
-   "note": "Live from about 3:10 pm AEDT on Sunday 20 December, per the Voyager feed; game and title were not confirmed. Saturday's Alpha 5.0 stream ran about 12 h 45 min.",
+   "followers": 3042,
+   "playing": "Star Citizen",
+   "note": "Live with Star Citizen on Alpha 5.0 from about 3:10 pm AEDT on Sunday 20 December and still on air after 11:30 pm. Saturday's stream ran about 12 h 55 min.",
    "length": "",
-   "title": "",
+   "title": "DROPS | STELLAR SUNDAY | SILVER GIVEAWAY | 5.0 LIVE | THE UNPROFESSIONALS",
    "vod": ""
   },
   "BigBossRobinson": {
@@ -431,16 +431,16 @@
   {
    "name": "MDA009",
    "date": "2026-12-20",
-   "game": "",
+   "game": "Star Citizen",
    "length": "",
-   "title": "",
+   "title": "DROPS | STELLAR SUNDAY | SILVER GIVEAWAY | 5.0 LIVE | THE UNPROFESSIONALS",
    "vod": ""
   },
   {
    "name": "MDA009",
    "date": "2026-12-20",
    "game": "Star Citizen",
-   "length": "12 h 45 min",
+   "length": "12 h 55 min",
    "title": "DROPS | SUPER SATURDAY | GIVEAWAY TODAY | 5.0 LIVE | DAY STREAM | THE UNPROFESSIONALS",
    "vod": ""
   },
