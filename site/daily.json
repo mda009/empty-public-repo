@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "date": "2026-12-21",
- "generatedAt": "2026-12-21T12:35:13Z",
- "headline": "MDA009's Stellar Sunday Star Citizen stream wrapped after about thirteen hours, with Silver and Starter Pack winners drawn.",
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-21T18:30:46Z",
+ "headline": "The Voyager Christmas season ends Thursday night, with Nate10250 leading and the Monthly Grand Giveaway open.",
  "news": [
   {
    "date": "2026-12-21",
@@ -78,6 +78,12 @@
  "gameNews": {
   "Star Citizen": [
    {
+    "date": "2026-12-21",
+    "source": "RSI Spectrum",
+    "title": "CIG opens a Hotfix Central thread to track Alpha 5.0 live fixes",
+    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-hotfix-central"
+   },
+   {
     "date": "2026-12-19",
     "source": "Massively Overpowered",
     "title": "Alpha 5.0 arrives with planet Nyx I, the M60 and Arena Commander updates",
@@ -100,15 +106,15 @@
     "source": "Roberts Space Industries",
     "title": "CIG introduces game telemetry and a free StarDeck plugin for Stream Deck",
     "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21500-Introducing-Telemetry-StarDeck"
-   },
-   {
-    "date": "2026-12-16",
-    "source": "Massively Overpowered",
-    "title": "Squadron 42 gets a 30 June 2027 release date and a new trailer",
-    "url": "https://massivelyop.com/2026/12/16/squadron-42-officially-ties-down-a-release-date-of-june-30-2027-heres-the-new-trailer/"
    }
   ],
   "EA Sports FC 27": [
+   {
+    "date": "2026-12-19",
+    "source": "FUTEvolution",
+    "title": "Winter Wildcards Team 2 set for 25 December, with another drop the next day",
+    "url": "https://www.futevolution.com/news/fc-27-winter-wildcards-team-2"
+   },
    {
     "date": "2026-12-18",
     "source": "FUTEvolution",
@@ -132,12 +138,6 @@
     "source": "FIFAUTeam",
     "title": "Winter Wildcards listed to run from 18 December to 1 January",
     "url": "https://fifauteam.com/fc-27-winter-wildcards/"
-   },
-   {
-    "date": "2026-12-11",
-    "source": "EA",
-    "title": "Festive Showdowns brings daily knockouts and upgrades tied to 17-22 December matches",
-    "url": "https://www.ea.com/ko/games/ea-sports-fc/fc-27/news/fc-27-festive-showdowns-series"
    }
   ],
   "World of Warcraft": [
@@ -206,6 +206,18 @@
   ],
   "GTA VI": [
    {
+    "date": "2026-12-20",
+    "source": "TweakTown",
+    "title": "Unverified datamine hints GTA VI Online may allow PS5 and Xbox crossplay",
+    "url": "https://www.tweaktown.com/news/115382/gta-6-online-could-finally-let-ps5-and-xbox-players-team-up-according-to-an-unverified-datamine/index.html"
+   },
+   {
+    "date": "2026-12-20",
+    "source": "TweakTown",
+    "title": "Unofficial GTA VI Linux port reported running above 30 fps on AMD cards",
+    "url": "https://www.tweaktown.com/news/115375/unofficial-gta-vi-linux-port-surpasses-30-fps-on-amd-gpus-achieves-97-2-percent-playability-score/index.html"
+   },
+   {
     "date": "2026-12-17",
     "source": "TweakTown",
     "title": "GTA VI credited with helping push US games spending to a record month",
@@ -222,18 +234,6 @@
     "source": "TweakTown",
     "title": "Epic Games executives suggest AI could build a GTA VI-scale game in months",
     "url": "https://www.tweaktown.com/news/115304/rockstar-spent-a-decade-making-gta-6-but-epic-games-execs-think-ai-could-do-it-in-months/index.html"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "TweakTown",
-    "title": "Interview with a player 50 hours into an unofficial GTA VI PC port",
-    "url": "https://www.tweaktown.com/news/115286/exclusive-chat-with-a-gamer-who-has-spent-50-plus-hours-in-an-unofficial-gta-vi-pc-port/index.html"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "TweakTown",
-    "title": "Report claims GTA VI pushed 2.1 million PS4 owners to move to PS5",
-    "url": "https://www.tweaktown.com/news/115259/gta-6-convinced-2-1-million-ps4-players-to-finally-upgrade-to-ps5-report-claims/index.html"
    }
   ],
   "Warframe": [
@@ -324,8 +324,8 @@
   },
   {
    "date": "2026-12-25",
-   "title": "FC 27 Winter Wildcards Team 2 expected",
-   "note": "Second squad reported for 25 December with a third on 26 December, per FUTEvolution; not confirmed by EA"
+   "title": "FC 27 Winter Wildcards Team 2",
+   "note": "Second squad on 25 December with a further drop on 26 December, per FUTEvolution; no release time given"
   },
   {
    "date": "2026-12-28",
