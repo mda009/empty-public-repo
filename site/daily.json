@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "date": "2026-12-21",
- "generatedAt": "2026-12-20T18:36:06Z",
- "headline": "MDA009's Stellar Sunday Star Citizen stream ran about thirteen hours, with Silver and Starter Pack winners drawn.",
+ "generatedAt": "2026-12-21T00:30:55Z",
+ "headline": "MDA009's Stellar Sunday Star Citizen stream wrapped after about thirteen hours, with Silver and Starter Pack winners drawn.",
  "news": [
   {
    "date": "2026-12-21",
-   "title": "MDA009's Stellar Sunday stream runs about thirteen hours",
-   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 3:10 pm AEDT on Sunday and was still on air after 4 am Monday, roughly 13 hours in. The exact finish time is not confirmed and no replay is saved yet.",
+   "title": "MDA009's Stellar Sunday stream wraps after thirteen hours",
+   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 3:10 pm AEDT on Sunday and signed off at around 4:15 am Monday, roughly 13 hours later. No replay is saved yet.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -42,7 +42,7 @@
   {
    "date": "2026-12-20",
    "title": "MDA009 passes 3,000 Twitch followers",
-   "body": "Founder MDA009's Twitch channel has moved past the 3,000 follower mark, with StreamsCharts showing 3,042 on Sunday.",
+   "body": "Founder MDA009's Twitch channel has moved past the 3,000 follower mark, with StreamsCharts showing 3,046 on Monday.",
    "link": "crew.html",
    "cta": "Meet the crew"
   },
@@ -356,10 +356,10 @@
  "partners": {
   "MDA009": {
    "lastStream": "2026-12-21",
-   "followers": 3042,
+   "followers": 3046,
    "playing": "Star Citizen",
-   "note": "Went live with Star Citizen on Alpha 5.0 at about 3:10 pm AEDT on Sunday 20 December and was still on air after 4 am Monday, about 13 hours; exact end time not confirmed.",
-   "length": "",
+   "note": "Streamed Star Citizen on Alpha 5.0 from about 3:10 pm AEDT on Sunday 20 December until around 4:15 am Monday, roughly 13 hours; no saved replay.",
+   "length": "13 h 5 min",
    "title": "DROPS | STELLAR SUNDAY | SILVER GIVEAWAY | 5.0 LIVE | THE UNPROFESSIONALS",
    "vod": ""
   },
@@ -432,7 +432,7 @@
    "name": "MDA009",
    "date": "2026-12-21",
    "game": "Star Citizen",
-   "length": "",
+   "length": "13 h 5 min",
    "title": "DROPS | STELLAR SUNDAY | SILVER GIVEAWAY | 5.0 LIVE | THE UNPROFESSIONALS",
    "vod": ""
   },
