@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "date": "2026-12-22",
- "generatedAt": "2026-12-22T12:30:44Z",
- "headline": "MDA009 wrapped a ten-hour Star Citizen stream on Alpha 5.0, with the Dreadnought escaping three times.",
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-22T18:30:57Z",
+ "headline": "MDA009 wrapped Tuesday's ten-hour Star Citizen stream, and the Voyager Christmas season ends Thursday at 11 pm AEDT.",
  "news": [
   {
    "date": "2026-12-22",
@@ -174,37 +174,49 @@
   ],
   "Microsoft Flight Simulator": [
    {
+    "date": "2026-12-22",
+    "source": "FSElite",
+    "title": "Aeroplane Heaven brings back its freeware Bentwing Bird mashup aircraft",
+    "url": "https://fselite.net/content/aeroplane-heaven-re-release-freeware-bobs-bentwing-bird-mashup-aircraft/"
+   },
+   {
+    "date": "2026-12-21",
+    "source": "FSElite",
+    "title": "MSFS 2024 survey asks players about a possible marketplace web store",
+    "url": "https://fselite.net/content/microsoft-flight-simulator-2024-survey-hints-at-potential-marketplace-web-store/"
+   },
+   {
+    "date": "2026-12-21",
+    "source": "FSElite",
+    "title": "Fenix updates its A320 family with reworked landing dynamics",
+    "url": "https://fselite.net/content/fenix-releases-landing-dynamics-update-for-a320-family/"
+   },
+   {
+    "date": "2026-12-21",
+    "source": "FSElite",
+    "title": "SatGaze adds more than 17,000 tracked satellites to MSFS 2024 night skies",
+    "url": "https://fselite.net/content/satgaze-adds-realistic-satellites-to-msfs24/"
+   },
+   {
     "date": "2026-12-18",
     "source": "FSElite",
     "title": "PMDG reveals a 747 family for MSFS 2024, beginning with the 747-100",
     "url": "https://fselite.net/content/pmdg-officially-unveils-747-family-for-msfs-2024-starting-with-the-747-100/"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "FSElite",
-    "title": "iniBuilds ships version 2 of its A350 airliner for MSFS 2024",
-    "url": "https://fselite.net/content/inibuilds-releases-a350-airliner-v2-for-microsoft-flight-simulator-2024/"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "FSElite",
-    "title": "Impulse Simulations releases Victoria's Avalon Airport for MSFS 2024",
-    "url": "https://fselite.net/content/impulse-simulations-releases-avalon-airport-for-msfs-2024/"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "FSElite",
-    "title": "FlightSim Studio ships E-Jets v1.1.1 as its last major MSFS 2020 update",
-    "url": "https://fselite.net/content/flightsim-studio-releases-e-jets-v1-1-1-marking-final-major-update-for-msfs-2020/"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "FSElite",
-    "title": "PXN sets a 21 December launch for its NAVOS FX20 HOTAS",
-    "url": "https://fselite.net/content/pxn-launching-navos-fx20-hotas-system-on-december-21st-for-169/"
    }
   ],
   "GTA VI": [
+   {
+    "date": "2026-12-22",
+    "source": "TweakTown",
+    "title": "Circana data says most US PS5 owners played GTA VI on launch day",
+    "url": "https://www.tweaktown.com/news/115412/60-percent-of-us-ps5-owners-played-gta-6-on-launch-day-along-with-over-half-of-xbox-series-users-worldwide/index.html"
+   },
+   {
+    "date": "2026-12-21",
+    "source": "TweakTown",
+    "title": "Epic executive builds an AI-made virtual city after GTA VI remarks",
+    "url": "https://www.tweaktown.com/news/115405/epic-exec-uses-ai-to-create-virtual-maldives-city-with-11000-buildings-over-the-weekend-following-gta-6-comments/index.html"
+   },
    {
     "date": "2026-12-20",
     "source": "TweakTown",
@@ -222,18 +234,6 @@
     "source": "TweakTown",
     "title": "GTA VI credited with helping push US games spending to a record month",
     "url": "https://www.tweaktown.com/news/115346/gta-6-helps-drive-record-dollars7-1-billion-spend-in-us-market/index.html"
-   },
-   {
-    "date": "2026-12-15",
-    "source": "TweakTown",
-    "title": "Unofficial PC port update claims up to 20 percent better performance",
-    "url": "https://www.tweaktown.com/news/115303/gta-6-unofficial-vodka-pc-port-gains-up-to-20-percent-performance-and-exceeds-40-fps-with-ray-tracing-on-rtx-5080/index.html"
-   },
-   {
-    "date": "2026-12-15",
-    "source": "TweakTown",
-    "title": "Epic Games executives suggest AI could build a GTA VI-scale game in months",
-    "url": "https://www.tweaktown.com/news/115304/rockstar-spent-a-decade-making-gta-6-but-epic-games-execs-think-ai-could-do-it-in-months/index.html"
    }
   ],
   "Warframe": [
@@ -303,19 +303,9 @@
  },
  "events": [
   {
-   "date": "2026-12-22",
-   "title": "Rainbow Six Siege DOOM collaboration",
-   "note": "Doom Slayer elite skin for Tachanka; date reported by Strafe and esports.gg"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "FC 27 Festive Showdowns match window closes",
-   "note": "Ultimate Team event tied to real matches from 17 to 22 December, per EA"
-  },
-  {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "title": "Star Citizen Alpha 5.0 launch celebration",
-   "note": "Trailers and announcements planned for Tuesday US time after the quiet weekend release, per Simulation Daily; no start time given"
+   "note": "Trailers and announcements were planned for Tuesday US time, which runs into Wednesday in Melbourne, per Simulation Daily; not confirmed"
   },
   {
    "date": "2026-12-24",
@@ -333,6 +323,11 @@
    "note": "Midnight AEDT as Sunday 27 December ends; finish the week's missions on MDA009's stream first"
   },
   {
+   "date": "2027-01-01",
+   "title": "FC 27 Winter Wildcards promo ends",
+   "note": "Listed to run from 18 December to 1 January, per FIFAUTeam"
+  },
+  {
    "date": "2027-01-02",
    "title": "Star Citizen Luminalia Twitch Drops end",
    "note": "Drops campaign runs 10 December to 2 January, per The Impound"
@@ -341,6 +336,11 @@
    "date": "2027-01-05",
    "title": "World of Warcraft holiday sale ends",
    "note": "Up to 50 percent off Midnight and more through 5 January, per Blizzard"
+  },
+  {
+   "date": "2027-01-05",
+   "title": "Rainbow Six Siege Freeze For All ends",
+   "note": "40-player Permafrost mode is available until 5 January, per Ubisoft"
   },
   {
    "date": "2027-01-06",
