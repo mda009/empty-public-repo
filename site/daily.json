@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T06:30:40Z",
- "headline": "MDA009 is live with Star Citizen on Alpha 5.0 as the Christmas season enters its final two days.",
+ "generatedAt": "2026-12-22T12:30:44Z",
+ "headline": "MDA009 wrapped a ten-hour Star Citizen stream on Alpha 5.0, with the Dreadnought escaping three times.",
  "news": [
   {
    "date": "2026-12-22",
-   "title": "MDA009 goes live with Star Citizen on Tuesday",
-   "body": "MDA009 started a Star Citizen stream on Alpha 5.0 at about 11:45 am AEDT on Tuesday and was still on air close to six hours later. The Dreadnought has escaped the crew twice so far today.",
+   "title": "MDA009 streams Star Citizen for ten hours on Tuesday",
+   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 11:45 am AEDT on Tuesday and signed off around 10:05 pm, roughly 10 h 20 min later. The Dreadnought escaped the crew three times and no replay is saved yet.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -63,7 +63,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 315 entrants and 52,142 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 322 entrants and 55,583 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -358,8 +358,8 @@
    "lastStream": "2026-12-22",
    "followers": 3048,
    "playing": "Star Citizen",
-   "note": "Live with Star Citizen on Alpha 5.0 since about 11:45 am AEDT on Tuesday 22 December, per StreamsCharts and the Voyager feed.",
-   "length": "",
+   "note": "Streamed Star Citizen on Alpha 5.0 from about 11:45 am AEDT on Tuesday 22 December for roughly 10 h 20 min, per StreamsCharts; no replay is saved.",
+   "length": "10 h 20 min",
    "title": "DROPS | 5.0 LIVE | LUMINALIA | THE UNPROFESSIONALS",
    "vod": ""
   },
@@ -432,7 +432,7 @@
    "name": "MDA009",
    "date": "2026-12-22",
    "game": "Star Citizen",
-   "length": "",
+   "length": "10 h 20 min",
    "title": "DROPS | 5.0 LIVE | LUMINALIA | THE UNPROFESSIONALS",
    "vod": ""
   },
