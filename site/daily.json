@@ -1,9 +1,16 @@
 {
  "schema": 1,
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T00:40:20Z",
- "headline": "Two days remain in the Voyager Christmas season, with Nate10250 well clear and the Monthly Grand Giveaway open.",
+ "generatedAt": "2026-12-22T06:30:40Z",
+ "headline": "MDA009 is live with Star Citizen on Alpha 5.0 as the Christmas season enters its final two days.",
  "news": [
+  {
+   "date": "2026-12-22",
+   "title": "MDA009 goes live with Star Citizen on Tuesday",
+   "body": "MDA009 started a Star Citizen stream on Alpha 5.0 at about 11:45 am AEDT on Tuesday and was still on air close to six hours later. The Dreadnought has escaped the crew twice so far today.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
   {
    "date": "2026-12-21",
    "title": "MDA009's Stellar Sunday stream wraps after thirteen hours",
@@ -15,13 +22,6 @@
    "date": "2026-12-21",
    "title": "Silver giveaway and a Starter Pack both find winners",
    "body": "The Silver members giveaway was drawn at about 3:30 am AEDT on Monday from 92 entries and went to Twitch viewer linucyan, resetting the Silver pool. A First Flight Starter Pack went to Twitch viewer thanatos_1tv at about 1:15 am.",
-   "link": "voyager.html",
-   "cta": "See the winners"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Sunday's Derivation Monthly Bundle goes to SynTally",
-   "body": "A Derivation Monthly Bundle was drawn at about 10:15 pm AEDT on Sunday's stream and went to Twitch viewer SynTally.",
    "link": "voyager.html",
    "cta": "See the winners"
   },
@@ -42,14 +42,14 @@
   {
    "date": "2026-12-20",
    "title": "MDA009 passes 3,000 Twitch followers",
-   "body": "Founder MDA009's Twitch channel has moved past the 3,000 follower mark, with StreamsCharts showing 3,046 on Monday.",
+   "body": "Founder MDA009's Twitch channel has moved past the 3,000 follower mark, with TwitchMetrics showing 3,048 on Tuesday.",
    "link": "crew.html",
    "cta": "Meet the crew"
   },
   {
    "date": "2026-12-19",
    "title": "Nate10250 passes 80,000 Christmas season points",
-   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 83,622 points, more than 30,000 clear of second place. The season runs until 11 pm AEDT on 24 December.",
+   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 83,634 points, more than 30,000 clear of second place. The season runs until 11 pm AEDT on 24 December.",
    "link": "voyager.html",
    "cta": "See the standings"
   },
@@ -63,7 +63,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 304 entrants and 48,490 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 315 entrants and 52,142 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -142,16 +142,16 @@
   ],
   "World of Warcraft": [
    {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "source": "Wowhead",
-    "title": "Xbox and Skydance confirm a Warcraft television series is in development",
-    "url": "https://www.wowhead.com/news/xbox-announces-warcraft-television-series-384308"
+    "title": "Patch 12.1.7 hotfixes repair Talebound bonus rolls at the weekly reset",
+    "url": "https://wowhead.com/news/bonus-rolls-from-talebound-fix-patch-12-1-7-hotfixes-for-december-21st-384320"
    },
    {
     "date": "2026-12-18",
     "source": "Wowhead",
-    "title": "Logs suggest the listed Elder Minderel nerf in Forever's Hyjal Summit never applied",
-    "url": "https://wowhead.com/forever/news/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all-384294"
+    "title": "Xbox and Skydance confirm a Warcraft television series is in development",
+    "url": "https://www.wowhead.com/news/xbox-announces-warcraft-television-series-384308"
    },
    {
     "date": "2026-12-17",
@@ -315,7 +315,7 @@
   {
    "date": "2026-12-22",
    "title": "Star Citizen Alpha 5.0 launch celebration",
-   "note": "Formal launch festivities planned for Tuesday after the quiet weekend release, per Simulation Daily"
+   "note": "Trailers and announcements planned for Tuesday US time after the quiet weekend release, per Simulation Daily; no start time given"
   },
   {
    "date": "2026-12-24",
@@ -355,12 +355,12 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-21",
-   "followers": 3046,
+   "lastStream": "2026-12-22",
+   "followers": 3048,
    "playing": "Star Citizen",
-   "note": "Streamed Star Citizen on Alpha 5.0 from about 3:10 pm AEDT on Sunday 20 December until around 4:15 am Monday, roughly 13 hours; no saved replay.",
-   "length": "13 h 5 min",
-   "title": "DROPS | STELLAR SUNDAY | SILVER GIVEAWAY | 5.0 LIVE | THE UNPROFESSIONALS",
+   "note": "Live with Star Citizen on Alpha 5.0 since about 11:45 am AEDT on Tuesday 22 December, per StreamsCharts and the Voyager feed.",
+   "length": "",
+   "title": "DROPS | 5.0 LIVE | LUMINALIA | THE UNPROFESSIONALS",
    "vod": ""
   },
   "BigBossRobinson": {
@@ -428,6 +428,14 @@
   }
  },
  "streams": [
+  {
+   "name": "MDA009",
+   "date": "2026-12-22",
+   "game": "Star Citizen",
+   "length": "",
+   "title": "DROPS | 5.0 LIVE | LUMINALIA | THE UNPROFESSIONALS",
+   "vod": ""
+  },
   {
    "name": "MDA009",
    "date": "2026-12-21",
