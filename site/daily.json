@@ -1,9 +1,16 @@
 {
  "schema": 1,
  "date": "2026-12-23",
- "generatedAt": "2026-12-23T00:30:28Z",
- "headline": "MDA009 wrapped Tuesday's ten-hour Star Citizen stream, and the Voyager Christmas season ends Thursday at 11 pm AEDT.",
+ "generatedAt": "2026-12-23T06:45:00Z",
+ "headline": "MDA009 went live Wednesday afternoon with Star Citizen and opened an Anvil Auxilia giveaway in chat.",
  "news": [
+  {
+   "date": "2026-12-23",
+   "title": "MDA009 live with Star Citizen and an Auxilia giveaway",
+   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 4 pm AEDT on Wednesday and was still on air at 5:30 pm. An Anvil Auxilia giveaway opened in chat at about 4:50 pm and had 79 entries; type !enter to join.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
   {
    "date": "2026-12-22",
    "title": "MDA009 streams Star Citizen for ten hours on Tuesday",
@@ -24,13 +31,6 @@
    "body": "The Silver members giveaway was drawn at about 3:30 am AEDT on Monday from 92 entries and went to Twitch viewer linucyan, resetting the Silver pool. A First Flight Starter Pack went to Twitch viewer thanatos_1tv at about 1:15 am.",
    "link": "voyager.html",
    "cta": "See the winners"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "MDA009's Super Saturday on Alpha 5.0 runs nearly thirteen hours",
-   "body": "MDA009 went live at about 2 pm AEDT on Saturday with Star Citizen on the new Alpha 5.0 and stayed on air for close to 13 hours, wrapping up around 3 am Sunday. The crew beat the Dreadnought once in three attempts and no replay is saved yet.",
-   "link": "watch.html",
-   "cta": "See who is live"
   },
   {
    "date": "2026-12-20",
@@ -63,7 +63,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 322 entrants and 55,583 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 327 entrants and 56,485 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -77,6 +77,18 @@
  ],
  "gameNews": {
   "Star Citizen": [
+   {
+    "date": "2026-12-22",
+    "source": "The Impound",
+    "title": "Alpha 5.0 hotfix testing targets Orison, Blinding Hope and server crashes",
+    "url": "https://theimpound.com/en-de/blogs/star-citizen-news/star-citizen-5-0-hotfix-orison-blinding-hope-cargo"
+   },
+   {
+    "date": "2026-12-22",
+    "source": "The Impound",
+    "title": "Guide rounds up all Luminalia 2956 calendar gifts and the Emoto Dashbot",
+    "url": "https://theimpound.com/en-de/blogs/star-citizen-news/luminalia-2956-all-13-calendar-gifts-emoto-dashbot"
+   },
    {
     "date": "2026-12-21",
     "source": "Roberts Space Industries",
@@ -94,21 +106,15 @@
     "source": "Massively Overpowered",
     "title": "Alpha 5.0 arrives with planet Nyx I, the M60 and Arena Commander updates",
     "url": "https://massivelyop.com/2026/12/19/star-citizen-alpha-5-0-releases-with-a-new-planet-ship-updates-and-arena-commander-features/"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "Roberts Space Industries",
-    "title": "Official Alpha 5.0 patch notes published as the update reaches live",
-    "url": "https://robertsspaceindustries.com/comm-link/Patch-Notes/21486-Star-Citizen-Alpha-50"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "Roberts Space Industries",
-    "title": "CIG introduces game telemetry and a free StarDeck plugin for Stream Deck",
-    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21500-Introducing-Telemetry-StarDeck"
    }
   ],
   "EA Sports FC 27": [
+   {
+    "date": "2026-12-21",
+    "source": "FUTBIN",
+    "title": "Predictions posted for who could feature in Team of the Week 15",
+    "url": "https://www.futbin.com/news/articles/1817/fc-27-team-of-the-week-15-predictions"
+   },
    {
     "date": "2026-12-19",
     "source": "FUTEvolution",
@@ -132,15 +138,15 @@
     "source": "SoccerGaming",
     "title": "Team of the Week 14 arrives with a 90-rated Claudia Pina in front",
     "url": "https://soccergaming.com/fc-27-team-of-the-week-14-full-player-list"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "FIFAUTeam",
-    "title": "Winter Wildcards listed to run from 18 December to 1 January",
-    "url": "https://fifauteam.com/fc-27-winter-wildcards/"
    }
   ],
   "World of Warcraft": [
+   {
+    "date": "2026-12-21",
+    "source": "Blizzard",
+    "title": "Official 21 December hotfix notes cover Midnight, Classic titles and Hardcore",
+    "url": "https://worldofwarcraft.blizzard.com/news/24315749/hotfixes-december-21-2026"
+   },
    {
     "date": "2026-12-21",
     "source": "Wowhead",
@@ -164,12 +170,6 @@
     "source": "Blizzard",
     "title": "Players reminded to finish Midnight Season 2 tasks before the season ends",
     "url": "https://worldofwarcraft.blizzard.com/news/24315651/complete-your-wow-midnight-season-2-tasks-before-time-runs-out"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "Blizzard",
-    "title": "Eclipse patch 12.2 pushed back, with 16 February 2027 now the likely date",
-    "url": "https://worldofwarcraft.blizzard.com/news/24317870"
    }
   ],
   "Microsoft Flight Simulator": [
@@ -182,6 +182,18 @@
    {
     "date": "2026-12-21",
     "source": "FSElite",
+    "title": "Nimbus Simulations outlines its add-on roadmap for 2027",
+    "url": "https://fselite.net/content/nimbus-simulations-sheds-light-on-2027-roadmap/"
+   },
+   {
+    "date": "2026-12-21",
+    "source": "FSElite",
+    "title": "Tickets for FlightSimExpo 2027 are now on sale",
+    "url": "https://fselite.net/content/flightsimexpo-2027-tickets-now-on-sale/"
+   },
+   {
+    "date": "2026-12-21",
+    "source": "FSElite",
     "title": "MSFS 2024 survey asks players about a possible marketplace web store",
     "url": "https://fselite.net/content/microsoft-flight-simulator-2024-survey-hints-at-potential-marketplace-web-store/"
    },
@@ -190,18 +202,6 @@
     "source": "FSElite",
     "title": "Fenix updates its A320 family with reworked landing dynamics",
     "url": "https://fselite.net/content/fenix-releases-landing-dynamics-update-for-a320-family/"
-   },
-   {
-    "date": "2026-12-21",
-    "source": "FSElite",
-    "title": "SatGaze adds more than 17,000 tracked satellites to MSFS 2024 night skies",
-    "url": "https://fselite.net/content/satgaze-adds-realistic-satellites-to-msfs24/"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "FSElite",
-    "title": "PMDG reveals a 747 family for MSFS 2024, beginning with the 747-100",
-    "url": "https://fselite.net/content/pmdg-officially-unveils-747-family-for-msfs-2024-starting-with-the-747-100/"
    }
   ],
   "GTA VI": [
@@ -303,11 +303,6 @@
  },
  "events": [
   {
-   "date": "2026-12-23",
-   "title": "Star Citizen Alpha 5.0 launch celebration",
-   "note": "Trailers and announcements were planned for Tuesday US time, which runs into Wednesday in Melbourne, per Simulation Daily; not confirmed"
-  },
-  {
    "date": "2026-12-24",
    "title": "Voyager Christmas 2026 season ends",
    "note": "11 pm AEDT on MDA009's stream"
@@ -316,6 +311,11 @@
    "date": "2026-12-25",
    "title": "FC 27 Winter Wildcards Team 2",
    "note": "Second squad on 25 December with a further drop on 26 December, per FUTEvolution; no release time given"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "WoW Winter Veil presents arrive",
+   "note": "Gifts appear under the tree on 25 December during the Feast of Winter Veil, per Blizzard"
   },
   {
    "date": "2026-12-28",
@@ -355,12 +355,12 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-22",
-   "followers": 3048,
+   "lastStream": "2026-12-23",
+   "followers": 3062,
    "playing": "Star Citizen",
-   "note": "Streamed Star Citizen on Alpha 5.0 from about 11:45 am AEDT on Tuesday 22 December for roughly 10 h 20 min, per StreamsCharts; no replay is saved.",
-   "length": "10 h 20 min",
-   "title": "DROPS | 5.0 LIVE | LUMINALIA | THE UNPROFESSIONALS",
+   "note": "Went live with Star Citizen on Alpha 5.0 at about 4 pm AEDT on Wednesday 23 December and was still on air at 5:30 pm, per StreamsCharts.",
+   "length": "",
+   "title": "DROPS | AUXILLIA GIVEAWAY | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
    "vod": ""
   },
   "BigBossRobinson": {
@@ -428,6 +428,14 @@
   }
  },
  "streams": [
+  {
+   "name": "MDA009",
+   "date": "2026-12-23",
+   "game": "Star Citizen",
+   "length": "",
+   "title": "DROPS | AUXILLIA GIVEAWAY | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
+   "vod": ""
+  },
   {
    "name": "MDA009",
    "date": "2026-12-22",
