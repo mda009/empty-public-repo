@@ -1,15 +1,22 @@
 {
  "schema": 1,
- "date": "2026-12-23",
- "generatedAt": "2026-12-23T12:30:23Z",
- "headline": "MDA009 is past seven hours live on Star Citizen, and the crew beat the Dreadnought twice tonight.",
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-23T18:31:37Z",
+ "headline": "MDA009 wrapped a ten-hour Star Citizen stream, and the Anvil Auxilia giveaway found its winner.",
  "news": [
   {
-   "date": "2026-12-23",
-   "title": "MDA009 live with Star Citizen and an Auxilia giveaway",
-   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 4 pm AEDT on Wednesday and was still on air at 11:30 pm, more than seven hours in. The Anvil Auxilia giveaway that opened at about 4:50 pm has 214 entries; type !enter to join.",
+   "date": "2026-12-24",
+   "title": "MDA009 wraps a ten-hour Star Citizen stream",
+   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 4 pm AEDT on Wednesday and signed off around 2:25 am on Thursday, roughly 10 h 25 min later. No replay is saved yet.",
    "link": "watch.html",
    "cta": "See who is live"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Anvil Auxilia giveaway goes to a Kick viewer",
+   "body": "The Anvil Auxilia giveaway that opened during Wednesday's stream was drawn at about 2:10 am AEDT on Thursday from 256 entries and went to Kick viewer Vatikano_Turtai.",
+   "link": "voyager.html",
+   "cta": "See the winners"
   },
   {
    "date": "2026-12-23",
@@ -34,13 +41,6 @@
   },
   {
    "date": "2026-12-20",
-   "title": "First Flight Starter Pack goes to a Kick viewer",
-   "body": "Saturday's First Flight Starter Pack giveaway was drawn at about 2:45 am AEDT on Sunday from 187 entries and went to Kick viewer Kaiberious777. Two Derivation Monthly Bundles were also won earlier in the stream by sinisterpurge and Fledger.",
-   "link": "voyager.html",
-   "cta": "See the winners"
-  },
-  {
-   "date": "2026-12-20",
    "title": "MDA009 passes 3,000 Twitch followers",
    "body": "Founder MDA009's Twitch channel has moved past the 3,000 follower mark, with TwitchMetrics showing 3,048 on Tuesday.",
    "link": "crew.html",
@@ -49,7 +49,7 @@
   {
    "date": "2026-12-19",
    "title": "Nate10250 passes 80,000 Christmas season points",
-   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 83,644 points, more than 30,000 clear of second place. The season runs until 11 pm AEDT on 24 December.",
+   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 83,644 points, more than 30,000 clear of second place. The season ends at 11 pm AEDT tonight, 24 December.",
    "link": "voyager.html",
    "cta": "See the standings"
   },
@@ -63,7 +63,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 334 entrants and 61,311 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 338 entrants and 63,963 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -110,6 +110,12 @@
   ],
   "EA Sports FC 27": [
    {
+    "date": "2026-12-22",
+    "source": "SoccerGaming",
+    "title": "Leak points to the 25 players expected in Winter Wildcards Team 2",
+    "url": "https://soccergaming.com/fc-27-winter-wildcards-team-2-players-leaked-ahead-of-release"
+   },
+   {
     "date": "2026-12-21",
     "source": "FUTBIN",
     "title": "Predictions posted for who could feature in Team of the Week 15",
@@ -132,12 +138,6 @@
     "source": "FIFPlay",
     "title": "Winter Wonderland League live event starts alongside Winter Wildcards Team 1",
     "url": "https://www.fifplay.com/fc-27-winter-wildcards/"
-   },
-   {
-    "date": "2026-12-16",
-    "source": "SoccerGaming",
-    "title": "Team of the Week 14 arrives with a 90-rated Claudia Pina in front",
-    "url": "https://soccergaming.com/fc-27-team-of-the-week-14-full-player-list"
    }
   ],
   "World of Warcraft": [
@@ -355,11 +355,11 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-23",
+   "lastStream": "2026-12-24",
    "followers": 3062,
    "playing": "Star Citizen",
-   "note": "Went live with Star Citizen on Alpha 5.0 at about 4 pm AEDT on Wednesday 23 December and was still on air at 11:30 pm, per StreamsCharts and the Voyager feed.",
-   "length": "",
+   "note": "Streamed Star Citizen on Alpha 5.0 from about 4 pm AEDT on Wednesday 23 December until about 2:25 am on Thursday, per StreamsCharts and the Voyager feed.",
+   "length": "10 h 25 min",
    "title": "DROPS | AUXILLIA GIVEAWAY | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
    "vod": ""
   },
@@ -430,9 +430,9 @@
  "streams": [
   {
    "name": "MDA009",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "game": "Star Citizen",
-   "length": "",
+   "length": "10 h 25 min",
    "title": "DROPS | AUXILLIA GIVEAWAY | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
    "vod": ""
   },
