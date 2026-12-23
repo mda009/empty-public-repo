@@ -1,27 +1,27 @@
 {
  "schema": 1,
  "date": "2026-12-23",
- "generatedAt": "2026-12-23T06:45:00Z",
- "headline": "MDA009 went live Wednesday afternoon with Star Citizen and opened an Anvil Auxilia giveaway in chat.",
+ "generatedAt": "2026-12-23T12:30:23Z",
+ "headline": "MDA009 is past seven hours live on Star Citizen, and the crew beat the Dreadnought twice tonight.",
  "news": [
   {
    "date": "2026-12-23",
    "title": "MDA009 live with Star Citizen and an Auxilia giveaway",
-   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 4 pm AEDT on Wednesday and was still on air at 5:30 pm. An Anvil Auxilia giveaway opened in chat at about 4:50 pm and had 79 entries; type !enter to join.",
+   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 4 pm AEDT on Wednesday and was still on air at 11:30 pm, more than seven hours in. The Anvil Auxilia giveaway that opened at about 4:50 pm has 214 entries; type !enter to join.",
    "link": "watch.html",
    "cta": "See who is live"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Crew beats the Dreadnought twice in one night",
+   "body": "After three escapes on Tuesday, chat brought down the Dreadnought at about 7:05 pm and again at about 7:30 pm AEDT on Wednesday's stream. Twitch viewer acey77 dealt the most damage both times, with 17 and then 25 pilots joining in.",
+   "link": "voyager.html",
+   "cta": "See the battle log"
   },
   {
    "date": "2026-12-22",
    "title": "MDA009 streams Star Citizen for ten hours on Tuesday",
    "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 11:45 am AEDT on Tuesday and signed off around 10:05 pm, roughly 10 h 20 min later. The Dreadnought escaped the crew three times and no replay is saved yet.",
-   "link": "watch.html",
-   "cta": "See who is live"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "MDA009's Stellar Sunday stream wraps after thirteen hours",
-   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 3:10 pm AEDT on Sunday and signed off at around 4:15 am Monday, roughly 13 hours later. No replay is saved yet.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -49,7 +49,7 @@
   {
    "date": "2026-12-19",
    "title": "Nate10250 passes 80,000 Christmas season points",
-   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 83,634 points, more than 30,000 clear of second place. The season runs until 11 pm AEDT on 24 December.",
+   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 83,644 points, more than 30,000 clear of second place. The season runs until 11 pm AEDT on 24 December.",
    "link": "voyager.html",
    "cta": "See the standings"
   },
@@ -63,7 +63,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 327 entrants and 56,485 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 334 entrants and 61,311 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -176,6 +176,12 @@
    {
     "date": "2026-12-22",
     "source": "FSElite",
+    "title": "BlueBird Simulations ships version 1.2 of its Boeing 757",
+    "url": "https://fselite.net/content/bluebird-simulations-757-v1-2-update-out-now/"
+   },
+   {
+    "date": "2026-12-22",
+    "source": "FSElite",
     "title": "Aeroplane Heaven brings back its freeware Bentwing Bird mashup aircraft",
     "url": "https://fselite.net/content/aeroplane-heaven-re-release-freeware-bobs-bentwing-bird-mashup-aircraft/"
    },
@@ -196,12 +202,6 @@
     "source": "FSElite",
     "title": "MSFS 2024 survey asks players about a possible marketplace web store",
     "url": "https://fselite.net/content/microsoft-flight-simulator-2024-survey-hints-at-potential-marketplace-web-store/"
-   },
-   {
-    "date": "2026-12-21",
-    "source": "FSElite",
-    "title": "Fenix updates its A320 family with reworked landing dynamics",
-    "url": "https://fselite.net/content/fenix-releases-landing-dynamics-update-for-a320-family/"
    }
   ],
   "GTA VI": [
@@ -358,7 +358,7 @@
    "lastStream": "2026-12-23",
    "followers": 3062,
    "playing": "Star Citizen",
-   "note": "Went live with Star Citizen on Alpha 5.0 at about 4 pm AEDT on Wednesday 23 December and was still on air at 5:30 pm, per StreamsCharts.",
+   "note": "Went live with Star Citizen on Alpha 5.0 at about 4 pm AEDT on Wednesday 23 December and was still on air at 11:30 pm, per StreamsCharts and the Voyager feed.",
    "length": "",
    "title": "DROPS | AUXILLIA GIVEAWAY | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
    "vod": ""
