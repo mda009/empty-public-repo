@@ -1,15 +1,29 @@
 {
  "schema": 1,
  "date": "2026-12-24",
- "generatedAt": "2026-12-24T06:30:43Z",
- "headline": "MDA009 is live with a Christmas Eve Star Citizen stream as Voyager's season closes at 11 pm AEDT.",
+ "generatedAt": "2026-12-24T12:31:07Z",
+ "headline": "Nate10250 wins Voyager's Christmas season as MDA009's Christmas Eve Star Citizen stream rolls past six hours.",
  "news": [
   {
    "date": "2026-12-24",
    "title": "MDA009 goes live for Christmas Eve in Star Citizen",
-   "body": "MDA009 started a Christmas Eve Star Citizen stream on Alpha 5.0 at about 4:45 pm AEDT on Thursday and was still on air at 5:30 pm. The Voyager Christmas season wraps up during the stream at 11 pm.",
+   "body": "MDA009 started a Christmas Eve Star Citizen stream on Alpha 5.0 at about 4:45 pm AEDT on Thursday and was still on air at 11:30 pm, more than six and a half hours in.",
    "link": "watch.html",
    "cta": "See who is live"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Nate10250 wins the Voyager Christmas 2026 season",
+   "body": "The Christmas season on MDA009's stream closed at 11 pm AEDT on Thursday with partner Nate10250 as champion on 83,645 points. Twitch viewer temper25 finished as top pilot with 46 wins.",
+   "link": "voyager.html",
+   "cta": "See the standings"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Auxilia and MFC pack giveaway opens on stream",
+   "body": "A new giveaway for an Auxilia and MFC pack opened at about 5:40 pm AEDT during the Christmas Eve stream and had 220 entries by 11:30 pm. Type !enter in chat to join.",
+   "link": "voyager.html",
+   "cta": "See the giveaways"
   },
   {
    "date": "2026-12-24",
@@ -20,17 +34,17 @@
   },
   {
    "date": "2026-12-24",
+   "title": "Dreadnought falls once on Christmas Eve",
+   "body": "Chat brought down the Dreadnought at about 8:40 pm AEDT on Thursday with 23 pilots, and Twitch viewer PaglaMia dealt the most damage. It escaped three other times during the stream, the last just before 11 pm.",
+   "link": "voyager.html",
+   "cta": "See the battle log"
+  },
+  {
+   "date": "2026-12-24",
    "title": "Anvil Auxilia giveaway goes to a Kick viewer",
    "body": "The Anvil Auxilia giveaway that opened during Wednesday's stream was drawn at about 2:10 am AEDT on Thursday from 256 entries and went to Kick viewer Vatikano_Turtai.",
    "link": "voyager.html",
    "cta": "See the winners"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Crew beats the Dreadnought twice in one night",
-   "body": "After three escapes on Tuesday, chat brought down the Dreadnought at about 7:05 pm and again at about 7:30 pm AEDT on Wednesday's stream. Twitch viewer acey77 dealt the most damage both times, with 17 and then 25 pilots joining in.",
-   "link": "voyager.html",
-   "cta": "See the battle log"
   },
   {
    "date": "2026-12-21",
@@ -47,23 +61,9 @@
    "cta": "Meet the crew"
   },
   {
-   "date": "2026-12-19",
-   "title": "Nate10250 passes 80,000 Christmas season points",
-   "body": "Partner Nate10250 leads the Voyager Christmas 2026 season on MDA009's stream with 83,644 points, more than 30,000 clear of second place. The season ends at 11 pm AEDT tonight, 24 December.",
-   "link": "voyager.html",
-   "cta": "See the standings"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Gold giveaway RSI Hermes has a winner",
-   "body": "The Gold members giveaway for an RSI Hermes was drawn at about 1:20 am AEDT on Wednesday from 46 entries and went to Twitch viewer PaglaMia. The Gold pool has reset and starts building toward the next 120,000 target.",
-   "link": "voyager.html",
-   "cta": "See the winners"
-  },
-  {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 340 entrants and 64,359 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 348 entrants and 69,262 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -174,6 +174,12 @@
   ],
   "Microsoft Flight Simulator": [
    {
+    "date": "2026-12-23",
+    "source": "FSElite",
+    "title": "Just Flight shares a year-end progress update on its A300B4 Professional",
+    "url": "https://fselite.net/content/just-flight-give-end-of-year-update-on-a300b4-professional-for-msfs-20-24/"
+   },
+   {
     "date": "2026-12-22",
     "source": "FSElite",
     "title": "BlueBird Simulations ships version 1.2 of its Boeing 757",
@@ -196,12 +202,6 @@
     "source": "FSElite",
     "title": "Tickets for FlightSimExpo 2027 are now on sale",
     "url": "https://fselite.net/content/flightsimexpo-2027-tickets-now-on-sale/"
-   },
-   {
-    "date": "2026-12-21",
-    "source": "FSElite",
-    "title": "MSFS 2024 survey asks players about a possible marketplace web store",
-    "url": "https://fselite.net/content/microsoft-flight-simulator-2024-survey-hints-at-potential-marketplace-web-store/"
    }
   ],
   "GTA VI": [
@@ -303,11 +303,6 @@
  },
  "events": [
   {
-   "date": "2026-12-24",
-   "title": "Voyager Christmas 2026 season ends",
-   "note": "11 pm AEDT on MDA009's stream"
-  },
-  {
    "date": "2026-12-25",
    "title": "WoW Winter Veil presents arrive",
    "note": "Gifts appear under the tree on 25 December during the Feast of Winter Veil, per Blizzard"
@@ -356,9 +351,9 @@
  "partners": {
   "MDA009": {
    "lastStream": "2026-12-24",
-   "followers": 3069,
+   "followers": 3081,
    "playing": "Star Citizen",
-   "note": "Live on Thursday 24 December with Star Citizen on Alpha 5.0 from about 4:45 pm AEDT, per StreamsCharts and the Voyager feed.",
+   "note": "Live on Thursday 24 December with Star Citizen on Alpha 5.0 from about 4:45 pm AEDT and still on air at 11:30 pm, per StreamsCharts and the Voyager feed.",
    "length": "",
    "title": "DROPS | AUXILA & MFC GIVEAWAY | 5.0 NEW HORIZONS | CHRISTMAS EVE | THE UNPROFESSIONALS",
    "vod": ""
@@ -421,7 +416,7 @@
    "lastStream": null,
    "followers": 118,
    "playing": "",
-   "note": "Leads the Voyager Christmas 2026 season standings on MDA009's stream with more than 83,000 points.",
+   "note": "Won the Voyager Christmas 2026 season on MDA009's stream with 83,645 points when it closed on 24 December.",
    "length": "",
    "title": "",
    "vod": ""
