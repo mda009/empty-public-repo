@@ -1,9 +1,16 @@
 {
  "schema": 1,
  "date": "2026-12-24",
- "generatedAt": "2026-12-24T00:26:20Z",
- "headline": "Voyager's Christmas season closes at 11 pm AEDT tonight, with Nate10250 well clear at the top.",
+ "generatedAt": "2026-12-24T06:30:43Z",
+ "headline": "MDA009 is live with a Christmas Eve Star Citizen stream as Voyager's season closes at 11 pm AEDT.",
  "news": [
+  {
+   "date": "2026-12-24",
+   "title": "MDA009 goes live for Christmas Eve in Star Citizen",
+   "body": "MDA009 started a Christmas Eve Star Citizen stream on Alpha 5.0 at about 4:45 pm AEDT on Thursday and was still on air at 5:30 pm. The Voyager Christmas season wraps up during the stream at 11 pm.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
   {
    "date": "2026-12-24",
    "title": "MDA009 wraps a ten-hour Star Citizen stream",
@@ -24,13 +31,6 @@
    "body": "After three escapes on Tuesday, chat brought down the Dreadnought at about 7:05 pm and again at about 7:30 pm AEDT on Wednesday's stream. Twitch viewer acey77 dealt the most damage both times, with 17 and then 25 pilots joining in.",
    "link": "voyager.html",
    "cta": "See the battle log"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "MDA009 streams Star Citizen for ten hours on Tuesday",
-   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 11:45 am AEDT on Tuesday and signed off around 10:05 pm, roughly 10 h 20 min later. The Dreadnought escaped the crew three times and no replay is saved yet.",
-   "link": "watch.html",
-   "cta": "See who is live"
   },
   {
    "date": "2026-12-21",
@@ -63,7 +63,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 338 entrants and 63,963 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 340 entrants and 64,359 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -356,11 +356,11 @@
  "partners": {
   "MDA009": {
    "lastStream": "2026-12-24",
-   "followers": 3062,
+   "followers": 3069,
    "playing": "Star Citizen",
-   "note": "Streamed Star Citizen on Alpha 5.0 from about 4 pm AEDT on Wednesday 23 December until about 2:25 am on Thursday, per StreamsCharts and the Voyager feed.",
-   "length": "10 h 25 min",
-   "title": "DROPS | AUXILLIA GIVEAWAY | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
+   "note": "Live on Thursday 24 December with Star Citizen on Alpha 5.0 from about 4:45 pm AEDT, per StreamsCharts and the Voyager feed.",
+   "length": "",
+   "title": "DROPS | AUXILA & MFC GIVEAWAY | 5.0 NEW HORIZONS | CHRISTMAS EVE | THE UNPROFESSIONALS",
    "vod": ""
   },
   "BigBossRobinson": {
@@ -428,6 +428,14 @@
   }
  },
  "streams": [
+  {
+   "name": "MDA009",
+   "date": "2026-12-24",
+   "game": "Star Citizen",
+   "length": "",
+   "title": "DROPS | AUXILA & MFC GIVEAWAY | 5.0 NEW HORIZONS | CHRISTMAS EVE | THE UNPROFESSIONALS",
+   "vod": ""
+  },
   {
    "name": "MDA009",
    "date": "2026-12-24",
