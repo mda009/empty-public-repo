@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2026-12-24",
- "generatedAt": "2026-12-23T18:31:37Z",
- "headline": "MDA009 wrapped a ten-hour Star Citizen stream, and the Anvil Auxilia giveaway found its winner.",
+ "generatedAt": "2026-12-24T00:26:20Z",
+ "headline": "Voyager's Christmas season closes at 11 pm AEDT tonight, with Nate10250 well clear at the top.",
  "news": [
   {
    "date": "2026-12-24",
@@ -154,16 +154,16 @@
     "url": "https://wowhead.com/news/bonus-rolls-from-talebound-fix-patch-12-1-7-hotfixes-for-december-21st-384320"
    },
    {
+    "date": "2026-12-21",
+    "source": "Blizzard Watch",
+    "title": "Weekly roundup flags Winter Veil rewards and a Twitch Drop ending 29 December",
+    "url": "https://blizzardwatch.com/2026/12/21/blizzard-watch-weekly-holiday-events-and-other-things-well-forget-until-its-too-late/"
+   },
+   {
     "date": "2026-12-18",
     "source": "Wowhead",
     "title": "Xbox and Skydance confirm a Warcraft television series is in development",
     "url": "https://www.wowhead.com/news/xbox-announces-warcraft-television-series-384308"
-   },
-   {
-    "date": "2026-12-17",
-    "source": "Wowhead",
-    "title": "Shop adds a pick-four bundle of mounts and pets that had been removed",
-    "url": "https://www.wowhead.com/news/previously-removed-shop-mounts-return-in-blizzards-build-a-bundle-384283"
    },
    {
     "date": "2026-12-17",
@@ -309,13 +309,13 @@
   },
   {
    "date": "2026-12-25",
-   "title": "FC 27 Winter Wildcards Team 2",
-   "note": "Second squad on 25 December with a further drop on 26 December, per FUTEvolution; no release time given"
-  },
-  {
-   "date": "2026-12-25",
    "title": "WoW Winter Veil presents arrive",
    "note": "Gifts appear under the tree on 25 December during the Feast of Winter Veil, per Blizzard"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "FC 27 Winter Wildcards Team 2",
+   "note": "Due about 5 am AEDT (6 pm UTC on 25 December), per Destructoid; squad list still unconfirmed"
   },
   {
    "date": "2026-12-28",
@@ -410,7 +410,7 @@
   },
   "BunnieBurrow": {
    "lastStream": null,
-   "followers": 684,
+   "followers": 686,
    "playing": "",
    "note": "",
    "length": "",
