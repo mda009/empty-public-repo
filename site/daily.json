@@ -1,15 +1,22 @@
 {
  "schema": 1,
- "date": "2026-12-24",
- "generatedAt": "2026-12-24T12:31:07Z",
- "headline": "Nate10250 wins Voyager's Christmas season as MDA009's Christmas Eve Star Citizen stream rolls past six hours.",
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-24T18:35:49Z",
+ "headline": "MDA009's Christmas Eve Star Citizen stream ran about eight hours, and a Kick viewer won the Auxilia pack.",
  "news": [
   {
-   "date": "2026-12-24",
-   "title": "MDA009 goes live for Christmas Eve in Star Citizen",
-   "body": "MDA009 started a Christmas Eve Star Citizen stream on Alpha 5.0 at about 4:45 pm AEDT on Thursday and was still on air at 11:30 pm, more than six and a half hours in.",
+   "date": "2026-12-25",
+   "title": "MDA009 wraps an eight-hour Christmas Eve stream",
+   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 4:50 pm AEDT on Thursday and signed off around 1 am on Christmas morning, roughly eight hours later. No replay is saved yet.",
    "link": "watch.html",
    "cta": "See who is live"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Auxilia and MFC pack giveaway goes to a Kick viewer",
+   "body": "The Auxilia and MFC pack giveaway from the Christmas Eve stream was drawn at about 12:45 am AEDT on Friday and went to Kick viewer Wirusko84.",
+   "link": "voyager.html",
+   "cta": "See the winners"
   },
   {
    "date": "2026-12-24",
@@ -17,13 +24,6 @@
    "body": "The Christmas season on MDA009's stream closed at 11 pm AEDT on Thursday with partner Nate10250 as champion on 83,645 points. Twitch viewer temper25 finished as top pilot with 46 wins.",
    "link": "voyager.html",
    "cta": "See the standings"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Auxilia and MFC pack giveaway opens on stream",
-   "body": "A new giveaway for an Auxilia and MFC pack opened at about 5:40 pm AEDT during the Christmas Eve stream and had 220 entries by 11:30 pm. Type !enter in chat to join.",
-   "link": "voyager.html",
-   "cta": "See the giveaways"
   },
   {
    "date": "2026-12-24",
@@ -63,7 +63,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 348 entrants and 69,262 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 350 entrants and 70,578 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -110,6 +110,12 @@
   ],
   "EA Sports FC 27": [
    {
+    "date": "2026-12-23",
+    "source": "FIFPlay",
+    "title": "Team of the Week 15 lands with an 87-rated Dimarco leading the squad",
+    "url": "https://www.fifplay.com/fc-27-totw-15/"
+   },
+   {
     "date": "2026-12-22",
     "source": "SoccerGaming",
     "title": "Leak points to the 25 players expected in Winter Wildcards Team 2",
@@ -132,12 +138,6 @@
     "source": "FUTEvolution",
     "title": "Winter Wildcards Team 1 goes live alongside a Jairzinho Icon squad challenge",
     "url": "https://www.futevolution.com/news/winter-wildcards-team-1-fc-27"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "FIFPlay",
-    "title": "Winter Wonderland League live event starts alongside Winter Wildcards Team 1",
-    "url": "https://www.fifplay.com/fc-27-winter-wildcards/"
    }
   ],
   "World of Warcraft": [
@@ -206,6 +206,12 @@
   ],
   "GTA VI": [
    {
+    "date": "2026-12-23",
+    "source": "TweakTown",
+    "title": "Tracker data suggests most PS5 players have yet to finish GTA VI's story",
+    "url": "https://www.tweaktown.com/news/115434/about-90-percent-of-gta-6-ps5-players-tracked-by-psnprofiles-havent-earned-the-final-story-trophy/index.html"
+   },
+   {
     "date": "2026-12-22",
     "source": "TweakTown",
     "title": "Circana data says most US PS5 owners played GTA VI on launch day",
@@ -228,12 +234,6 @@
     "source": "TweakTown",
     "title": "Unofficial GTA VI Linux port reported running above 30 fps on AMD cards",
     "url": "https://www.tweaktown.com/news/115375/unofficial-gta-vi-linux-port-surpasses-30-fps-on-amd-gpus-achieves-97-2-percent-playability-score/index.html"
-   },
-   {
-    "date": "2026-12-17",
-    "source": "TweakTown",
-    "title": "GTA VI credited with helping push US games spending to a record month",
-    "url": "https://www.tweaktown.com/news/115346/gta-6-helps-drive-record-dollars7-1-billion-spend-in-us-market/index.html"
    }
   ],
   "Warframe": [
@@ -318,6 +318,11 @@
    "note": "Midnight AEDT as Sunday 27 December ends; finish the week's missions on MDA009's stream first"
   },
   {
+   "date": "2026-12-29",
+   "title": "World of Warcraft Twitch Drop ends",
+   "note": "Current holiday Twitch Drop wraps on 29 December, per Blizzard Watch"
+  },
+  {
    "date": "2027-01-01",
    "title": "FC 27 Winter Wildcards promo ends",
    "note": "Listed to run from 18 December to 1 January, per FIFAUTeam"
@@ -350,11 +355,11 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-24",
+   "lastStream": "2026-12-25",
    "followers": 3081,
    "playing": "Star Citizen",
-   "note": "Live on Thursday 24 December with Star Citizen on Alpha 5.0 from about 4:45 pm AEDT and still on air at 11:30 pm, per StreamsCharts and the Voyager feed.",
-   "length": "",
+   "note": "Christmas Eve Star Citizen stream on Alpha 5.0 started about 4:50 pm AEDT on Thursday 24 December and wrapped around 1 am on Friday, roughly eight hours, per the Voyager feed.",
+   "length": "8 h 10 min",
    "title": "DROPS | AUXILA & MFC GIVEAWAY | 5.0 NEW HORIZONS | CHRISTMAS EVE | THE UNPROFESSIONALS",
    "vod": ""
   },
@@ -425,9 +430,9 @@
  "streams": [
   {
    "name": "MDA009",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "game": "Star Citizen",
-   "length": "",
+   "length": "8 h 10 min",
    "title": "DROPS | AUXILA & MFC GIVEAWAY | 5.0 NEW HORIZONS | CHRISTMAS EVE | THE UNPROFESSIONALS",
    "vod": ""
   },
