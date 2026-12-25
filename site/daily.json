@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2026-12-25",
- "generatedAt": "2026-12-25T06:35:09Z",
- "headline": "MDA009's Christmas Eve Star Citizen stream ran about eight hours, and a Kick viewer won the Auxilia pack.",
+ "generatedAt": "2026-12-25T12:40:20Z",
+ "headline": "A quiet Christmas Day for the crew after MDA009's eight-hour Christmas Eve Star Citizen stream.",
  "news": [
   {
    "date": "2026-12-25",
@@ -84,6 +84,12 @@
     "url": "https://wccftech.com/star-citizen-alpha-5-0-step-toward-full-version-squadron-42/amp/"
    },
    {
+    "date": "2026-12-23",
+    "source": "Massively Overpowered",
+    "title": "Alpha 5.0 gets its formal launch with a microsite and new trailer",
+    "url": "https://massivelyop.com/2026/12/23/star-citizens-alpha-5-0-is-formally-released-with-microsite-vehicle-details-and-new-trailer/"
+   },
+   {
     "date": "2026-12-22",
     "source": "The Impound",
     "title": "Alpha 5.0 hotfix testing targets Orison, Blinding Hope and server crashes",
@@ -100,12 +106,6 @@
     "source": "Roberts Space Industries",
     "title": "CIG posts its weekly schedule rundown for the week of 21 December",
     "url": "https://robertsspaceindustries.com/comm-link/transmission/21503-This-Week-In-Star-Citizen"
-   },
-   {
-    "date": "2026-12-21",
-    "source": "RSI Spectrum",
-    "title": "CIG opens a Hotfix Central thread to track Alpha 5.0 live fixes",
-    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-hotfix-central"
    }
   ],
   "EA Sports FC 27": [
@@ -174,6 +174,18 @@
   ],
   "Microsoft Flight Simulator": [
    {
+    "date": "2026-12-24",
+    "source": "FSElite",
+    "title": "SoFly previews its Cabin Announcement Pro panel, aiming for early 2027",
+    "url": "https://fselite.net/content/sofly-previews-cabin-announcement-pro-panel-targets-q1-2027-release/"
+   },
+   {
+    "date": "2026-12-24",
+    "source": "FSElite",
+    "title": "MM Simulations brings Akureyri Airport to MSFS 2024",
+    "url": "https://fselite.net/content/mm-simulations-releases-akureyri-airport-for-msfs-2024/"
+   },
+   {
     "date": "2026-12-23",
     "source": "FSElite",
     "title": "Just Flight shares a year-end progress update on its A300B4 Professional",
@@ -190,18 +202,6 @@
     "source": "FSElite",
     "title": "Aeroplane Heaven brings back its freeware Bentwing Bird mashup aircraft",
     "url": "https://fselite.net/content/aeroplane-heaven-re-release-freeware-bobs-bentwing-bird-mashup-aircraft/"
-   },
-   {
-    "date": "2026-12-21",
-    "source": "FSElite",
-    "title": "Nimbus Simulations outlines its add-on roadmap for 2027",
-    "url": "https://fselite.net/content/nimbus-simulations-sheds-light-on-2027-roadmap/"
-   },
-   {
-    "date": "2026-12-21",
-    "source": "FSElite",
-    "title": "Tickets for FlightSimExpo 2027 are now on sale",
-    "url": "https://fselite.net/content/flightsimexpo-2027-tickets-now-on-sale/"
    }
   ],
   "GTA VI": [
