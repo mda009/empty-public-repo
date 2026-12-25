@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "date": "2026-12-25",
- "generatedAt": "2026-12-25T00:35:47Z",
+ "generatedAt": "2026-12-25T06:35:09Z",
  "headline": "MDA009's Christmas Eve Star Citizen stream ran about eight hours, and a Kick viewer won the Auxilia pack.",
  "news": [
   {
@@ -78,6 +78,12 @@
  "gameNews": {
   "Star Citizen": [
    {
+    "date": "2026-12-23",
+    "source": "Wccftech",
+    "title": "CIG frames Alpha 5.0 New Horizons as a major step toward the full game",
+    "url": "https://wccftech.com/star-citizen-alpha-5-0-step-toward-full-version-squadron-42/amp/"
+   },
+   {
     "date": "2026-12-22",
     "source": "The Impound",
     "title": "Alpha 5.0 hotfix testing targets Orison, Blinding Hope and server crashes",
@@ -100,12 +106,6 @@
     "source": "RSI Spectrum",
     "title": "CIG opens a Hotfix Central thread to track Alpha 5.0 live fixes",
     "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-hotfix-central"
-   },
-   {
-    "date": "2026-12-19",
-    "source": "Massively Overpowered",
-    "title": "Alpha 5.0 arrives with planet Nyx I, the M60 and Arena Commander updates",
-    "url": "https://massivelyop.com/2026/12/19/star-citizen-alpha-5-0-releases-with-a-new-planet-ship-updates-and-arena-commander-features/"
    }
   ],
   "EA Sports FC 27": [
@@ -270,6 +270,12 @@
   ],
   "Rainbow Six Siege": [
    {
+    "date": "2026-12-22",
+    "source": "Ubisoft",
+    "title": "Tachanka gets a DOOM Eternal-themed Elite bundle alongside DOOM weapon skins",
+    "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/38hFqYg8FeuMtxNBPwLo0x/tachanka-unleashes-hell-in-rainbow-six-siege"
+   },
+   {
     "date": "2026-12-18",
     "source": "Ubisoft",
     "title": "Year 11 retrospective looks back at Ranked 3.0, Noor and the Solid Snake crossover",
@@ -292,12 +298,6 @@
     "source": "Ubisoft",
     "title": "Freeze For All event returns with the 40-player Permafrost mode until 5 January",
     "url": "https://www.ubisoft.com/de-de/game/rainbow-six/siege/news-updates/63ken8yd4bW3xDnxe2maYp/freeze-for-all-ist-bis-zum-5-januar-zurck"
-   },
-   {
-    "date": "2026-12-14",
-    "source": "Ubisoft",
-    "title": "Third wave of Year 11 Season 4 pro team skins lands in the store",
-    "url": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/news-updates/5odiJVfDgTKgpy6DVNwjOF/r6se-y11s4-r6-esports-pro-team-bundles"
    }
   ]
  },
