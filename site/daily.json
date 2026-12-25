@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "date": "2026-12-25",
- "generatedAt": "2026-12-24T18:35:49Z",
+ "generatedAt": "2026-12-25T00:35:47Z",
  "headline": "MDA009's Christmas Eve Star Citizen stream ran about eight hours, and a Kick viewer won the Auxilia pack.",
  "news": [
   {
@@ -238,6 +238,24 @@
   ],
   "Warframe": [
    {
+    "date": "2026-12-22",
+    "source": "Steam News",
+    "title": "Prime Resurgence New Year's event set to bring back Prime Warframes from 7 January",
+    "url": "https://store.steampowered.com/news/app/230410/view/553543412010190584"
+   },
+   {
+    "date": "2026-12-21",
+    "source": "Warframe Forums",
+    "title": "Community streams and weekend Drops return with Prime Time on 13 January",
+    "url": "https://forums.warframe.com/topic/1540408-community-streams-return-in-january-2027"
+   },
+   {
+    "date": "2026-12-18",
+    "source": "Warframe Forums",
+    "title": "Developers look back on 2026 and promise more Tau content in 2027",
+    "url": "https://forums.warframe.com/topic/1539646-a-2026-retrospective-and-looking-ahead-to-2027/page/3/"
+   },
+   {
     "date": "2026-12-17",
     "source": "Warframe",
     "title": "Hotfix 45.0.5 boosts Fornax enemy spawns and Chimeric Distillate drops",
@@ -248,24 +266,6 @@
     "source": "Warframe",
     "title": "Hotfix 45.0.4 undoes the status chance change and lifts Tau mod drop rates",
     "url": "https://www.warframe.com/patch-notes/pc/45-0-4"
-   },
-   {
-    "date": "2026-12-16",
-    "source": "Warframe Forums",
-    "title": "Final Prime Time stream of 2026 scheduled, with weekend Drops paused until 2027",
-    "url": "https://forums.warframe.com/topic/1538873-community-stream-schedule-the-last-prime-time-of-2026/"
-   },
-   {
-    "date": "2026-12-15",
-    "source": "Warframe",
-    "title": "Hotfix 45.0.3 stops runaway status effects and reverts Mag's Magnetize change",
-    "url": "https://www.warframe.com/patch-notes/switch/45-0-3"
-   },
-   {
-    "date": "2026-12-11",
-    "source": "GamesRadar+",
-    "title": "Tau expansion gets a spot in The Game Awards 2026 show",
-    "url": "https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/"
    }
   ],
   "Rainbow Six Siege": [
@@ -334,18 +334,18 @@
   },
   {
    "date": "2027-01-05",
-   "title": "World of Warcraft holiday sale ends",
-   "note": "Up to 50 percent off Midnight and more through 5 January, per Blizzard"
-  },
-  {
-   "date": "2027-01-05",
    "title": "Rainbow Six Siege Freeze For All ends",
    "note": "40-player Permafrost mode is available until 5 January, per Ubisoft"
   },
   {
    "date": "2027-01-06",
    "title": "Warframe Tennobaum 2026 ends",
-   "note": "Seasonal gifting event that began on 1 December"
+   "note": "Seasonal gifting event that began on 1 December; the Tau displays Twitch Drops also run to 6 January"
+  },
+  {
+   "date": "2027-01-07",
+   "title": "Warframe Prime Resurgence New Year's event starts",
+   "note": "Returning Prime Warframes from 7 January, per the Warframe Steam news post"
   },
   {
    "date": "2027-01-09",
