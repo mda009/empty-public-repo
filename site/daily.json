@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "date": "2026-12-25",
- "generatedAt": "2026-12-25T12:40:20Z",
- "headline": "A quiet Christmas Day for the crew after MDA009's eight-hour Christmas Eve Star Citizen stream.",
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-25T18:40:22Z",
+ "headline": "No new crew streams overnight; MDA009's Christmas Eve Star Citizen session remains the latest broadcast.",
  "news": [
   {
    "date": "2026-12-25",
@@ -78,6 +78,18 @@
  "gameNews": {
   "Star Citizen": [
    {
+    "date": "2026-12-24",
+    "source": "Roberts Space Industries",
+    "title": "Chris Roberts closes out the year with a new Letter from the Chairman",
+    "url": "https://robertsspaceindustries.com/comm-link/transmission/21505-Letter-From-The-Chairman"
+   },
+   {
+    "date": "2026-12-24",
+    "source": "Roberts Space Industries",
+    "title": "Inside CIG looks back at how Alpha 5.0 came together",
+    "url": "https://robertsspaceindustries.com/comm-link/transmission/21504-Inside-CIG-The-Genesis-Of-Alpha-50"
+   },
+   {
     "date": "2026-12-23",
     "source": "Wccftech",
     "title": "CIG frames Alpha 5.0 New Horizons as a major step toward the full game",
@@ -94,18 +106,6 @@
     "source": "The Impound",
     "title": "Alpha 5.0 hotfix testing targets Orison, Blinding Hope and server crashes",
     "url": "https://theimpound.com/en-de/blogs/star-citizen-news/star-citizen-5-0-hotfix-orison-blinding-hope-cargo"
-   },
-   {
-    "date": "2026-12-22",
-    "source": "The Impound",
-    "title": "Guide rounds up all Luminalia 2956 calendar gifts and the Emoto Dashbot",
-    "url": "https://theimpound.com/en-de/blogs/star-citizen-news/luminalia-2956-all-13-calendar-gifts-emoto-dashbot"
-   },
-   {
-    "date": "2026-12-21",
-    "source": "Roberts Space Industries",
-    "title": "CIG posts its weekly schedule rundown for the week of 21 December",
-    "url": "https://robertsspaceindustries.com/comm-link/transmission/21503-This-Week-In-Star-Citizen"
    }
   ],
   "EA Sports FC 27": [
@@ -303,14 +303,9 @@
  },
  "events": [
   {
-   "date": "2026-12-25",
-   "title": "WoW Winter Veil presents arrive",
-   "note": "Gifts appear under the tree on 25 December during the Feast of Winter Veil, per Blizzard"
-  },
-  {
    "date": "2026-12-26",
    "title": "FC 27 Winter Wildcards Team 2",
-   "note": "Due about 5 am AEDT (6 pm UTC on 25 December), per Destructoid; squad list still unconfirmed"
+   "note": "Was due about 5 am AEDT today (6 pm UTC on 25 December), per Destructoid; squad list not yet confirmed here"
   },
   {
    "date": "2026-12-28",
