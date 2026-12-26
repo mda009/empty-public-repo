@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2026-12-26",
- "generatedAt": "2026-12-26T06:35:49Z",
- "headline": "A quiet Boxing Day for the crew; MDA009's Christmas Eve Star Citizen stream remains the latest partner broadcast.",
+ "generatedAt": "2026-12-26T12:35:24Z",
+ "headline": "Boxing Day stays quiet for the crew, with MDA009's Christmas Eve Star Citizen stream still the latest broadcast.",
  "news": [
   {
    "date": "2026-12-25",
@@ -174,6 +174,12 @@
   ],
   "Microsoft Flight Simulator": [
    {
+    "date": "2026-12-25",
+    "source": "FSElite",
+    "title": "Flying Art releases a payware add-on that brings NOTAMs into airport scenery",
+    "url": "https://fselite.net/content/new-flying-art-payware-adds-notams-to-your-airport-scenery/"
+   },
+   {
     "date": "2026-12-24",
     "source": "FSElite",
     "title": "SoFly previews its Cabin Announcement Pro panel, aiming for early 2027",
@@ -196,12 +202,6 @@
     "source": "FSElite",
     "title": "BlueBird Simulations ships version 1.2 of its Boeing 757",
     "url": "https://fselite.net/content/bluebird-simulations-757-v1-2-update-out-now/"
-   },
-   {
-    "date": "2026-12-22",
-    "source": "FSElite",
-    "title": "Aeroplane Heaven brings back its freeware Bentwing Bird mashup aircraft",
-    "url": "https://fselite.net/content/aeroplane-heaven-re-release-freeware-bobs-bentwing-bird-mashup-aircraft/"
    }
   ],
   "GTA VI": [
@@ -328,6 +328,11 @@
    "note": "Drops campaign runs 10 December to 2 January, per The Impound"
   },
   {
+   "date": "2027-01-02",
+   "title": "World of Warcraft Feast of Winter Veil ends",
+   "note": "Holiday event runs through 2 January, per Massively Overpowered"
+  },
+  {
    "date": "2027-01-05",
    "title": "Rainbow Six Siege Freeze For All ends",
    "note": "40-player Permafrost mode is available until 5 January, per Ubisoft"
@@ -351,7 +356,7 @@
  "partners": {
   "MDA009": {
    "lastStream": "2026-12-25",
-   "followers": 3081,
+   "followers": 3090,
    "playing": "Star Citizen",
    "note": "Christmas Eve Star Citizen stream on Alpha 5.0 started about 4:50 pm AEDT on Thursday 24 December and wrapped around 1 am on Friday, roughly eight hours, per the Voyager feed.",
    "length": "8 h 10 min",
