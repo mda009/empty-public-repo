@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2026-12-26",
- "generatedAt": "2026-12-25T18:40:22Z",
- "headline": "No new crew streams overnight; MDA009's Christmas Eve Star Citizen session remains the latest broadcast.",
+ "generatedAt": "2026-12-26T00:30:23Z",
+ "headline": "Boxing Day is quiet so far; MDA009's Christmas Eve Star Citizen session is still the crew's latest stream.",
  "news": [
   {
    "date": "2026-12-25",
@@ -78,6 +78,12 @@
  "gameNews": {
   "Star Citizen": [
    {
+    "date": "2026-12-25",
+    "source": "Massively Overpowered",
+    "title": "Weekly Betawatch roundup leads with Star Citizen's Alpha 5.0 release",
+    "url": "https://massivelyop.com/2026/12/25/betawatch-star-citizen-releases-another-alpha-and-danu-jumps-onto-the-field"
+   },
+   {
     "date": "2026-12-24",
     "source": "Roberts Space Industries",
     "title": "Chris Roberts closes out the year with a new Letter from the Chairman",
@@ -100,15 +106,21 @@
     "source": "Massively Overpowered",
     "title": "Alpha 5.0 gets its formal launch with a microsite and new trailer",
     "url": "https://massivelyop.com/2026/12/23/star-citizens-alpha-5-0-is-formally-released-with-microsite-vehicle-details-and-new-trailer/"
-   },
-   {
-    "date": "2026-12-22",
-    "source": "The Impound",
-    "title": "Alpha 5.0 hotfix testing targets Orison, Blinding Hope and server crashes",
-    "url": "https://theimpound.com/en-de/blogs/star-citizen-news/star-citizen-5-0-hotfix-orison-blinding-hope-cargo"
    }
   ],
   "EA Sports FC 27": [
+   {
+    "date": "2026-12-25",
+    "source": "Dot Esports",
+    "title": "Winter Wildcards Team 2 goes live with Pelé, Beckenbauer and Eusébio on top",
+    "url": "https://dotesports.com/ea-sports-fc/guides/fc-27-winter-wildcards-team-2-players"
+   },
+   {
+    "date": "2026-12-25",
+    "source": "FUTEvolution",
+    "title": "Leaks point to a smaller Boxing Day Winter Wildcards drop of about 15 cards",
+    "url": "https://www.futevolution.com/news/winter-wildcards-mini-release"
+   },
    {
     "date": "2026-12-23",
     "source": "FIFPlay",
@@ -126,18 +138,6 @@
     "source": "FUTBIN",
     "title": "Predictions posted for who could feature in Team of the Week 15",
     "url": "https://www.futbin.com/news/articles/1817/fc-27-team-of-the-week-15-predictions"
-   },
-   {
-    "date": "2026-12-19",
-    "source": "FUTEvolution",
-    "title": "Winter Wildcards Team 2 set for 25 December, with another drop the next day",
-    "url": "https://www.futevolution.com/news/fc-27-winter-wildcards-team-2"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "FUTEvolution",
-    "title": "Winter Wildcards Team 1 goes live alongside a Jairzinho Icon squad challenge",
-    "url": "https://www.futevolution.com/news/winter-wildcards-team-1-fc-27"
    }
   ],
   "World of Warcraft": [
@@ -303,9 +303,9 @@
  },
  "events": [
   {
-   "date": "2026-12-26",
-   "title": "FC 27 Winter Wildcards Team 2",
-   "note": "Was due about 5 am AEDT today (6 pm UTC on 25 December), per Destructoid; squad list not yet confirmed here"
+   "date": "2026-12-27",
+   "title": "FC 27 Winter Wildcards Boxing Day drop",
+   "note": "Expected about 5 am AEDT (6 pm UTC on 26 December), per FUTEvolution; the card list is leaked, not confirmed"
   },
   {
    "date": "2026-12-28",
