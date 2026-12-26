@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "date": "2026-12-26",
- "generatedAt": "2026-12-26T12:35:24Z",
- "headline": "Boxing Day stays quiet for the crew, with MDA009's Christmas Eve Star Citizen stream still the latest broadcast.",
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-26T18:30:35Z",
+ "headline": "A quiet holiday weekend for the crew, with Voyager weekly missions resetting at midnight tonight.",
  "news": [
   {
    "date": "2026-12-25",
@@ -206,6 +206,12 @@
   ],
   "GTA VI": [
    {
+    "date": "2026-12-25",
+    "source": "TweakTown",
+    "title": "SixM trademark filing surfaces as Rockstar readies GTA VI Online and a PC version",
+    "url": "https://www.tweaktown.com/news/115462/sixm-trademark-filed-as-rockstar-prepares-gta-6-online-and-pc-port/index.html"
+   },
+   {
     "date": "2026-12-23",
     "source": "TweakTown",
     "title": "Tracker data suggests most PS5 players have yet to finish GTA VI's story",
@@ -228,12 +234,6 @@
     "source": "TweakTown",
     "title": "Unverified datamine hints GTA VI Online may allow PS5 and Xbox crossplay",
     "url": "https://www.tweaktown.com/news/115382/gta-6-online-could-finally-let-ps5-and-xbox-players-team-up-according-to-an-unverified-datamine/index.html"
-   },
-   {
-    "date": "2026-12-20",
-    "source": "TweakTown",
-    "title": "Unofficial GTA VI Linux port reported running above 30 fps on AMD cards",
-    "url": "https://www.tweaktown.com/news/115375/unofficial-gta-vi-linux-port-surpasses-30-fps-on-amd-gpus-achieves-97-2-percent-playability-score/index.html"
    }
   ],
   "Warframe": [
@@ -302,11 +302,6 @@
   ]
  },
  "events": [
-  {
-   "date": "2026-12-27",
-   "title": "FC 27 Winter Wildcards Boxing Day drop",
-   "note": "15-card mini release due about 5 am AEDT (6 pm UTC on 26 December), per Destructoid"
-  },
   {
    "date": "2026-12-28",
    "title": "Voyager weekly missions reset",
