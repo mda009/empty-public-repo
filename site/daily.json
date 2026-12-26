@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2026-12-26",
- "generatedAt": "2026-12-26T00:30:23Z",
- "headline": "Boxing Day is quiet so far; MDA009's Christmas Eve Star Citizen session is still the crew's latest stream.",
+ "generatedAt": "2026-12-26T06:35:49Z",
+ "headline": "A quiet Boxing Day for the crew; MDA009's Christmas Eve Star Citizen stream remains the latest partner broadcast.",
  "news": [
   {
    "date": "2026-12-25",
@@ -111,6 +111,12 @@
   "EA Sports FC 27": [
    {
     "date": "2026-12-25",
+    "source": "Destructoid",
+    "title": "Winter Wildcards mini release lists 15 cards, with a 91-rated Kaká on top",
+    "url": "https://www.destructoid.com/all-fc-27-winter-wildcards-mini-release-players-and-release-countdown/"
+   },
+   {
+    "date": "2026-12-25",
     "source": "Dot Esports",
     "title": "Winter Wildcards Team 2 goes live with Pelé, Beckenbauer and Eusébio on top",
     "url": "https://dotesports.com/ea-sports-fc/guides/fc-27-winter-wildcards-team-2-players"
@@ -132,12 +138,6 @@
     "source": "SoccerGaming",
     "title": "Leak points to the 25 players expected in Winter Wildcards Team 2",
     "url": "https://soccergaming.com/fc-27-winter-wildcards-team-2-players-leaked-ahead-of-release"
-   },
-   {
-    "date": "2026-12-21",
-    "source": "FUTBIN",
-    "title": "Predictions posted for who could feature in Team of the Week 15",
-    "url": "https://www.futbin.com/news/articles/1817/fc-27-team-of-the-week-15-predictions"
    }
   ],
   "World of Warcraft": [
@@ -305,7 +305,7 @@
   {
    "date": "2026-12-27",
    "title": "FC 27 Winter Wildcards Boxing Day drop",
-   "note": "Expected about 5 am AEDT (6 pm UTC on 26 December), per FUTEvolution; the card list is leaked, not confirmed"
+   "note": "15-card mini release due about 5 am AEDT (6 pm UTC on 26 December), per Destructoid"
   },
   {
    "date": "2026-12-28",
