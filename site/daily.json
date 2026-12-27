@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2026-12-27",
- "generatedAt": "2026-12-26T18:30:35Z",
- "headline": "A quiet holiday weekend for the crew, with Voyager weekly missions resetting at midnight tonight.",
+ "generatedAt": "2026-12-27T00:35:55Z",
+ "headline": "No new crew streams since Christmas Eve; Voyager weekly missions reset at midnight tonight.",
  "news": [
   {
    "date": "2026-12-25",
@@ -311,6 +311,11 @@
    "date": "2026-12-29",
    "title": "World of Warcraft Twitch Drop ends",
    "note": "Current holiday Twitch Drop wraps on 29 December, per Blizzard Watch"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "FC 27 Team of the Week 16 expected",
+   "note": "Next weekly squad is expected on Wednesday 30 December, per FIFPlay"
   },
   {
    "date": "2027-01-01",
