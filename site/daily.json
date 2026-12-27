@@ -1,9 +1,23 @@
 {
  "schema": 1,
  "date": "2026-12-27",
- "generatedAt": "2026-12-27T06:35:09Z",
- "headline": "A quiet Sunday for the crew; Voyager weekly missions and squadron standings reset at midnight tonight.",
+ "generatedAt": "2026-12-27T12:30:41Z",
+ "headline": "MDA009 is back on air this Sunday evening, with a First Flight Starter Pack giveaway open in chat.",
  "news": [
+  {
+   "date": "2026-12-27",
+   "title": "MDA009 goes live on Sunday evening",
+   "body": "MDA009 went on air at about 6:20 pm AEDT on Sunday 27 December, the first stream since Christmas Eve, and was still live more than five hours later with Star Citizen giveaways running.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Derivation bundle drawn and a Starter Pack giveaway opens",
+   "body": "A Derivation Monthly Bundle went to YouTube viewer Checkemtest at about 10:05 pm AEDT on Sunday. A First Flight Starter Pack giveaway opened straight after and had 119 entries by 11:30 pm; type !enter in chat to join.",
+   "link": "voyager.html",
+   "cta": "See the giveaways"
+  },
   {
    "date": "2026-12-25",
    "title": "MDA009 wraps an eight-hour Christmas Eve stream",
@@ -24,20 +38,6 @@
    "body": "The Christmas season on MDA009's stream closed at 11 pm AEDT on Thursday with partner Nate10250 as champion on 83,645 points. Twitch viewer temper25 finished as top pilot with 46 wins.",
    "link": "voyager.html",
    "cta": "See the standings"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "MDA009 wraps a ten-hour Star Citizen stream",
-   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 4 pm AEDT on Wednesday and signed off around 2:25 am on Thursday, roughly 10 h 25 min later. No replay is saved yet.",
-   "link": "watch.html",
-   "cta": "See who is live"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Dreadnought falls once on Christmas Eve",
-   "body": "Chat brought down the Dreadnought at about 8:40 pm AEDT on Thursday with 23 pilots, and Twitch viewer PaglaMia dealt the most damage. It escaped three other times during the stream, the last just before 11 pm.",
-   "link": "voyager.html",
-   "cta": "See the battle log"
   },
   {
    "date": "2026-12-24",
@@ -63,7 +63,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 350 entrants and 70,578 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 357 entrants and 74,030 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -355,12 +355,12 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-25",
-   "followers": 3090,
+   "lastStream": "2026-12-27",
+   "followers": 3091,
    "playing": "Star Citizen",
-   "note": "Christmas Eve Star Citizen stream on Alpha 5.0 started about 4:50 pm AEDT on Thursday 24 December and wrapped around 1 am on Friday, roughly eight hours, per the Voyager feed.",
-   "length": "8 h 10 min",
-   "title": "DROPS | AUXILA & MFC GIVEAWAY | 5.0 NEW HORIZONS | CHRISTMAS EVE | THE UNPROFESSIONALS",
+   "note": "Live on Sunday 27 December from about 6:20 pm AEDT and still on air late in the evening, per the Voyager feed; the game is assumed from the Star Citizen giveaways on stream.",
+   "length": "",
+   "title": "",
    "vod": ""
   },
   "BigBossRobinson": {
@@ -428,6 +428,14 @@
   }
  },
  "streams": [
+  {
+   "name": "MDA009",
+   "date": "2026-12-27",
+   "game": "Star Citizen",
+   "length": "",
+   "title": "",
+   "vod": ""
+  },
   {
    "name": "MDA009",
    "date": "2026-12-25",
