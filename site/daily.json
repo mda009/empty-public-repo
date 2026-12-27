@@ -1,22 +1,22 @@
 {
  "schema": 1,
- "date": "2026-12-27",
- "generatedAt": "2026-12-27T12:30:41Z",
- "headline": "MDA009 is back on air this Sunday evening, with a First Flight Starter Pack giveaway open in chat.",
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-27T18:35:52Z",
+ "headline": "MDA009 wrapped an eight-hour Super Sunday Star Citizen stream, with a Starter Pack won in the early hours.",
  "news": [
   {
-   "date": "2026-12-27",
-   "title": "MDA009 goes live on Sunday evening",
-   "body": "MDA009 went on air at about 6:20 pm AEDT on Sunday 27 December, the first stream since Christmas Eve, and was still live more than five hours later with Star Citizen giveaways running.",
+   "date": "2026-12-28",
+   "title": "MDA009 wraps an eight-hour Super Sunday stream",
+   "body": "MDA009 went live with Star Citizen at about 6:10 pm AEDT on Sunday 27 December and signed off near 2:25 am on Monday, roughly 8 hours 15 minutes later. No replay is saved yet.",
    "link": "watch.html",
    "cta": "See who is live"
   },
   {
-   "date": "2026-12-27",
-   "title": "Derivation bundle drawn and a Starter Pack giveaway opens",
-   "body": "A Derivation Monthly Bundle went to YouTube viewer Checkemtest at about 10:05 pm AEDT on Sunday. A First Flight Starter Pack giveaway opened straight after and had 119 entries by 11:30 pm; type !enter in chat to join.",
+   "date": "2026-12-28",
+   "title": "Starter Pack and Derivation bundle both find winners",
+   "body": "The First Flight Starter Pack giveaway was drawn at about 2:15 am AEDT on Monday and went to Twitch viewer hillbilly1049. Earlier in the same stream a Derivation Monthly Bundle went to YouTube viewer Checkemtest.",
    "link": "voyager.html",
-   "cta": "See the giveaways"
+   "cta": "See the winners"
   },
   {
    "date": "2026-12-25",
@@ -63,7 +63,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 357 entrants and 74,030 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 359 entrants and 76,264 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -303,11 +303,6 @@
  },
  "events": [
   {
-   "date": "2026-12-28",
-   "title": "Voyager weekly missions reset",
-   "note": "Midnight AEDT as Sunday 27 December ends; finish the week's missions on MDA009's stream first"
-  },
-  {
    "date": "2026-12-29",
    "title": "World of Warcraft Twitch Drop ends",
    "note": "Current holiday Twitch Drop wraps on 29 December, per Blizzard Watch"
@@ -333,6 +328,11 @@
    "note": "Holiday event runs through 2 January, per Massively Overpowered"
   },
   {
+   "date": "2027-01-04",
+   "title": "Voyager weekly missions reset",
+   "note": "Midnight AEDT as Sunday 3 January ends; finish the week's missions on MDA009's stream first"
+  },
+  {
    "date": "2027-01-05",
    "title": "Rainbow Six Siege Freeze For All ends",
    "note": "40-player Permafrost mode is available until 5 January, per Ubisoft"
@@ -355,12 +355,12 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-27",
-   "followers": 3091,
+   "lastStream": "2026-12-28",
+   "followers": 3104,
    "playing": "Star Citizen",
-   "note": "Live on Sunday 27 December from about 6:20 pm AEDT and still on air late in the evening, per the Voyager feed; the game is assumed from the Star Citizen giveaways on stream.",
-   "length": "",
-   "title": "",
+   "note": "Went live at about 6:10 pm AEDT on Sunday 27 December and ran for roughly 8 h 15 min, ending early on Monday, per StreamsCharts; no saved replay.",
+   "length": "8 h 15 min",
+   "title": "DROPS | SUPER SUNDAY | GIVEAWAYS | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
    "vod": ""
   },
   "BigBossRobinson": {
@@ -430,10 +430,10 @@
  "streams": [
   {
    "name": "MDA009",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "game": "Star Citizen",
-   "length": "",
-   "title": "",
+   "length": "8 h 15 min",
+   "title": "DROPS | SUPER SUNDAY | GIVEAWAYS | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
    "vod": ""
   },
   {
