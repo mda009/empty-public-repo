@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2026-12-28",
- "generatedAt": "2026-12-28T06:30:32Z",
- "headline": "MDA009 wrapped an eight-hour Super Sunday Star Citizen stream, with a Starter Pack won in the early hours.",
+ "generatedAt": "2026-12-28T12:35:52Z",
+ "headline": "A quiet Monday on the channels, with MDA009's Super Sunday stream still the latest.",
  "news": [
   {
    "date": "2026-12-28",
@@ -174,34 +174,34 @@
   ],
   "Microsoft Flight Simulator": [
    {
-    "date": "2026-12-25",
+    "date": "2026-12-27",
     "source": "FSElite",
-    "title": "Flying Art releases a payware add-on that brings NOTAMs into airport scenery",
-    "url": "https://fselite.net/content/new-flying-art-payware-adds-notams-to-your-airport-scenery/"
+    "title": "BW Simulations announces a Concorde for MSFS 2024",
+    "url": "https://fselite.net/content/bw-simulations-announces-concorde-for-msfs-2024/"
    },
    {
-    "date": "2026-12-24",
+    "date": "2026-12-27",
     "source": "FSElite",
-    "title": "SoFly previews its Cabin Announcement Pro panel, aiming for early 2027",
-    "url": "https://fselite.net/content/sofly-previews-cabin-announcement-pro-panel-targets-q1-2027-release/"
+    "title": "PMDG gives away its Waddell Wagon for MSFS 2024",
+    "url": "https://fselite.net/content/pmdg-releases-free-waddell-wagon-for-msfs-2024/"
    },
    {
-    "date": "2026-12-24",
+    "date": "2026-12-27",
     "source": "FSElite",
-    "title": "MM Simulations brings Akureyri Airport to MSFS 2024",
-    "url": "https://fselite.net/content/mm-simulations-releases-akureyri-airport-for-msfs-2024/"
+    "title": "FSDreamTeam updates GSX with a new 3D editor",
+    "url": "https://fselite.net/content/fsdreamteam-releases-gsx-update-with-new-3d-editor/"
    },
    {
-    "date": "2026-12-23",
+    "date": "2026-12-27",
     "source": "FSElite",
-    "title": "Just Flight shares a year-end progress update on its A300B4 Professional",
-    "url": "https://fselite.net/content/just-flight-give-end-of-year-update-on-a300b4-professional-for-msfs-20-24/"
+    "title": "Independent developer reveals a freeware Boeing 747-400 for MSFS 2024",
+    "url": "https://fselite.net/content/independent-developer-reveals-freeware-boeing-747-400-for-msfs-2024/"
    },
    {
-    "date": "2026-12-22",
+    "date": "2026-12-27",
     "source": "FSElite",
-    "title": "BlueBird Simulations ships version 1.2 of its Boeing 757",
-    "url": "https://fselite.net/content/bluebird-simulations-757-v1-2-update-out-now/"
+    "title": "iniBuilds moves its Global Jet to version 1.0.4 through iniManager",
+    "url": "https://fselite.net/content/inibuilds-updates-global-jet-to-v1-0-4-for-msfs-2024-now-available-via-inimanager/"
    }
   ],
   "GTA VI": [
