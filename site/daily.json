@@ -1,9 +1,16 @@
 {
  "schema": 1,
  "date": "2026-12-29",
- "generatedAt": "2026-12-29T00:30:42Z",
- "headline": "A quiet Tuesday so far, with MDA009's Super Sunday stream still the crew's most recent session.",
+ "generatedAt": "2026-12-29T06:40:00Z",
+ "headline": "MDA009 is live with Star Citizen this Tuesday afternoon, on air since about 12:10 pm AEDT.",
  "news": [
+  {
+   "date": "2026-12-29",
+   "title": "MDA009 goes live with Star Citizen on Tuesday",
+   "body": "MDA009 went on air at about 12:10 pm AEDT on Tuesday 29 December with Star Citizen and was still live more than five hours later, at 5:30 pm.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
   {
    "date": "2026-12-28",
    "title": "MDA009 wraps an eight-hour Super Sunday stream",
@@ -17,13 +24,6 @@
    "body": "The First Flight Starter Pack giveaway was drawn at about 2:15 am AEDT on Monday and went to Twitch viewer hillbilly1049. Earlier in the same stream a Derivation Monthly Bundle went to YouTube viewer Checkemtest.",
    "link": "voyager.html",
    "cta": "See the winners"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "MDA009 wraps an eight-hour Christmas Eve stream",
-   "body": "MDA009 went live with Star Citizen on Alpha 5.0 at about 4:50 pm AEDT on Thursday and signed off around 1 am on Christmas morning, roughly eight hours later. No replay is saved yet.",
-   "link": "watch.html",
-   "cta": "See who is live"
   },
   {
    "date": "2026-12-25",
@@ -63,7 +63,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 359 entrants and 76,264 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 365 entrants and 79,689 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   },
@@ -206,6 +206,12 @@
   ],
   "GTA VI": [
    {
+    "date": "2026-12-28",
+    "source": "TweakTown",
+    "title": "Unofficial Tequila 0.6.0 PC build adds ray reconstruction and DualSense support",
+    "url": "https://www.tweaktown.com/news/115490/unofficial-gta-6-pc-port-tequila-0-6-0-adds-max-ray-tracing-and-dualsense-support/index.html"
+   },
+   {
     "date": "2026-12-25",
     "source": "TweakTown",
     "title": "SixM trademark filing surfaces as Rockstar readies GTA VI Online and a PC version",
@@ -228,12 +234,6 @@
     "source": "TweakTown",
     "title": "Epic executive builds an AI-made virtual city after GTA VI remarks",
     "url": "https://www.tweaktown.com/news/115405/epic-exec-uses-ai-to-create-virtual-maldives-city-with-11000-buildings-over-the-weekend-following-gta-6-comments/index.html"
-   },
-   {
-    "date": "2026-12-20",
-    "source": "TweakTown",
-    "title": "Unverified datamine hints GTA VI Online may allow PS5 and Xbox crossplay",
-    "url": "https://www.tweaktown.com/news/115382/gta-6-online-could-finally-let-ps5-and-xbox-players-team-up-according-to-an-unverified-datamine/index.html"
    }
   ],
   "Warframe": [
@@ -270,6 +270,12 @@
   ],
   "Rainbow Six Siege": [
    {
+    "date": "2026-12-27",
+    "source": "Esports.gg",
+    "title": "Year 11 roundup recaps new operators, Ranked 3.0 and the esports season",
+    "url": "https://esports.gg/news/rainbow-six-siege/r6-siege-2026-roundup-year-11-highlights/"
+   },
+   {
     "date": "2026-12-22",
     "source": "Ubisoft",
     "title": "Tachanka gets a DOOM Eternal-themed Elite bundle alongside DOOM weapon skins",
@@ -292,12 +298,6 @@
     "source": "MP1st",
     "title": "Y11S4.1 update tweaks Osa, Flores and Thorn and speeds up PC launch",
     "url": "https://mp1st.com/title-updates-and-patches/rainbow-six-siege-update-y11s4-1-released-december-15"
-   },
-   {
-    "date": "2026-12-15",
-    "source": "Ubisoft",
-    "title": "Freeze For All event returns with the 40-player Permafrost mode until 5 January",
-    "url": "https://www.ubisoft.com/de-de/game/rainbow-six/siege/news-updates/63ken8yd4bW3xDnxe2maYp/freeze-for-all-ist-bis-zum-5-januar-zurck"
    }
   ]
  },
@@ -355,17 +355,17 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-28",
-   "followers": 3104,
+   "lastStream": "2026-12-29",
+   "followers": 3108,
    "playing": "Star Citizen",
-   "note": "Went live at about 6:10 pm AEDT on Sunday 27 December and ran for roughly 8 h 15 min, ending early on Monday, per StreamsCharts; no saved replay.",
-   "length": "8 h 15 min",
-   "title": "DROPS | SUPER SUNDAY | GIVEAWAYS | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
+   "note": "Live on Tuesday 29 December from about 12:10 pm AEDT with Star Citizen, and still on air at 5:30 pm, per the Voyager feed.",
+   "length": "",
+   "title": "",
    "vod": ""
   },
   "BigBossRobinson": {
    "lastStream": "2026-12-12",
-   "followers": 1232,
+   "followers": 1244,
    "playing": "Ready or Not",
    "note": "Latest saved broadcast is a Ready or Not session on the new DLC from around Saturday 12 December; exact start time and length were not available.",
    "length": "",
@@ -383,7 +383,7 @@
   },
   "pogsone": {
    "lastStream": "2026-12-06",
-   "followers": 677,
+   "followers": 686,
    "playing": "Zelda: Ocarina of Time",
    "note": "Live on Sunday 6 December from about 7 am AEDT, playing Ocarina of Time for more than six hours.",
    "length": "",
@@ -392,7 +392,7 @@
   },
   "OfficialWildSasquatch": {
    "lastStream": null,
-   "followers": 199,
+   "followers": 198,
    "playing": "",
    "note": "",
    "length": "",
@@ -428,6 +428,14 @@
   }
  },
  "streams": [
+  {
+   "name": "MDA009",
+   "date": "2026-12-29",
+   "game": "Star Citizen",
+   "length": "",
+   "title": "",
+   "vod": ""
+  },
   {
    "name": "MDA009",
    "date": "2026-12-28",
