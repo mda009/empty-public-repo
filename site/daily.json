@@ -1,13 +1,20 @@
 {
  "schema": 1,
  "date": "2026-12-29",
- "generatedAt": "2026-12-29T06:40:00Z",
- "headline": "MDA009 is live with Star Citizen this Tuesday afternoon, on air since about 12:10 pm AEDT.",
+ "generatedAt": "2026-12-29T12:35:38Z",
+ "headline": "MDA009 has been live with Star Citizen for over eleven hours, and pogsone ran an Elden Ring marathon.",
  "news": [
   {
    "date": "2026-12-29",
-   "title": "MDA009 goes live with Star Citizen on Tuesday",
-   "body": "MDA009 went on air at about 12:10 pm AEDT on Tuesday 29 December with Star Citizen and was still live more than five hours later, at 5:30 pm.",
+   "title": "MDA009 passes eleven hours live on Star Citizen",
+   "body": "MDA009 went on air at about 12:10 pm AEDT on Tuesday 29 December with Star Citizen and was still live more than eleven hours later, at 11:30 pm.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "pogsone puts in an Elden Ring co-op marathon",
+   "body": "pogsone went live with Elden Ring at about 2 am AEDT on Tuesday 29 December and played for roughly 11 hours 30 minutes, wrapping up near 1:30 pm. No replay is saved.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -63,16 +70,9 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 365 entrants and 79,689 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 372 entrants and 84,634 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "CorsairChef passes 1,000 Twitch followers",
-   "body": "Partner CorsairChef's channel has ticked past the 1,000 follower mark, sitting at 1,001 on Monday.",
-   "link": "crew.html",
-   "cta": "Meet the crew"
   }
  ],
  "gameNews": {
@@ -110,6 +110,12 @@
   ],
   "EA Sports FC 27": [
    {
+    "date": "2026-12-28",
+    "source": "FUTBIN",
+    "title": "Predictions posted for Team of the Week 16 ahead of Wednesday's release",
+    "url": "https://www.futbin.com/news/articles/1819/fc-27-team-of-the-week-16-predictions"
+   },
+   {
     "date": "2026-12-25",
     "source": "Destructoid",
     "title": "Winter Wildcards mini release lists 15 cards, with a 91-rated Kaká on top",
@@ -132,12 +138,6 @@
     "source": "FIFPlay",
     "title": "Team of the Week 15 lands with an 87-rated Dimarco leading the squad",
     "url": "https://www.fifplay.com/fc-27-totw-15/"
-   },
-   {
-    "date": "2026-12-22",
-    "source": "SoccerGaming",
-    "title": "Leak points to the 25 players expected in Winter Wildcards Team 2",
-    "url": "https://soccergaming.com/fc-27-winter-wildcards-team-2-players-leaked-ahead-of-release"
    }
   ],
   "World of Warcraft": [
@@ -174,6 +174,24 @@
   ],
   "Microsoft Flight Simulator": [
    {
+    "date": "2026-12-28",
+    "source": "FSElite",
+    "title": "AzurPoly announces a Rafale M and Charles de Gaulle carrier for MSFS 2024",
+    "url": "https://fselite.net/content/azurpoly-announces-rafale-m-and-charles-de-gaulle-carrier-for-msfs-2024/"
+   },
+   {
+    "date": "2026-12-28",
+    "source": "FSElite",
+    "title": "SoFly reveals its ViewDeck camera utility for MSFS 2024",
+    "url": "https://fselite.net/content/sofly-announces-viewdeck-camera-utility-for-msfs-2024/"
+   },
+   {
+    "date": "2026-12-28",
+    "source": "FSElite",
+    "title": "DominicDesignTeam previews Austin-Bergstrom V2 with a live information board",
+    "url": "https://fselite.net/content/dominicdesignteam-previews-austin-bergstrom-v2-for-msfs-with-live-rids-board/"
+   },
+   {
     "date": "2026-12-27",
     "source": "FSElite",
     "title": "BW Simulations announces a Concorde for MSFS 2024",
@@ -184,24 +202,6 @@
     "source": "FSElite",
     "title": "PMDG gives away its Waddell Wagon for MSFS 2024",
     "url": "https://fselite.net/content/pmdg-releases-free-waddell-wagon-for-msfs-2024/"
-   },
-   {
-    "date": "2026-12-27",
-    "source": "FSElite",
-    "title": "FSDreamTeam updates GSX with a new 3D editor",
-    "url": "https://fselite.net/content/fsdreamteam-releases-gsx-update-with-new-3d-editor/"
-   },
-   {
-    "date": "2026-12-27",
-    "source": "FSElite",
-    "title": "Independent developer reveals a freeware Boeing 747-400 for MSFS 2024",
-    "url": "https://fselite.net/content/independent-developer-reveals-freeware-boeing-747-400-for-msfs-2024/"
-   },
-   {
-    "date": "2026-12-27",
-    "source": "FSElite",
-    "title": "iniBuilds moves its Global Jet to version 1.0.4 through iniManager",
-    "url": "https://fselite.net/content/inibuilds-updates-global-jet-to-v1-0-4-for-msfs-2024-now-available-via-inimanager/"
    }
   ],
   "GTA VI": [
@@ -358,7 +358,7 @@
    "lastStream": "2026-12-29",
    "followers": 3108,
    "playing": "Star Citizen",
-   "note": "Live on Tuesday 29 December from about 12:10 pm AEDT with Star Citizen, and still on air at 5:30 pm, per the Voyager feed.",
+   "note": "Live on Tuesday 29 December from about 12:10 pm AEDT with Star Citizen, and still on air at 11:30 pm, per the Voyager feed.",
    "length": "",
    "title": "",
    "vod": ""
@@ -382,12 +382,12 @@
    "vod": "https://www.twitch.tv/videos/2956087451"
   },
   "pogsone": {
-   "lastStream": "2026-12-06",
+   "lastStream": "2026-12-29",
    "followers": 686,
-   "playing": "Zelda: Ocarina of Time",
-   "note": "Live on Sunday 6 December from about 7 am AEDT, playing Ocarina of Time for more than six hours.",
-   "length": "",
-   "title": "",
+   "playing": "Elden Ring",
+   "note": "Streamed Elden Ring co-op from about 2 am AEDT on Tuesday 29 December for roughly eleven and a half hours, per StreamsCharts.",
+   "length": "11 h 30 min",
+   "title": "Seamless Co-op Elden Ring",
    "vod": ""
   },
   "OfficialWildSasquatch": {
@@ -437,11 +437,43 @@
    "vod": ""
   },
   {
+   "name": "pogsone",
+   "date": "2026-12-29",
+   "game": "Elden Ring",
+   "length": "11 h 30 min",
+   "title": "Seamless Co-op Elden Ring",
+   "vod": ""
+  },
+  {
    "name": "MDA009",
    "date": "2026-12-28",
    "game": "Star Citizen",
    "length": "8 h 15 min",
    "title": "DROPS | SUPER SUNDAY | GIVEAWAYS | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
+   "vod": ""
+  },
+  {
+   "name": "pogsone",
+   "date": "2026-12-28",
+   "game": "Elden Ring: Nightreign",
+   "length": "7 h 50 min",
+   "title": "First time playing an Elden Ring Game",
+   "vod": ""
+  },
+  {
+   "name": "pogsone",
+   "date": "2026-12-27",
+   "game": "Clone Hero",
+   "length": "4 h 5 min",
+   "title": "Drinks and some Clone Hero",
+   "vod": ""
+  },
+  {
+   "name": "pogsone",
+   "date": "2026-12-26",
+   "game": "Star Citizen",
+   "length": "5 h 35 min",
+   "title": "VERSE TIME",
    "vod": ""
   },
   {
@@ -458,6 +490,14 @@
    "game": "Star Citizen",
    "length": "10 h 25 min",
    "title": "DROPS | AUXILLIA GIVEAWAY | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
+   "vod": ""
+  },
+  {
+   "name": "pogsone",
+   "date": "2026-12-24",
+   "game": "Star Citizen",
+   "length": "1 h",
+   "title": "Makin Some money and REP let the Grind begin",
    "vod": ""
   },
   {
