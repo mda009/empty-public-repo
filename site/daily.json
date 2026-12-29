@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "date": "2026-12-29",
- "generatedAt": "2026-12-29T12:35:38Z",
- "headline": "MDA009 has been live with Star Citizen for over eleven hours, and pogsone ran an Elden Ring marathon.",
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-29T18:31:16Z",
+ "headline": "MDA009 wrapped a Star Citizen stream of more than twelve hours just after midnight on Wednesday.",
  "news": [
   {
-   "date": "2026-12-29",
-   "title": "MDA009 passes eleven hours live on Star Citizen",
-   "body": "MDA009 went on air at about 12:10 pm AEDT on Tuesday 29 December with Star Citizen and was still live more than eleven hours later, at 11:30 pm.",
+   "date": "2026-12-30",
+   "title": "MDA009 wraps a twelve-and-a-half-hour Star Citizen stream",
+   "body": "MDA009 went live with Star Citizen at about midday AEDT on Tuesday 29 December and signed off near 12:35 am on Wednesday, roughly 12 hours 35 minutes later. No replay is saved yet.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -70,7 +70,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 372 entrants and 84,634 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 378 entrants and 85,541 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   }
@@ -303,11 +303,6 @@
  },
  "events": [
   {
-   "date": "2026-12-29",
-   "title": "World of Warcraft Twitch Drop ends",
-   "note": "Current holiday Twitch Drop wraps on 29 December, per Blizzard Watch"
-  },
-  {
    "date": "2026-12-30",
    "title": "FC 27 Team of the Week 16 expected",
    "note": "Next weekly squad is expected on Wednesday 30 December, per FIFPlay"
@@ -355,12 +350,12 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-29",
-   "followers": 3108,
+   "lastStream": "2026-12-30",
+   "followers": 3121,
    "playing": "Star Citizen",
-   "note": "Live on Tuesday 29 December from about 12:10 pm AEDT with Star Citizen, and still on air at 11:30 pm, per the Voyager feed.",
-   "length": "",
-   "title": "",
+   "note": "Streamed Star Citizen from about midday AEDT on Tuesday 29 December until about 12:35 am Wednesday, per StreamsCharts; off air since.",
+   "length": "12 h 35 min",
+   "title": "DROPS | LTI M60 GIVEAWAY (CIG) | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
    "vod": ""
   },
   "BigBossRobinson": {
@@ -430,10 +425,10 @@
  "streams": [
   {
    "name": "MDA009",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "game": "Star Citizen",
-   "length": "",
-   "title": "",
+   "length": "12 h 35 min",
+   "title": "DROPS | LTI M60 GIVEAWAY (CIG) | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
    "vod": ""
   },
   {
