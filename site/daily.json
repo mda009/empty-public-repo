@@ -1,9 +1,16 @@
 {
  "schema": 1,
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T06:26:46Z",
- "headline": "MDA009 wrapped a twelve-and-a-half-hour Star Citizen stream early Wednesday, and the Monthly Grand Giveaway closes 9 January.",
+ "generatedAt": "2026-12-30T12:30:56Z",
+ "headline": "MDA009 is back on air with Star Citizen tonight, live since about 7:05 pm AEDT on Wednesday.",
  "news": [
+  {
+   "date": "2026-12-30",
+   "title": "MDA009 is live again with Star Citizen",
+   "body": "MDA009 went back on air with Star Citizen at about 7:05 pm AEDT on Wednesday 30 December and was still live more than four hours later, close to 11:30 pm.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
   {
    "date": "2026-12-30",
    "title": "MDA009 wraps a twelve-and-a-half-hour Star Citizen stream",
@@ -15,13 +22,6 @@
    "date": "2026-12-29",
    "title": "pogsone puts in an Elden Ring co-op marathon",
    "body": "pogsone went live with Elden Ring at about 2 am AEDT on Tuesday 29 December and played for roughly 11 hours 30 minutes, wrapping up near 1:30 pm. No replay is saved.",
-   "link": "watch.html",
-   "cta": "See who is live"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "MDA009 wraps an eight-hour Super Sunday stream",
-   "body": "MDA009 went live with Star Citizen at about 6:10 pm AEDT on Sunday 27 December and signed off near 2:25 am on Monday, roughly 8 hours 15 minutes later. No replay is saved yet.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -70,7 +70,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 378 entrants and 85,541 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 383 entrants and 88,614 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   }
@@ -174,34 +174,34 @@
   ],
   "Microsoft Flight Simulator": [
    {
+    "date": "2026-12-29",
+    "source": "FSElite",
+    "title": "Gaya Simulations announces Washington National Airport for MSFS 2024",
+    "url": "https://fselite.net/content/gaya-simulations-announces-washington-national-airport-for-msfs-2024/"
+   },
+   {
+    "date": "2026-12-29",
+    "source": "FSElite",
+    "title": "A freeware Ilyushin Il-62M arrives for MSFS 2024",
+    "url": "https://fselite.net/content/freeware-il-62m-released-for-msfs24/"
+   },
+   {
+    "date": "2026-12-29",
+    "source": "FSElite",
+    "title": "Ascent Dynamics says its AW109 Trekker is nearing flight testing",
+    "url": "https://fselite.net/content/ascent-dynamics-aw109-trekker-approaches-flight-testing/"
+   },
+   {
+    "date": "2026-12-29",
+    "source": "FSElite",
+    "title": "Ultra Turbulence Live drops its 1.2.9 update to focus on a V2 overhaul",
+    "url": "https://fselite.net/content/ultra-turbulence-live-skips-1-2-9-in-favour-of-major-v2-overhaul/"
+   },
+   {
     "date": "2026-12-28",
     "source": "FSElite",
     "title": "AzurPoly announces a Rafale M and Charles de Gaulle carrier for MSFS 2024",
     "url": "https://fselite.net/content/azurpoly-announces-rafale-m-and-charles-de-gaulle-carrier-for-msfs-2024/"
-   },
-   {
-    "date": "2026-12-28",
-    "source": "FSElite",
-    "title": "SoFly reveals its ViewDeck camera utility for MSFS 2024",
-    "url": "https://fselite.net/content/sofly-announces-viewdeck-camera-utility-for-msfs-2024/"
-   },
-   {
-    "date": "2026-12-28",
-    "source": "FSElite",
-    "title": "DominicDesignTeam previews Austin-Bergstrom V2 with a live information board",
-    "url": "https://fselite.net/content/dominicdesignteam-previews-austin-bergstrom-v2-for-msfs-with-live-rids-board/"
-   },
-   {
-    "date": "2026-12-27",
-    "source": "FSElite",
-    "title": "BW Simulations announces a Concorde for MSFS 2024",
-    "url": "https://fselite.net/content/bw-simulations-announces-concorde-for-msfs-2024/"
-   },
-   {
-    "date": "2026-12-27",
-    "source": "FSElite",
-    "title": "PMDG gives away its Waddell Wagon for MSFS 2024",
-    "url": "https://fselite.net/content/pmdg-releases-free-waddell-wagon-for-msfs-2024/"
    }
   ],
   "GTA VI": [
@@ -358,8 +358,8 @@
    "lastStream": "2026-12-30",
    "followers": 3121,
    "playing": "Star Citizen",
-   "note": "Streamed Star Citizen from about midday AEDT on Tuesday 29 December until about 12:35 am Wednesday, per StreamsCharts; off air since.",
-   "length": "12 h 35 min",
+   "note": "Live with Star Citizen since about 7:05 pm AEDT on Wednesday 30 December, per StreamsCharts; the previous stream ran 12 h 35 min and ended about 12:35 am the same day.",
+   "length": "",
    "title": "DROPS | LTI M60 GIVEAWAY (CIG) | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
    "vod": ""
   },
@@ -428,6 +428,14 @@
   }
  },
  "streams": [
+  {
+   "name": "MDA009",
+   "date": "2026-12-30",
+   "game": "Star Citizen",
+   "length": "",
+   "title": "DROPS | LTI M60 GIVEAWAY (CIG) | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
+   "vod": ""
+  },
   {
    "name": "MDA009",
    "date": "2026-12-30",
