@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "date": "2026-12-30",
- "generatedAt": "2026-12-29T18:31:16Z",
+ "generatedAt": "2026-12-30T00:30:23Z",
  "headline": "MDA009 wrapped a Star Citizen stream of more than twelve hours just after midnight on Wednesday.",
  "news": [
   {
@@ -206,6 +206,12 @@
   ],
   "GTA VI": [
    {
+    "date": "2026-12-29",
+    "source": "TweakTown",
+    "title": "GTA VI tops PlayStation and Xbox most-played charts for a fifth straight week",
+    "url": "https://www.tweaktown.com/news/115493/gta-6-is-still-the-number-1-most-played-game-on-playstation-and-xbox-for-all-five-weeks-of-tracking-since-november-release/index.html"
+   },
+   {
     "date": "2026-12-28",
     "source": "TweakTown",
     "title": "Unofficial Tequila 0.6.0 PC build adds ray reconstruction and DualSense support",
@@ -228,12 +234,6 @@
     "source": "TweakTown",
     "title": "Circana data says most US PS5 owners played GTA VI on launch day",
     "url": "https://www.tweaktown.com/news/115412/60-percent-of-us-ps5-owners-played-gta-6-on-launch-day-along-with-over-half-of-xbox-series-users-worldwide/index.html"
-   },
-   {
-    "date": "2026-12-21",
-    "source": "TweakTown",
-    "title": "Epic executive builds an AI-made virtual city after GTA VI remarks",
-    "url": "https://www.tweaktown.com/news/115405/epic-exec-uses-ai-to-create-virtual-maldives-city-with-11000-buildings-over-the-weekend-following-gta-6-comments/index.html"
    }
   ],
   "Warframe": [
