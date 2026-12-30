@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T00:30:23Z",
- "headline": "MDA009 wrapped a Star Citizen stream of more than twelve hours just after midnight on Wednesday.",
+ "generatedAt": "2026-12-30T06:26:46Z",
+ "headline": "MDA009 wrapped a twelve-and-a-half-hour Star Citizen stream early Wednesday, and the Monthly Grand Giveaway closes 9 January.",
  "news": [
   {
    "date": "2026-12-30",
@@ -78,6 +78,12 @@
  "gameNews": {
   "Star Citizen": [
    {
+    "date": "2026-12-28",
+    "source": "Massively Overpowered",
+    "title": "Chairman's year-end letter sets out a long feature list for Star Citizen in 2027",
+    "url": "https://massivelyop.com/2026/12/28/chris-roberts-promises-more-focused-development-and-a-list-of-features-for-star-citizen-in-2027/"
+   },
+   {
     "date": "2026-12-25",
     "source": "Massively Overpowered",
     "title": "Weekly Betawatch roundup leads with Star Citizen's Alpha 5.0 release",
@@ -100,12 +106,6 @@
     "source": "Wccftech",
     "title": "CIG frames Alpha 5.0 New Horizons as a major step toward the full game",
     "url": "https://wccftech.com/star-citizen-alpha-5-0-step-toward-full-version-squadron-42/amp/"
-   },
-   {
-    "date": "2026-12-23",
-    "source": "Massively Overpowered",
-    "title": "Alpha 5.0 gets its formal launch with a microsite and new trailer",
-    "url": "https://massivelyop.com/2026/12/23/star-citizens-alpha-5-0-is-formally-released-with-microsite-vehicle-details-and-new-trailer/"
    }
   ],
   "EA Sports FC 27": [
@@ -238,6 +238,12 @@
   ],
   "Warframe": [
    {
+    "date": "2026-12-24",
+    "source": "Warframe",
+    "title": "Digital Extremes posts its rundown of Warframe over the holiday break",
+    "url": "https://www.warframe.com/en/news/warframe-over-the-holidays"
+   },
+   {
     "date": "2026-12-22",
     "source": "Steam News",
     "title": "Prime Resurgence New Year's event set to bring back Prime Warframes from 7 January",
@@ -260,12 +266,6 @@
     "source": "Warframe",
     "title": "Hotfix 45.0.5 boosts Fornax enemy spawns and Chimeric Distillate drops",
     "url": "https://www.warframe.com/patch-notes/xbox/45-0-5"
-   },
-   {
-    "date": "2026-12-16",
-    "source": "Warframe",
-    "title": "Hotfix 45.0.4 undoes the status chance change and lifts Tau mod drop rates",
-    "url": "https://www.warframe.com/patch-notes/pc/45-0-4"
    }
   ],
   "Rainbow Six Siege": [
@@ -303,9 +303,9 @@
  },
  "events": [
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "title": "FC 27 Team of the Week 16 expected",
-   "note": "Next weekly squad is expected on Wednesday 30 December, per FIFPlay"
+   "note": "Due about 5 am AEDT Thursday (6 pm GMT Wednesday), per FIFPlay"
   },
   {
    "date": "2027-01-01",
@@ -341,6 +341,11 @@
    "date": "2027-01-07",
    "title": "Warframe Prime Resurgence New Year's event starts",
    "note": "Returning Prime Warframes from 7 January, per the Warframe Steam news post"
+  },
+  {
+   "date": "2027-01-07",
+   "title": "FC 27 Team of the Week 17 expected",
+   "note": "Due about 5 am AEDT Thursday (6 pm GMT Wednesday 6 January), per FIFPlay"
   },
   {
    "date": "2027-01-09",
