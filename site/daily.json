@@ -1,15 +1,22 @@
 {
  "schema": 1,
- "date": "2026-12-31",
- "generatedAt": "2026-12-31T12:36:08Z",
- "headline": "MDA009 is on air for New Year's Eve with giveaways, and the Twitch sub goal is beaten.",
+ "date": "2027-01-01",
+ "generatedAt": "2026-12-31T18:36:30Z",
+ "headline": "MDA009's New Year's Eve giveathon is still live after nine hours, with four city giveaways drawn.",
  "news": [
   {
-   "date": "2026-12-31",
-   "title": "MDA009 on air for New Year's Eve with city giveaways",
-   "body": "MDA009 was live late on Thursday 31 December, with an Auckland giveaway drawn at about 10:15 pm AEDT for Twitch viewer DJ_Pohroma and a Sydney giveaway then opening for entries. The new season's Twitch sub goal has already been passed, at 1,117 against a target of 1,000.",
+   "date": "2027-01-01",
+   "title": "MDA009's New Year's Eve giveathon passes nine hours",
+   "body": "MDA009 went live with Star Citizen at about 8:00 pm AEDT on Thursday 31 December and was still on air at about 5:30 am on New Year's Day. The season's Twitch sub goal now stands at 1,144 against a target of 1,000.",
    "link": "watch.html",
    "cta": "See who is live"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Four city giveaways drawn overnight, Dubai now open",
+   "body": "After Auckland, the Sydney giveaway went to Twitch viewer srteg, Tokyo to Kick viewer cinnagar and Bangkok to YouTube viewer Mac-1701. A Dubai giveaway opened at about 4:15 am AEDT on Friday; type !enter in chat to join.",
+   "link": "voyager.html",
+   "cta": "See the winners"
   },
   {
    "date": "2026-12-31",
@@ -47,13 +54,6 @@
    "cta": "See the winners"
   },
   {
-   "date": "2026-12-25",
-   "title": "Auxilia and MFC pack giveaway goes to a Kick viewer",
-   "body": "The Auxilia and MFC pack giveaway from the Christmas Eve stream was drawn at about 12:45 am AEDT on Friday and went to Kick viewer Wirusko84.",
-   "link": "voyager.html",
-   "cta": "See the winners"
-  },
-  {
    "date": "2026-12-24",
    "title": "Nate10250 wins the Voyager Christmas 2026 season",
    "body": "The Christmas season on MDA009's stream closed at 11 pm AEDT on Thursday with partner Nate10250 as champion on 83,645 points. Twitch viewer temper25 finished as top pilot with 46 wins.",
@@ -70,7 +70,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 400 entrants and 94,697 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 405 entrants and 100,923 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   }
@@ -335,7 +335,7 @@
   {
    "date": "2027-01-07",
    "title": "Warframe Prime Resurgence New Year's event starts",
-   "note": "Returning Prime Warframes from 7 January, per the Warframe Steam news post"
+   "note": "Starts 2 pm ET on 7 January (6 am AEDT Friday 8 January) and runs to 4 February, per Warframe"
   },
   {
    "date": "2027-01-07",
@@ -355,12 +355,12 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-31",
+   "lastStream": "2027-01-01",
    "followers": 3125,
    "playing": "Star Citizen",
-   "note": "On air again late on Thursday 31 December per the Voyager feed. Last completed stream: Star Citizen from about 7:05 pm AEDT Wednesday for 7 h 25 min, per StreamsCharts.",
-   "length": "7 h 25 min",
-   "title": "DROPS | LTI M60 GIVEAWAY (CIG) | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
+   "note": "Live with Star Citizen since about 8:00 pm AEDT on Thursday 31 December for a New Year's Eve giveathon; still on air at about 5:30 am Friday, per StreamsCharts and the Voyager feed.",
+   "length": "",
+   "title": "DROPS | CHASING MIDNIGHT | GIVEATHON | NYE 2027 | THE UNPROFESSIONALS",
    "vod": ""
   },
   "BigBossRobinson": {
@@ -428,6 +428,14 @@
   }
  },
  "streams": [
+  {
+   "name": "MDA009",
+   "date": "2027-01-01",
+   "game": "Star Citizen",
+   "length": "",
+   "title": "DROPS | CHASING MIDNIGHT | GIVEATHON | NYE 2027 | THE UNPROFESSIONALS",
+   "vod": ""
+  },
   {
    "name": "BigBossRobinson",
    "date": "2026-12-31",
