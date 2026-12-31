@@ -2,6 +2,10 @@
  "schema": 1,
  "issues": [
   {
+   "id": "2026-12",
+   "title": "The Unprofessionals monthly: December 2026"
+  },
+  {
    "id": "2026-11",
    "title": "The Unprofessionals monthly: launch issue",
    "sendAfter": "2026-12-12"
