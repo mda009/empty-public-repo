@@ -1,20 +1,27 @@
 {
  "schema": 1,
  "date": "2026-12-31",
- "generatedAt": "2026-12-30T18:31:28Z",
- "headline": "pogsone is live with more Elden Ring co-op this morning, on air since about 2:35 am AEDT.",
+ "generatedAt": "2026-12-31T00:26:15Z",
+ "headline": "BigBossRobinson went live with Elden Ring this morning after pogsone and MDA009 wrapped long overnight streams.",
  "news": [
   {
    "date": "2026-12-31",
-   "title": "pogsone is live with more Elden Ring co-op",
-   "body": "pogsone went live with Elden Ring at about 2:35 am AEDT on Thursday 31 December and was still on air roughly three hours later, continuing the seamless co-op run from earlier in the week.",
+   "title": "MDA009 closes out a seven-hour Star Citizen night",
+   "body": "MDA009 went on air with Star Citizen at about 7:05 pm AEDT on Wednesday 30 December and ran for roughly 7 hours 25 minutes, finishing near 2:30 am on Thursday. No replay is saved.",
    "link": "watch.html",
    "cta": "See who is live"
   },
   {
-   "date": "2026-12-30",
-   "title": "MDA009 is live again with Star Citizen",
-   "body": "MDA009 went back on air with Star Citizen at about 7:05 pm AEDT on Wednesday 30 December and was still live close to 11:30 pm. The Voyager feed showed the channel off air by about 3:20 am Thursday; the final length is not confirmed yet.",
+   "date": "2026-12-31",
+   "title": "BigBossRobinson goes live with Elden Ring",
+   "body": "BigBossRobinson started an Elden Ring broadcast at about 6:50 am AEDT on Thursday 31 December. The broadcast appeared to be still running mid-morning, so the final length is not confirmed yet.",
+   "link": "https://www.twitch.tv/videos/2973378377",
+   "cta": "Watch the replay"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "pogsone wraps an eight-hour Elden Ring co-op session",
+   "body": "pogsone went live with Elden Ring at about 2:35 am AEDT on Thursday 31 December and played for roughly 7 hours 55 minutes, signing off near 10:30 am. No replay is saved.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -52,13 +59,6 @@
    "body": "The Christmas season on MDA009's stream closed at 11 pm AEDT on Thursday with partner Nate10250 as champion on 83,645 points. Twitch viewer temper25 finished as top pilot with 46 wins.",
    "link": "voyager.html",
    "cta": "See the standings"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Anvil Auxilia giveaway goes to a Kick viewer",
-   "body": "The Anvil Auxilia giveaway that opened during Wednesday's stream was drawn at about 2:10 am AEDT on Thursday from 256 entries and went to Kick viewer Vatikano_Turtai.",
-   "link": "voyager.html",
-   "cta": "See the winners"
   },
   {
    "date": "2026-12-20",
@@ -110,6 +110,12 @@
   ],
   "EA Sports FC 27": [
    {
+    "date": "2026-12-30",
+    "source": "FIFPlay",
+    "title": "Team of the Week 16 arrives with a 93-rated Haaland out in front",
+    "url": "https://www.fifplay.com/fc-27-totw-16/"
+   },
+   {
     "date": "2026-12-28",
     "source": "FUTBIN",
     "title": "Predictions posted for Team of the Week 16 ahead of Wednesday's release",
@@ -132,12 +138,6 @@
     "source": "FUTEvolution",
     "title": "Leaks point to a smaller Boxing Day Winter Wildcards drop of about 15 cards",
     "url": "https://www.futevolution.com/news/winter-wildcards-mini-release"
-   },
-   {
-    "date": "2026-12-23",
-    "source": "FIFPlay",
-    "title": "Team of the Week 15 lands with an 87-rated Dimarco leading the squad",
-    "url": "https://www.fifplay.com/fc-27-totw-15/"
    }
   ],
   "World of Warcraft": [
@@ -303,11 +303,6 @@
  },
  "events": [
   {
-   "date": "2026-12-31",
-   "title": "FC 27 Team of the Week 16 expected",
-   "note": "Due about 5 am AEDT Thursday (6 pm GMT Wednesday), per FIFPlay"
-  },
-  {
    "date": "2027-01-01",
    "title": "FC 27 Winter Wildcards promo ends",
    "note": "Listed to run from 18 December to 1 January, per FIFAUTeam"
@@ -355,22 +350,22 @@
  ],
  "partners": {
   "MDA009": {
-   "lastStream": "2026-12-30",
+   "lastStream": "2026-12-31",
    "followers": 3121,
    "playing": "Star Citizen",
-   "note": "Live with Star Citizen since about 7:05 pm AEDT on Wednesday 30 December, per StreamsCharts; the previous stream ran 12 h 35 min and ended about 12:35 am the same day.",
-   "length": "",
+   "note": "Latest stream was Star Citizen from about 7:05 pm AEDT on Wednesday 30 December, running 7 h 25 min to about 2:30 am Thursday, per StreamsCharts.",
+   "length": "7 h 25 min",
    "title": "DROPS | LTI M60 GIVEAWAY (CIG) | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
    "vod": ""
   },
   "BigBossRobinson": {
-   "lastStream": "2026-12-12",
+   "lastStream": "2026-12-31",
    "followers": 1244,
-   "playing": "Ready or Not",
-   "note": "Latest saved broadcast is a Ready or Not session on the new DLC from around Saturday 12 December; exact start time and length were not available.",
+   "playing": "Elden Ring",
+   "note": "Started an Elden Ring broadcast at about 6:50 am AEDT on Thursday 31 December; it appeared to be still in progress mid-morning, so the length is not confirmed.",
    "length": "",
-   "title": "GIVEAWAY | NEW DLC | S RANK | HARD MODE | READY OR NOT",
-   "vod": "https://www.twitch.tv/videos/2955851078"
+   "title": "Live with Restream",
+   "vod": "https://www.twitch.tv/videos/2973378377"
   },
   "CMDRSpaceRooster": {
    "lastStream": "2026-12-12",
@@ -383,10 +378,10 @@
   },
   "pogsone": {
    "lastStream": "2026-12-31",
-   "followers": 686,
+   "followers": 687,
    "playing": "Elden Ring",
-   "note": "Live with Elden Ring co-op since about 2:35 am AEDT on Thursday 31 December, per StreamsCharts; the previous stream ran 11 h 30 min on Tuesday 29 December.",
-   "length": "",
+   "note": "Latest stream was Elden Ring co-op from about 2:35 am AEDT on Thursday 31 December, running 7 h 55 min to about 10:30 am, per StreamsCharts.",
+   "length": "7 h 55 min",
    "title": "The Struggle Continues Seamless Co-op Elden Ring",
    "vod": ""
   },
@@ -429,18 +424,26 @@
  },
  "streams": [
   {
-   "name": "pogsone",
+   "name": "BigBossRobinson",
    "date": "2026-12-31",
    "game": "Elden Ring",
    "length": "",
+   "title": "Live with Restream",
+   "vod": "https://www.twitch.tv/videos/2973378377"
+  },
+  {
+   "name": "pogsone",
+   "date": "2026-12-31",
+   "game": "Elden Ring",
+   "length": "7 h 55 min",
    "title": "The Struggle Continues Seamless Co-op Elden Ring",
    "vod": ""
   },
   {
    "name": "MDA009",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "game": "Star Citizen",
-   "length": "",
+   "length": "7 h 25 min",
    "title": "DROPS | LTI M60 GIVEAWAY (CIG) | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
    "vod": ""
   },
