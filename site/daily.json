@@ -1,9 +1,16 @@
 {
  "schema": 1,
  "date": "2026-12-31",
- "generatedAt": "2026-12-31T06:35:41Z",
- "headline": "A new Voyager season opened this afternoon, and pogsone's Elden Ring co-op run stretched past nine hours.",
+ "generatedAt": "2026-12-31T12:36:08Z",
+ "headline": "MDA009 is on air for New Year's Eve with giveaways, and the Twitch sub goal is beaten.",
  "news": [
+  {
+   "date": "2026-12-31",
+   "title": "MDA009 on air for New Year's Eve with city giveaways",
+   "body": "MDA009 was live late on Thursday 31 December, with an Auckland giveaway drawn at about 10:15 pm AEDT for Twitch viewer DJ_Pohroma and a Sydney giveaway then opening for entries. The new season's Twitch sub goal has already been passed, at 1,117 against a target of 1,000.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
   {
    "date": "2026-12-31",
    "title": "New Voyager season opens on New Year's Eve",
@@ -29,13 +36,6 @@
    "date": "2026-12-31",
    "title": "pogsone wraps a nine-hour Elden Ring co-op session",
    "body": "pogsone went live with Elden Ring at about 2:35 am AEDT on Thursday 31 December and played for roughly 9 hours 20 minutes, signing off near 11:55 am. No replay is saved.",
-   "link": "watch.html",
-   "cta": "See who is live"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "MDA009 wraps a twelve-and-a-half-hour Star Citizen stream",
-   "body": "MDA009 went live with Star Citizen at about midday AEDT on Tuesday 29 December and signed off near 12:35 am on Wednesday, roughly 12 hours 35 minutes later. No replay is saved yet.",
    "link": "watch.html",
    "cta": "See who is live"
   },
@@ -70,7 +70,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 386 entrants and 91,214 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 400 entrants and 94,697 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   }
@@ -318,11 +318,6 @@
    "note": "Holiday event runs through 2 January, per Massively Overpowered"
   },
   {
-   "date": "2027-01-02",
-   "title": "Voyager NYE season Twitch sub goal deadline",
-   "note": "Due about 1:55 pm AEDT; the goal stood at 674 of 1,000 on Thursday, per the Voyager feed"
-  },
-  {
    "date": "2027-01-04",
    "title": "Voyager weekly missions reset",
    "note": "Midnight AEDT as Sunday 3 January ends; finish the week's missions on MDA009's stream first"
@@ -351,14 +346,19 @@
    "date": "2027-01-09",
    "title": "Monthly Grand Giveaway closes",
    "note": "11 pm AEDT; type !entergiveaway on MDA009's stream to collect tickets"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "FC 27 Team of the Year voting closes",
+   "note": "About 5 am AEDT (5:59 pm GMT Friday 8 January), per FIFPlay"
   }
  ],
  "partners": {
   "MDA009": {
    "lastStream": "2026-12-31",
-   "followers": 3124,
+   "followers": 3125,
    "playing": "Star Citizen",
-   "note": "Latest stream was Star Citizen from about 7:05 pm AEDT on Wednesday 30 December, running 7 h 25 min to about 2:30 am Thursday, per StreamsCharts.",
+   "note": "On air again late on Thursday 31 December per the Voyager feed. Last completed stream: Star Citizen from about 7:05 pm AEDT Wednesday for 7 h 25 min, per StreamsCharts.",
    "length": "7 h 25 min",
    "title": "DROPS | LTI M60 GIVEAWAY (CIG) | 5.0 NEW HORIZONS | THE UNPROFESSIONALS",
    "vod": ""
