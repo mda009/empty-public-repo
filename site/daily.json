@@ -1,34 +1,34 @@
 {
  "schema": 1,
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T00:36:10Z",
- "headline": "MDA009's New Year giveathon rolls past fifteen hours, and pogsone is live with Clone Hero.",
+ "generatedAt": "2027-01-01T06:31:20Z",
+ "headline": "MDA009's New Year giveathon wraps after more than fifteen hours, and pogsone rings in 2027 with Clone Hero.",
  "news": [
   {
    "date": "2027-01-01",
-   "title": "MDA009's New Year giveathon rolls past fifteen hours",
-   "body": "MDA009 went live with Star Citizen at about 8:00 pm AEDT on Thursday 31 December and was still on air at about 11:30 am on New Year's Day. Eight city giveaways have been drawn along the way.",
+   "title": "MDA009's New Year giveathon wraps after fifteen hours",
+   "body": "MDA009 went live with Star Citizen at about 8:00 pm AEDT on Thursday 31 December and signed off late on Friday morning, with StreamsCharts logging about 15 hours 20 minutes of airtime. Eight city giveaways were drawn along the way.",
    "link": "watch.html",
    "cta": "See who is live"
   },
   {
    "date": "2027-01-01",
    "title": "pogsone starts the new year with Clone Hero",
-   "body": "pogsone went live with Clone Hero at about 10:10 am AEDT on Friday 1 January and was still playing a little over an hour later.",
+   "body": "pogsone went live with Clone Hero at about 10:10 am AEDT on Friday 1 January and played for roughly 4 hours 50 minutes, finishing near 3:00 pm. No replay is saved.",
    "link": "watch.html",
    "cta": "See who is live"
   },
   {
    "date": "2027-01-01",
    "title": "Eight city giveaways drawn, from Auckland to London",
-   "body": "Since the last update Dubai went to Kick viewer ibixable, Athens to Kick viewer RespectfulJohn, Berlin to YouTube viewer louckis and London to Twitch viewer UnfoundViking at about 11:05 am AEDT on Friday. Earlier draws covered Auckland, Sydney, Tokyo and Bangkok.",
+   "body": "The New Year giveathon finished with eight draws: Auckland, Sydney, Tokyo, Bangkok, Dubai, Athens, Berlin and finally London, which went to Twitch viewer UnfoundViking at about 11:05 am AEDT on Friday from 231 entrants.",
    "link": "voyager.html",
    "cta": "See the winners"
   },
   {
    "date": "2026-12-31",
    "title": "New Voyager season opens on New Year's Eve",
-   "body": "A fresh Voyager season called NYE 1k Subs for the Channel opened on MDA009's stream at about 2 pm AEDT on Thursday 31 December. Points earned while watching and taking part now count toward the new standings.",
+   "body": "A Voyager season called NYE 1k Subs for the Channel opened on MDA009's stream at about 2 pm AEDT on Thursday 31 December for the giveathon. The public feed showed no active season once the stream ended on Friday.",
    "link": "voyager.html",
    "cta": "See the standings"
   },
@@ -206,6 +206,12 @@
   ],
   "GTA VI": [
    {
+    "date": "2026-12-31",
+    "source": "TweakTown",
+    "title": "Analyst estimate puts GTA VI at 65 million sold, ninth best-selling game ever",
+    "url": "https://www.tweaktown.com/news/115500/gta-6-is-the-ninth-best-selling-game-of-all-time-with-65-million-copies-sold-analyst-firm-estimates/index.html"
+   },
+   {
     "date": "2026-12-29",
     "source": "TweakTown",
     "title": "GTA VI tops PlayStation and Xbox most-played charts for a fifth straight week",
@@ -228,12 +234,6 @@
     "source": "TweakTown",
     "title": "Tracker data suggests most PS5 players have yet to finish GTA VI's story",
     "url": "https://www.tweaktown.com/news/115434/about-90-percent-of-gta-6-ps5-players-tracked-by-psnprofiles-havent-earned-the-final-story-trophy/index.html"
-   },
-   {
-    "date": "2026-12-22",
-    "source": "TweakTown",
-    "title": "Circana data says most US PS5 owners played GTA VI on launch day",
-    "url": "https://www.tweaktown.com/news/115412/60-percent-of-us-ps5-owners-played-gta-6-on-launch-day-along-with-over-half-of-xbox-series-users-worldwide/index.html"
    }
   ],
   "Warframe": [
@@ -358,8 +358,8 @@
    "lastStream": "2027-01-01",
    "followers": 3125,
    "playing": "Star Citizen",
-   "note": "Live with Star Citizen since about 8:00 pm AEDT on Thursday 31 December for a New Year's Eve giveathon; still on air at about 11:30 am Friday, per the Voyager feed.",
-   "length": "",
+   "note": "New Year's Eve Star Citizen giveathon started at about 8:00 pm AEDT on Thursday 31 December and ended late Friday morning after a short restart; about 15 h 20 min of airtime per StreamsCharts.",
+   "length": "15 h 20 min",
    "title": "DROPS | CHASING MIDNIGHT | GIVEATHON | NYE 2027 | THE UNPROFESSIONALS",
    "vod": ""
   },
@@ -385,8 +385,8 @@
    "lastStream": "2027-01-01",
    "followers": 688,
    "playing": "Clone Hero",
-   "note": "Live with Clone Hero since about 10:10 am AEDT on Friday 1 January, per StreamsCharts; the previous stream was a 9 h 20 min Elden Ring co-op session.",
-   "length": "",
+   "note": "Played Clone Hero from about 10:10 am AEDT on Friday 1 January for roughly 4 h 50 min, per StreamsCharts; the previous stream was a 9 h 20 min Elden Ring co-op session.",
+   "length": "4 h 50 min",
    "title": "Bit of finger bashing",
    "vod": ""
   },
@@ -432,7 +432,7 @@
    "name": "MDA009",
    "date": "2027-01-01",
    "game": "Star Citizen",
-   "length": "",
+   "length": "15 h 20 min",
    "title": "DROPS | CHASING MIDNIGHT | GIVEATHON | NYE 2027 | THE UNPROFESSIONALS",
    "vod": ""
   },
@@ -440,7 +440,7 @@
    "name": "pogsone",
    "date": "2027-01-01",
    "game": "Clone Hero",
-   "length": "",
+   "length": "4 h 50 min",
    "title": "Bit of finger bashing",
    "vod": ""
   },
