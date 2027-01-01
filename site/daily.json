@@ -1,20 +1,27 @@
 {
  "schema": 1,
  "date": "2027-01-01",
- "generatedAt": "2026-12-31T18:36:30Z",
- "headline": "MDA009's New Year's Eve giveathon is still live after nine hours, with four city giveaways drawn.",
+ "generatedAt": "2027-01-01T00:36:10Z",
+ "headline": "MDA009's New Year giveathon rolls past fifteen hours, and pogsone is live with Clone Hero.",
  "news": [
   {
    "date": "2027-01-01",
-   "title": "MDA009's New Year's Eve giveathon passes nine hours",
-   "body": "MDA009 went live with Star Citizen at about 8:00 pm AEDT on Thursday 31 December and was still on air at about 5:30 am on New Year's Day. The season's Twitch sub goal now stands at 1,144 against a target of 1,000.",
+   "title": "MDA009's New Year giveathon rolls past fifteen hours",
+   "body": "MDA009 went live with Star Citizen at about 8:00 pm AEDT on Thursday 31 December and was still on air at about 11:30 am on New Year's Day. Eight city giveaways have been drawn along the way.",
    "link": "watch.html",
    "cta": "See who is live"
   },
   {
    "date": "2027-01-01",
-   "title": "Four city giveaways drawn overnight, Dubai now open",
-   "body": "After Auckland, the Sydney giveaway went to Twitch viewer srteg, Tokyo to Kick viewer cinnagar and Bangkok to YouTube viewer Mac-1701. A Dubai giveaway opened at about 4:15 am AEDT on Friday; type !enter in chat to join.",
+   "title": "pogsone starts the new year with Clone Hero",
+   "body": "pogsone went live with Clone Hero at about 10:10 am AEDT on Friday 1 January and was still playing a little over an hour later.",
+   "link": "watch.html",
+   "cta": "See who is live"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Eight city giveaways drawn, from Auckland to London",
+   "body": "Since the last update Dubai went to Kick viewer ibixable, Athens to Kick viewer RespectfulJohn, Berlin to YouTube viewer louckis and London to Twitch viewer UnfoundViking at about 11:05 am AEDT on Friday. Earlier draws covered Auckland, Sydney, Tokyo and Bangkok.",
    "link": "voyager.html",
    "cta": "See the winners"
   },
@@ -24,13 +31,6 @@
    "body": "A fresh Voyager season called NYE 1k Subs for the Channel opened on MDA009's stream at about 2 pm AEDT on Thursday 31 December. Points earned while watching and taking part now count toward the new standings.",
    "link": "voyager.html",
    "cta": "See the standings"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "MDA009 closes out a seven-hour Star Citizen night",
-   "body": "MDA009 went on air with Star Citizen at about 7:05 pm AEDT on Wednesday 30 December and ran for roughly 7 hours 25 minutes, finishing near 2:30 am on Thursday. No replay is saved.",
-   "link": "watch.html",
-   "cta": "See who is live"
   },
   {
    "date": "2026-12-31",
@@ -70,7 +70,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 405 entrants and 100,923 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 411 entrants and 107,172 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   }
@@ -110,6 +110,12 @@
   ],
   "EA Sports FC 27": [
    {
+    "date": "2026-12-31",
+    "source": "Destructoid",
+    "title": "Team of the Year calendar maps out January, with Attackers due on the 15th",
+    "url": "https://www.destructoid.com/complete-fc-27-toty-calendar-all-release-dates/"
+   },
+   {
     "date": "2026-12-30",
     "source": "FIFPlay",
     "title": "Team of the Week 16 arrives with a 93-rated Haaland out in front",
@@ -132,12 +138,6 @@
     "source": "Dot Esports",
     "title": "Winter Wildcards Team 2 goes live with Pelé, Beckenbauer and Eusébio on top",
     "url": "https://dotesports.com/ea-sports-fc/guides/fc-27-winter-wildcards-team-2-players"
-   },
-   {
-    "date": "2026-12-25",
-    "source": "FUTEvolution",
-    "title": "Leaks point to a smaller Boxing Day Winter Wildcards drop of about 15 cards",
-    "url": "https://www.futevolution.com/news/winter-wildcards-mini-release"
    }
   ],
   "World of Warcraft": [
@@ -338,11 +338,6 @@
    "note": "Starts 2 pm ET on 7 January (6 am AEDT Friday 8 January) and runs to 4 February, per Warframe"
   },
   {
-   "date": "2027-01-07",
-   "title": "FC 27 Team of the Week 17 expected",
-   "note": "Due about 5 am AEDT Thursday (6 pm GMT Wednesday 6 January), per FIFPlay"
-  },
-  {
    "date": "2027-01-09",
    "title": "Monthly Grand Giveaway closes",
    "note": "11 pm AEDT; type !entergiveaway on MDA009's stream to collect tickets"
@@ -351,6 +346,11 @@
    "date": "2027-01-09",
    "title": "FC 27 Team of the Year voting closes",
    "note": "About 5 am AEDT (5:59 pm GMT Friday 8 January), per FIFPlay"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "FC 27 Team of the Year Attackers expected",
+   "note": "First TOTY squad release, with Midfielders on 17 January and Defenders on 19 January, per Destructoid"
   }
  ],
  "partners": {
@@ -358,7 +358,7 @@
    "lastStream": "2027-01-01",
    "followers": 3125,
    "playing": "Star Citizen",
-   "note": "Live with Star Citizen since about 8:00 pm AEDT on Thursday 31 December for a New Year's Eve giveathon; still on air at about 5:30 am Friday, per StreamsCharts and the Voyager feed.",
+   "note": "Live with Star Citizen since about 8:00 pm AEDT on Thursday 31 December for a New Year's Eve giveathon; still on air at about 11:30 am Friday, per the Voyager feed.",
    "length": "",
    "title": "DROPS | CHASING MIDNIGHT | GIVEATHON | NYE 2027 | THE UNPROFESSIONALS",
    "vod": ""
@@ -382,12 +382,12 @@
    "vod": "https://www.twitch.tv/videos/2956087451"
   },
   "pogsone": {
-   "lastStream": "2026-12-31",
-   "followers": 687,
-   "playing": "Elden Ring",
-   "note": "Latest stream was Elden Ring co-op from about 2:35 am AEDT on Thursday 31 December, running 9 h 20 min to about 11:55 am, per StreamsCharts.",
-   "length": "9 h 20 min",
-   "title": "The Struggle Continues Seamless Co-op Elden Ring",
+   "lastStream": "2027-01-01",
+   "followers": 688,
+   "playing": "Clone Hero",
+   "note": "Live with Clone Hero since about 10:10 am AEDT on Friday 1 January, per StreamsCharts; the previous stream was a 9 h 20 min Elden Ring co-op session.",
+   "length": "",
+   "title": "Bit of finger bashing",
    "vod": ""
   },
   "OfficialWildSasquatch": {
@@ -434,6 +434,14 @@
    "game": "Star Citizen",
    "length": "",
    "title": "DROPS | CHASING MIDNIGHT | GIVEATHON | NYE 2027 | THE UNPROFESSIONALS",
+   "vod": ""
+  },
+  {
+   "name": "pogsone",
+   "date": "2027-01-01",
+   "game": "Clone Hero",
+   "length": "",
+   "title": "Bit of finger bashing",
    "vod": ""
   },
   {
