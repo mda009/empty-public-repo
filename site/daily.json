@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T06:31:20Z",
- "headline": "MDA009's New Year giveathon wraps after more than fifteen hours, and pogsone rings in 2027 with Clone Hero.",
+ "generatedAt": "2027-01-01T12:26:38Z",
+ "headline": "OfficialWildSasquatch streams Star Citizen after MDA009's fifteen-hour New Year giveathon wraps, and pogsone plays Clone Hero.",
  "news": [
   {
    "date": "2027-01-01",
@@ -17,6 +17,13 @@
    "body": "pogsone went live with Clone Hero at about 10:10 am AEDT on Friday 1 January and played for roughly 4 hours 50 minutes, finishing near 3:00 pm. No replay is saved.",
    "link": "watch.html",
    "cta": "See who is live"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "OfficialWildSasquatch opens 2027 with Star Citizen",
+   "body": "OfficialWildSasquatch went live with Star Citizen at about 3:55 am AEDT on Friday 1 January and played for roughly 1 hour 13 minutes, finishing near 5:10 am.",
+   "link": "https://www.twitch.tv/videos/2974179491",
+   "cta": "Watch the replay"
   },
   {
    "date": "2027-01-01",
@@ -38,13 +45,6 @@
    "body": "BigBossRobinson started an Elden Ring broadcast at about 6:50 am AEDT on Thursday 31 December. The broadcast appeared to be still running mid-morning, so the final length is not confirmed yet.",
    "link": "https://www.twitch.tv/videos/2973378377",
    "cta": "Watch the replay"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "pogsone wraps a nine-hour Elden Ring co-op session",
-   "body": "pogsone went live with Elden Ring at about 2:35 am AEDT on Thursday 31 December and played for roughly 9 hours 20 minutes, signing off near 11:55 am. No replay is saved.",
-   "link": "watch.html",
-   "cta": "See who is live"
   },
   {
    "date": "2026-12-28",
@@ -78,6 +78,12 @@
  "gameNews": {
   "Star Citizen": [
    {
+    "date": "2026-12-30",
+    "source": "Wccftech",
+    "title": "CIG plans full focus on Star Citizen once Squadron 42 ships in June",
+    "url": "https://wccftech.com/star-citizen-full-focus-after-squadron-42-rtgi-maelstrom/amp/"
+   },
+   {
     "date": "2026-12-28",
     "source": "Massively Overpowered",
     "title": "Chairman's year-end letter sets out a long feature list for Star Citizen in 2027",
@@ -100,12 +106,6 @@
     "source": "Roberts Space Industries",
     "title": "Inside CIG looks back at how Alpha 5.0 came together",
     "url": "https://robertsspaceindustries.com/comm-link/transmission/21504-Inside-CIG-The-Genesis-Of-Alpha-50"
-   },
-   {
-    "date": "2026-12-23",
-    "source": "Wccftech",
-    "title": "CIG frames Alpha 5.0 New Horizons as a major step toward the full game",
-    "url": "https://wccftech.com/star-citizen-alpha-5-0-step-toward-full-version-squadron-42/amp/"
    }
   ],
   "EA Sports FC 27": [
@@ -174,6 +174,18 @@
   ],
   "Microsoft Flight Simulator": [
    {
+    "date": "2027-01-01",
+    "source": "FSElite",
+    "title": "StrataSim Designs announces APRON, a ground services alternative for MSFS 2024",
+    "url": "https://fselite.net/content/stratasim-designs-announces-apron-a-new-alternative-to-gsx-for-msfs-2024/"
+   },
+   {
+    "date": "2027-01-01",
+    "source": "FSElite",
+    "title": "VECTOR's 787-9 is set to enter external beta testing in January",
+    "url": "https://fselite.net/content/vector-787-9-to-enter-external-beta-in-january-gaya-founder-revealed-as-ceo/"
+   },
+   {
     "date": "2026-12-29",
     "source": "FSElite",
     "title": "Gaya Simulations announces Washington National Airport for MSFS 2024",
@@ -190,18 +202,6 @@
     "source": "FSElite",
     "title": "Ascent Dynamics says its AW109 Trekker is nearing flight testing",
     "url": "https://fselite.net/content/ascent-dynamics-aw109-trekker-approaches-flight-testing/"
-   },
-   {
-    "date": "2026-12-29",
-    "source": "FSElite",
-    "title": "Ultra Turbulence Live drops its 1.2.9 update to focus on a V2 overhaul",
-    "url": "https://fselite.net/content/ultra-turbulence-live-skips-1-2-9-in-favour-of-major-v2-overhaul/"
-   },
-   {
-    "date": "2026-12-28",
-    "source": "FSElite",
-    "title": "AzurPoly announces a Rafale M and Charles de Gaulle carrier for MSFS 2024",
-    "url": "https://fselite.net/content/azurpoly-announces-rafale-m-and-charles-de-gaulle-carrier-for-msfs-2024/"
    }
   ],
   "GTA VI": [
@@ -391,13 +391,13 @@
    "vod": ""
   },
   "OfficialWildSasquatch": {
-   "lastStream": null,
+   "lastStream": "2027-01-01",
    "followers": 198,
-   "playing": "",
-   "note": "",
-   "length": "",
-   "title": "",
-   "vod": ""
+   "playing": "Star Citizen",
+   "note": "Streamed Star Citizen from about 3:55 am AEDT on Friday 1 January for roughly 1 h 13 min; the replay is saved on the channel.",
+   "length": "1 h 13 min",
+   "title": "Starcitizen | Financially Irresponsible Decisions in Space",
+   "vod": "https://www.twitch.tv/videos/2974179491"
   },
   "CorsairChef": {
    "lastStream": "2026-10-23",
@@ -443,6 +443,14 @@
    "length": "4 h 50 min",
    "title": "Bit of finger bashing",
    "vod": ""
+  },
+  {
+   "name": "OfficialWildSasquatch",
+   "date": "2027-01-01",
+   "game": "Star Citizen",
+   "length": "1 h 13 min",
+   "title": "Starcitizen | Financially Irresponsible Decisions in Space",
+   "vod": "https://www.twitch.tv/videos/2974179491"
   },
   {
    "name": "BigBossRobinson",
