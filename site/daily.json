@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "date": "2027-01-01",
- "generatedAt": "2027-01-01T12:26:38Z",
- "headline": "OfficialWildSasquatch streams Star Citizen after MDA009's fifteen-hour New Year giveathon wraps, and pogsone plays Clone Hero.",
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-01T18:36:10Z",
+ "headline": "A quiet Saturday follows MDA009's New Year giveathon, with the Monthly Grand Giveaway closing on 9 January.",
  "news": [
   {
    "date": "2027-01-01",
@@ -303,11 +303,6 @@
  },
  "events": [
   {
-   "date": "2027-01-01",
-   "title": "FC 27 Winter Wildcards promo ends",
-   "note": "Listed to run from 18 December to 1 January, per FIFAUTeam"
-  },
-  {
    "date": "2027-01-02",
    "title": "Star Citizen Luminalia Twitch Drops end",
    "note": "Drops campaign runs 10 December to 2 January, per The Impound"
@@ -356,7 +351,7 @@
  "partners": {
   "MDA009": {
    "lastStream": "2027-01-01",
-   "followers": 3125,
+   "followers": 3172,
    "playing": "Star Citizen",
    "note": "New Year's Eve Star Citizen giveathon started at about 8:00 pm AEDT on Thursday 31 December and ended late Friday morning after a short restart; about 15 h 20 min of airtime per StreamsCharts.",
    "length": "15 h 20 min",
