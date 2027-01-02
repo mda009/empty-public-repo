@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2027-01-02",
- "generatedAt": "2027-01-01T18:36:10Z",
- "headline": "A quiet Saturday follows MDA009's New Year giveathon, with the Monthly Grand Giveaway closing on 9 January.",
+ "generatedAt": "2027-01-02T00:26:50Z",
+ "headline": "A quiet Saturday for the crew, with BigBossRobinson's Elden Ring replay confirmed at seven and a half hours.",
  "news": [
   {
    "date": "2027-01-01",
@@ -41,8 +41,8 @@
   },
   {
    "date": "2026-12-31",
-   "title": "BigBossRobinson goes live with Elden Ring",
-   "body": "BigBossRobinson started an Elden Ring broadcast at about 6:50 am AEDT on Thursday 31 December. The broadcast appeared to be still running mid-morning, so the final length is not confirmed yet.",
+   "title": "BigBossRobinson plays Elden Ring for seven and a half hours",
+   "body": "BigBossRobinson went live with an Elden Ring co-op run at about 6:50 am AEDT on Thursday 31 December and played for roughly 7 hours 31 minutes, finishing near 2:20 pm.",
    "link": "https://www.twitch.tv/videos/2973378377",
    "cta": "Watch the replay"
   },
@@ -70,7 +70,7 @@
   {
    "date": "2026-12-13",
    "title": "Monthly Grand Giveaway opens for ticket collecting",
-   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and has grown to 411 entrants and 107,172 tickets. Type !entergiveaway in chat on Twitch, YouTube or Kick; tickets build up while you watch until 9 January.",
+   "body": "The Blue tier Monthly Grand Giveaway opened on Sunday 13 December and had reached 411 entrants and 107,172 tickets when last listed. Type !entergiveaway in chat on Twitch, YouTube or Kick while MDA009 is live; it is due to close on 9 January.",
    "link": "voyager.html",
    "cta": "See the giveaways"
   }
@@ -362,9 +362,9 @@
    "lastStream": "2026-12-31",
    "followers": 1244,
    "playing": "Elden Ring",
-   "note": "Started an Elden Ring broadcast at about 6:50 am AEDT on Thursday 31 December; it appeared to be still in progress mid-morning, so the length is not confirmed.",
-   "length": "",
-   "title": "Live with Restream",
+   "note": "Played Elden Ring co-op from about 6:50 am AEDT on Thursday 31 December for roughly 7 h 31 min, finishing near 2:20 pm; the replay is saved on the channel.",
+   "length": "7 h 31 min",
+   "title": "YOUR SOUL IS MINE | REAL CO-OP | REAL DIFFICULTY | REAL MEN | ELDEN RING",
    "vod": "https://www.twitch.tv/videos/2973378377"
   },
   "CMDRSpaceRooster": {
@@ -451,8 +451,8 @@
    "name": "BigBossRobinson",
    "date": "2026-12-31",
    "game": "Elden Ring",
-   "length": "",
-   "title": "Live with Restream",
+   "length": "7 h 31 min",
+   "title": "YOUR SOUL IS MINE | REAL CO-OP | REAL DIFFICULTY | REAL MEN | ELDEN RING",
    "vod": "https://www.twitch.tv/videos/2973378377"
   },
   {
