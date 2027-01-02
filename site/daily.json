@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "date": "2027-01-02",
- "generatedAt": "2027-01-02T00:26:50Z",
- "headline": "A quiet Saturday for the crew, with BigBossRobinson's Elden Ring replay confirmed at seven and a half hours.",
+ "generatedAt": "2027-01-02T06:30:46Z",
+ "headline": "No new crew streams since Friday, and the Monthly Grand Giveaway closes one week from today.",
  "news": [
   {
    "date": "2027-01-01",
@@ -142,6 +142,12 @@
   ],
   "World of Warcraft": [
    {
+    "date": "2027-01-01",
+    "source": "Wowhead",
+    "title": "January Trading Post brings Stegodon and skeletal raptor mounts plus a new pet",
+    "url": "https://www.wowhead.com/news/january-2027-trading-post-rewards-skeletal-raptor-and-dinosaur-mounts-384372"
+   },
+   {
     "date": "2026-12-21",
     "source": "Blizzard",
     "title": "Official 21 December hotfix notes cover Midnight, Classic titles and Hardcore",
@@ -164,12 +170,6 @@
     "source": "Wowhead",
     "title": "Xbox and Skydance confirm a Warcraft television series is in development",
     "url": "https://www.wowhead.com/news/xbox-announces-warcraft-television-series-384308"
-   },
-   {
-    "date": "2026-12-17",
-    "source": "Blizzard",
-    "title": "Players reminded to finish Midnight Season 2 tasks before the season ends",
-    "url": "https://worldofwarcraft.blizzard.com/news/24315651/complete-your-wow-midnight-season-2-tasks-before-time-runs-out"
    }
   ],
   "Microsoft Flight Simulator": [
